@@ -6,17 +6,15 @@
   const BYID = Object.fromEntries(ALLE.map(q => [q.id, q]));
   const MOD = Object.fromEntries(D.modules.map(m => [m.id, m]));
   const app = document.getElementById('app');
-  const KEY = 'rijrijp.v1';
+  const RR = window.RR;
 
-  /* ---------- opslag ---------- */
-  const store = {
-    get() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } },
-    set(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} },
-  };
-  function S() { const s = store.get(); s.stats = s.stats || {}; s.examens = s.examens || []; return s; }
-  function registreer(id, goed) {
+  /* ---------- opslag (per student, zie sync.js) ---------- */
+  const store = { set(s) { RR.bewaarProfiel(s); } };
+  function S() { return RR.profiel() || { stats: {}, examens: [] }; }
+  function registreer(id, goed, modus = 'oefen', sync = true) {
     const s = S(); const r = s.stats[id] || { g: 0, f: 0 };
     goed ? r.g++ : r.f++; r.l = goed ? 1 : 0; r.t = Date.now(); s.stats[id] = r; store.set(s);
+    if (sync) RR.logAntwoorden([{ vraag_id: id, module: (BYID[id] || {}).module || null, goed, modus }]);
   }
   function modVoortgang(mid) {
     const s = S(); const qs = ALLE.filter(q => q.module === mid);
@@ -28,7 +26,7 @@
   /* ---------- helpers ---------- */
   const esc = (t) => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const naam = () => (S().naam || '').trim();
+  const naam = () => ((RR.huidige() || {}).naam || '').trim();
   const fmtTijd = (sec) => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
   const TYPE_LABEL = { mk: 'Meerkeuze', jn: 'Ja / nee', getal: 'Vul het getal in', gevaar: 'Gevaarherkenning', hotspot: 'Klik op de weggebruiker' };
   const GEVAAR_ICO = ['🛑', '🦶', '✅'];
@@ -342,8 +340,13 @@
     const lijst = Q.vragen;
     const score = lijst.filter(q => isGoed(q, Q.antwoorden[q.id])).length;
     const geslaagd = score >= 44;
-    lijst.forEach(q => registreer(q.id, isGoed(q, Q.antwoorden[q.id])));
-    const s = S(); s.examens.push({ datum: Date.now(), score, geslaagd, duur: Q.duur - Math.max(0, Math.round((Q.einde - Date.now()) / 1000)) }); store.set(s);
+    lijst.forEach(q => registreer(q.id, isGoed(q, Q.antwoorden[q.id]), 'examen', false));
+    RR.logAntwoorden(lijst.map(q => ({ vraag_id: q.id, module: q.module, goed: isGoed(q, Q.antwoorden[q.id]), modus: 'examen' })));
+    const perMod = {};
+    lijst.forEach(q => { const p = perMod[q.module] = perMod[q.module] || { goed: 0, totaal: 0 }; p.totaal++; if (isGoed(q, Q.antwoorden[q.id])) p.goed++; });
+    const duurSec = Q.duur - Math.max(0, Math.round((Q.einde - Date.now()) / 1000));
+    const s = S(); s.examens.push({ datum: Date.now(), score, geslaagd, duur: duurSec, per_module: perMod }); store.set(s);
+    RR.logExamen({ score, totaal: 50, geslaagd, duur_sec: duurSec, per_module: perMod });
     const fout = lijst.filter(q => !isGoed(q, Q.antwoorden[q.id]));
     app.innerHTML = pageHead('Uitslag proefexamen', tijdOp ? '⏰ De tijd was om – je examen is automatisch ingeleverd.' : '') + `
       <div class="wrap section"><div class="grid g2">
@@ -391,9 +394,9 @@
         <div class="card" style="margin-top:16px"><h2 style="margin-top:0">Per onderwerp</h2>
           <table class="tbl"><tr><th>Onderwerp</th><th>Beheerst</th><th style="width:40%"></th><th></th></tr>
           ${D.modules.map(m => { const v = modVoortgang(m.id); return `<tr><td>${esc(m.titel)}</td><td>${v.beheerst}/${v.totaal}</td><td><div class="bar"><i style="width:${v.pct}%"></i></div></td><td><a href="#/oefenen/${m.id}">Oefen →</a></td></tr>`; }).join('')}</table></div>
-        <div class="card" style="margin-top:16px"><h2 style="margin-top:0">Instellingen</h2>
-          <div class="form-row"><label for="naam"><b>Je naam</b></label><input id="naam" value="${esc(naam())}" placeholder="bijv. Boris"><button class="btn btn-dark" data-action="naam">Opslaan</button>
-          <button class="btn btn-light" data-action="reset" style="margin-left:auto">Voortgang wissen</button></div></div>
+        <div class="card" style="margin-top:16px"><h2 style="margin-top:0">Student</h2>
+          <div class="form-row"><span>${naam() ? `Je oefent als <b>${esc(naam())}</b>. ` : 'Je oefent nog zonder naam: je voortgang staat alleen op dit apparaat. Vul je naam in om je scores te bewaren. '}${RR.online && naam() ? 'Je scores worden centraal opgeslagen onder deze naam, dus je kunt op elk apparaat verder.' : ''}</span>
+          <button class="btn btn-light" data-action="wissel" style="margin-left:auto">${naam() ? 'Wissel van student' : 'Vul je naam in'}</button></div></div>
       </div>`;
   }
 
@@ -425,6 +428,100 @@
       </div></div>`;
   }
 
+  /* ---------- student kiezen ---------- */
+  let naLogin = '#/';
+  function viewStart() {
+    setNav('');
+    const lokaal = RR.lokaleStudenten().sort((a, b) => a.naam.localeCompare(b.naam));
+    app.innerHTML = `
+      <section class="hero" style="padding:48px 0"><div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">🚗 Autotheorie (B) · oefenen onder je eigen naam</span>
+          <h1>Wie gaat er <span>oefenen?</span></h1>
+          <p class="lead">Vul je naam in. Je scores en voortgang worden onder jouw naam bewaard${RR.online ? ', zodat je op elk apparaat verder kunt en je docent je resultaten kan zien' : ''}.</p>
+        </div>
+        <div class="hero-card">
+          <h3>Jouw naam</h3>
+          <form id="loginform" class="form-row" style="flex-direction:column;align-items:stretch">
+            <input id="loginnaam" autocomplete="name" placeholder="Voornaam en achternaam" style="font-size:18px;padding:14px" required>
+            <button class="btn btn-dark" type="submit">Start →</button>
+          </form>
+          <p class="muted" style="font-size:13px;margin:10px 0 0">Tip: gebruik je voor- én achternaam, zodat je niet met een klasgenoot met dezelfde voornaam wordt verward. Hoofdletters maken niet uit.</p>
+          ${lokaal.length ? `<p style="margin:14px 0 6px;font-weight:700">Eerder op dit apparaat:</p><div class="chips">${lokaal.map(l => `<button class="chip" data-action="kies-student" data-naam="${esc(l.naam)}">👤 ${esc(l.naam)}</button>`).join('')}</div>` : ''}
+          <p id="loginmsg" class="muted" style="margin:10px 0 0"></p>
+        </div>
+      </div></section>`;
+    const f = document.getElementById('loginform');
+    f.addEventListener('submit', (e) => { e.preventDefault(); doLogin(); });
+    document.getElementById('loginnaam').focus();
+  }
+  async function doLogin() {
+    const inp = document.getElementById('loginnaam'); const msg = document.getElementById('loginmsg');
+    const n = (inp.value || '').trim();
+    if (n.length < 2) { msg.textContent = 'Vul je naam in (minstens 2 letters).'; return; }
+    msg.textContent = RR.online ? 'Je scores worden opgehaald…' : '';
+    await RR.login(n);
+    renderUser();
+    const doel = naLogin && !naLogin.startsWith('#/start') ? naLogin : '#/';
+    naLogin = '#/';
+    if (location.hash === doel) route(); else location.hash = doel;
+  }
+  function renderUser() {
+    let el = document.getElementById('userchip');
+    if (!el) { el = document.createElement('div'); el.id = 'userchip'; el.className = 'userchip'; document.querySelector('.topbar').appendChild(el); }
+    const h = RR.huidige();
+    const st = RR.status();
+    const dot = !RR.online ? '' : `<span class="dot ${st.s === 'fout' ? 'bad' : 'ok'}" title="${st.s === 'fout' ? 'Opslaan op de server mislukt, wordt later opnieuw geprobeerd: ' + esc(st.msg) : 'Centraal opgeslagen'}"></span>`;
+    el.innerHTML = h ? `${dot}<span>👤 <b>${esc(h.naam)}</b></span><button class="linkbtn" data-action="wissel">wissel</button>` : `<a href="#/start">Vul je naam in</a>`;
+  }
+  document.addEventListener('rr-status', renderUser);
+
+  /* ---------- docentenoverzicht ---------- */
+  async function viewDocent(sel) {
+    setNav('docent');
+    app.innerHTML = pageHead('Docentenoverzicht', RR.online ? 'Scores van alle studenten (centraal opgeslagen).' : 'Let op: centrale opslag is nog niet ingesteld – je ziet alleen studenten die op dít apparaat hebben geoefend.') + `<div class="wrap section"><div class="card"><p>Laden…</p></div></div>`;
+    let data;
+    try { data = await RR.overzicht(); }
+    catch (e) { app.querySelector('.section').innerHTML = `<div class="card"><h3>Kon de gegevens niet laden</h3><p class="muted">${esc(e.message)}</p></div>`; return; }
+    const TOT = ALLE.length;
+    const rij = data.map(s => {
+      const beh = s.stand.filter(r => r.goed && BYID[r.vraag_id]).length;
+      const ex = s.examens; const laatste = ex[ex.length - 1];
+      const beste = ex.reduce((m, e) => Math.max(m, e.score), 0);
+      const actief = Math.max(0, ...s.stand.map(r => r.tijd || 0), ...ex.map(e => e.tijd || 0));
+      return { ...s, beh, n: ex.length, laatste, beste, geslaagd: ex.filter(e => e.geslaagd).length, actief };
+    }).sort((a, b) => b.actief - a.actief);
+    const dt = (t) => t ? new Date(t).toLocaleString('nl-NL', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '–';
+    let html = '';
+    if (sel) {
+      const s = rij.find(r => r.student === sel);
+      if (!s) { html = `<div class="card"><p>Student niet gevonden.</p></div>`; }
+      else {
+        const perMod = D.modules.map(m => {
+          const qs = ALLE.filter(q => q.module === m.id);
+          const st = s.stand.filter(r => BYID[r.vraag_id] && BYID[r.vraag_id].module === m.id);
+          const beh = st.filter(r => r.goed).length;
+          return `<tr><td>${esc(m.titel)}</td><td>${beh}/${qs.length}</td><td style="width:35%"><div class="bar"><i style="width:${Math.round(beh / qs.length * 100)}%"></i></div></td><td class="muted">${st.length - beh} fout</td></tr>`;
+        }).join('');
+        html = `<p><a href="#/docent">← Alle studenten</a></p>
+          <div class="grid g3">
+            <div class="card"><div class="muted">Student</div><div style="font-size:26px;font-weight:800">${esc(s.naam)}</div><div class="muted">Laatst actief: ${dt(s.actief)}</div></div>
+            <div class="card"><div class="muted">Beheerst</div><div style="font-size:32px;font-weight:800;color:var(--brand)">${s.beh}<span class="muted" style="font-size:16px">/${TOT}</span></div><div class="bar"><i style="width:${Math.round(s.beh / TOT * 100)}%"></i></div></div>
+            <div class="card"><div class="muted">Proefexamens</div><div style="font-size:32px;font-weight:800">${s.n}</div><div class="muted">beste ${s.beste}/50 · ${s.geslaagd}× geslaagd</div></div>
+          </div>
+          <div class="grid g2" style="margin-top:16px">
+            <div class="card"><h2 style="margin-top:0">Per onderwerp</h2><table class="tbl">${perMod}</table></div>
+            <div class="card"><h2 style="margin-top:0">Proefexamens</h2>${s.examens.length ? `<table class="tbl"><tr><th>Datum</th><th>Score</th><th>Uitslag</th></tr>${s.examens.slice().reverse().map(e => `<tr><td>${dt(e.tijd)}</td><td><b>${e.score}</b>/50</td><td>${e.geslaagd ? '✅ Geslaagd' : '❌ Gezakt'}</td></tr>`).join('')}</table>` : '<p class="muted">Nog geen proefexamens.</p>'}</div>
+          </div>`;
+      }
+    } else {
+      html = `<div class="card"><div class="form-row" style="justify-content:space-between"><h2 style="margin:0">${rij.length} student${rij.length === 1 ? '' : 'en'}</h2><button class="btn btn-light" data-action="ververs">↻ Vernieuwen</button></div>
+        ${rij.length ? `<div style="overflow-x:auto"><table class="tbl" style="margin-top:10px"><tr><th>Student</th><th>Beheerst</th><th></th><th>Examens</th><th>Laatste</th><th>Beste</th><th>Laatst actief</th></tr>
+        ${rij.map(s => `<tr><td><a href="#/docent/${encodeURIComponent(s.student)}"><b>${esc(s.naam)}</b></a></td><td>${s.beh}/${TOT}</td><td style="min-width:120px"><div class="bar"><i style="width:${Math.round(s.beh / TOT * 100)}%"></i></div></td><td>${s.n}</td><td>${s.laatste ? `${s.laatste.score}/50 ${s.laatste.geslaagd ? '✅' : '❌'}` : '–'}</td><td>${s.n ? s.beste + '/50' : '–'}</td><td class="muted">${dt(s.actief)}</td></tr>`).join('')}</table></div>` : '<p class="muted">Nog geen studenten. Zodra iemand zijn naam invult en oefent, verschijnt hij hier.</p>'}</div>`;
+    }
+    app.querySelector('.section').innerHTML = html;
+  }
+
   /* ---------- router ---------- */
   function route() {
     if (Q && Q.modus === 'examen' && !location.hash.startsWith('#/examen/bezig')) {
@@ -432,8 +529,12 @@
       clearInterval(timerId); Q = null;
     }
     const h = location.hash.replace(/^#\/?/, '').split('?')[0];
-    const [p1, p2] = h.split('/');
+    const [p1, p2raw] = h.split('/');
+    const p2 = p2raw ? decodeURIComponent(p2raw) : p2raw;
     scrollTop();
+    const OPEN = ['start', 'docent', 'dagprogramma'];
+    if (p1 === 'start') return viewStart();
+    if (p1 === 'docent') return viewDocent(p2);
     if (!p1) return viewHome();
     if (p1 === 'leren') return viewLeren(p2);
     if (p1 === 'oefenen') return p2 ? startOefen(p2) : viewOefenKeuze();
@@ -452,8 +553,10 @@
       history.replaceState(null, '', '#/examen/bezig');
       startExamen(verl); return;
     }
-    if (a === 'naam') { const s = S(); s.naam = document.getElementById('naam').value.trim(); store.set(s); viewVoortgang(); return; }
-    if (a === 'reset') { if (confirm('Weet je zeker dat je al je voortgang wilt wissen?')) { const s = S(); store.set({ naam: s.naam }); viewVoortgang(); } return; }
+    if (a === 'ververs') { route(); return; }
+    if (a === 'wissel') { RR.logout(); renderUser(); location.hash = '#/start'; return; }
+    if (a === 'login') { doLogin(); return; }
+    if (a === 'kies-student') { document.getElementById('loginnaam').value = el.dataset.naam; doLogin(); return; }
     act(a, el);
   });
   document.addEventListener('keydown', (e) => {
@@ -464,5 +567,6 @@
     if (e.key === 'Enter') act(Q.modus === 'oefen' ? (Q.bevestigd[q.id] ? 'volgende' : 'controleer') : 'volgende');
   });
   window.addEventListener('hashchange', route);
+  renderUser();
   route();
 })();

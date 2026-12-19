@@ -18,6 +18,11 @@ a{color:var(--brand-2)}
 .nav a{padding:8px 12px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
 .nav a:hover{background:#eef4f3}
 .nav a.active{background:var(--brand);color:#fff}
+.userchip{display:flex;align-items:center;gap:8px;font-size:14px;background:#f1f6f5;border:1px solid var(--line);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.userchip a{font-weight:700;text-decoration:none}
+.linkbtn{background:none;border:0;color:var(--brand-2);font-weight:700;cursor:pointer;font-family:inherit;font-size:14px;padding:0;text-decoration:underline}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.dot.ok{background:var(--good)}.dot.bad{background:var(--bad)}
 main{min-height:70vh;outline:none}
 .footer{border-top:1px solid var(--line);background:#fff;padding:24px 0;margin-top:48px;font-size:14px}
 
