@@ -1,0 +1,822 @@
+{
+  "modules": [
+    {
+      "id": "snelheid",
+      "titel": "Snelheid",
+      "samenvatting": [
+        "Je moet altijd kunnen stoppen binnen de afstand die je kunt overzien en die vrij is (RVV art. 19).",
+        "Binnen de bebouwde kom: 50 km/u voor motorvoertuigen (RVV art. 20 onderdeel a).",
+        "Buiten de bebouwde kom: 80 km/u, op een autoweg 100 km/u, op een autosnelweg 130 km/u (RVV art. 21 onderdeel a).",
+        "Personenauto met aanhangwagen (tmm max. 3500 kg): nooit sneller dan 90 km/u (RVV art. 22 onderdeel e).",
+        "In een erf rijd je niet sneller dan 15 km/u (RVV art. 45).",
+        "Geeft een bord een hogere snelheid aan dan jouw voertuigcategorie mag, dan geldt de laagste (RVV art. 63b lid 1).",
+        "Bord en elektronisch signaleringsbord verschillen? Dan geldt de laagste maximumsnelheid (RVV art. 63b lid 2).",
+        "A1 = maximumsnelheid, A2 = einde maximumsnelheid, A4 = adviessnelheid (Bijlage 1 RVV)."
+      ],
+      "ezelsbruggetjes": [
+        "50-80-100-130: kom, buiten, autoweg, snelweg – elke stap een trede hoger.",
+        "Aanhanger erachter? Negentig is je plafond, wat het bord ook zegt.",
+        "Erf = 'wandeltempo-plus': 15, want daar mogen voetgangers overal lopen.",
+        "Twee snelheden in beeld? Kies altijd het kleinste getal.",
+        "Zien = stoppen: wat je niet kunt overzien, kun je niet veilig in."
+      ]
+    },
+    {
+      "id": "inhalen",
+      "titel": "Plaats op de weg & inhalen",
+      "samenvatting": [
+        "Houd zoveel mogelijk rechts (RVV art. 3 lid 1).",
+        "Auto's rijden op de rijbaan; een fietsstrook met doorgetrokken strepen is niet voor jou (RVV art. 10).",
+        "Inhalen gebeurt links (RVV art. 11 lid 1); rechts mag bij een links voorgesorteerde afslaander, rechts van een blokmarkering en bij trams (RVV art. 11 lid 2, 4 en 5).",
+        "Vlak voor of op een zebra nooit inhalen (RVV art. 12); files mag je rechts inhalen (RVV art. 13 lid 2).",
+        "Blokkeer nooit een kruispunt (RVV art. 14).",
+        "Voorsorteren: rechtsaf rechts, linksaf tegen de wegas; altijd richting aangeven (RVV art. 17).",
+        "Doorgetrokken streep niet overschrijden, behalve als aan jouw kant een onderbroken streep ligt (RVV art. 76).",
+        "Verdrijvingsvlakken en puntstukken niet gebruiken; volg de pijl van je voorsorteerstrook (RVV art. 77 en 78)."
+      ],
+      "ezelsbruggetjes": [
+        "'Rechts rijden, links inhalen' – de basis van elke rit.",
+        "Rechts inhalen mag bij 'TAF-B': Tram, Afslaander naar links, File, Blokmarkering.",
+        "Zebra in zicht? Inhalen is dicht.",
+        "Streep aan jouw kant onderbroken = jij mag; doorgetrokken = jij niet.",
+        "Pijl op de strook = belofte: die richting ga je ook echt op."
+      ]
+    },
+    {
+      "id": "autosnelweg",
+      "titel": "Autosnelweg & autoweg",
+      "samenvatting": [
+        "Autosnelweg = weg met bord G1, autoweg = weg met bord G3; parkeerplaatsen, tankstations en bushaltes ernaast horen er niet bij (RVV art. 1).",
+        "Autosnelweg: je voertuig moet minstens 60 km/u kunnen en mogen; autoweg: minstens 50 km/u (RVV art. 42).",
+        "Keren en achteruitrijden zijn verboden op autosnelweg en autoweg (RVV art. 43 lid 1).",
+        "Niet stilstaan op de rijbaan; vluchtstrook, vluchthaven en berm alleen in noodgevallen (RVV art. 43 lid 2 en 3).",
+        "Samenstel langer dan 7 meter: bij drie of meer rijstroken alleen de twee rechter rijstroken, behalve om voor te sorteren (RVV art. 43 lid 4).",
+        "Rijstrooklichten: groene pijl = gebruiken, rood kruis = niet gebruiken, witte pijl = voorwaarschuwing rood kruis (RVV art. 73)."
+      ],
+      "ezelsbruggetjes": [
+        "G1 = 1e klas weg (snelweg, 60 minimaal), G3 = autoweg (50 minimaal).",
+        "Snelweg = vooruit-weg: nooit keren, nooit achteruit.",
+        "Vluchtstrook = noodstrook: alleen als het écht moet.",
+        "Rood kruis = 'kruis hem aan als verboden'; witte pijl = 'wissel alvast'.",
+        "Caravan of aanhanger met lange sliert: links blijft leeg, twee rechts is genoeg."
+      ]
+    },
+    {
+      "id": "parkeren",
+      "titel": "Stilstaan & parkeren",
+      "samenvatting": [
+        "Parkeren = langer stilstaan dan nodig voor direct in-/uitstappen of direct laden/lossen (RVV art. 1).",
+        "Niet stilstaan op kruispunt, overweg, fietsstrook, in een tunnel, op of binnen 5 m van een oversteekplaats, bij een bushalte (geblokte markering of < 12 m) en langs een gele doorgetrokken streep (RVV art. 23).",
+        "Niet parkeren binnen 5 m van een kruispunt, voor een in- of uitrit, buiten de kom op een voorrangsweg, langs een gele onderbroken streep, en nooit dubbel (RVV art. 24).",
+        "Blauwe zone: parkeerschijf achter de voorruit, afronden naar het volgende hele of halve uur (RVV art. 25).",
+        "Gehandicaptenparkeerplaats alleen met geldige kaart én vervoer van de kaarthouder (RVV art. 26).",
+        "In een erf alleen parkeren op aangegeven parkeerplaatsen (RVV art. 46).",
+        "Met gehandicaptenparkeerkaart mag je max. 3 uur parkeren langs een gele onderbroken streep of bij bord E1 (RVV art. 85).",
+        "E1 = parkeerverbod, E2 = verbod stil te staan, E4 = parkeergelegenheid (Bijlage 1 RVV)."
+      ],
+      "ezelsbruggetjes": [
+        "Even uitstappen = stilstaan; wachten of weglopen = parkeren.",
+        "Geel gestippeld = 'stop even'; geel doorgetrokken = 'stop nooit'.",
+        "Vijf is de vrije zone: 5 meter rond een kruispunt (niet parkeren) en rond een oversteekplaats (niet eens stilstaan).",
+        "Bushalte = twaalf meter vrij, zoals een bus lang is.",
+        "Blauwe schijf: altijd vooruit afronden, nooit terug."
+      ]
+    }
+  ],
+  "vragen": [
+    {
+      "id": "snelheid-001",
+      "module": "snelheid",
+      "type": "getal",
+      "vraag": "Je rijdt met een personenauto binnen de bebouwde kom. Er staan geen snelheidsborden. Wat is je maximumsnelheid?",
+      "antwoord": 50,
+      "eenheid": "km/u",
+      "uitleg": "Binnen de bebouwde kom geldt voor motorvoertuigen een algemene maximumsnelheid van 50 km/u, tenzij borden iets anders aangeven.",
+      "bron": "RVV art. 20 onderdeel a",
+      "niveau": 1
+    },
+    {
+      "id": "snelheid-002",
+      "module": "snelheid",
+      "type": "getal",
+      "vraag": "Je rijdt buiten de bebouwde kom op een gewone weg, dus geen autoweg en geen autosnelweg. Er staan geen snelheidsborden. Wat is je maximumsnelheid?",
+      "antwoord": 80,
+      "eenheid": "km/u",
+      "uitleg": "Buiten de bebouwde kom mogen motorvoertuigen op andere wegen dan autowegen en autosnelwegen maximaal 80 km/u.",
+      "bron": "RVV art. 21 onderdeel a",
+      "niveau": 1
+    },
+    {
+      "id": "snelheid-003",
+      "module": "snelheid",
+      "type": "getal",
+      "vraag": "Wat is buiten de bebouwde kom de maximumsnelheid voor een personenauto op een weg die met dit bord begint, als er verder geen snelheidsborden staan?",
+      "antwoord": 100,
+      "eenheid": "km/u",
+      "uitleg": "Dit is het bord autoweg. Buiten de bebouwde kom geldt op een autoweg voor motorvoertuigen een maximumsnelheid van 100 km/u.",
+      "bron": "RVV art. 21 onderdeel a; Bijlage 1 RVV, bord G3",
+      "niveau": 1,
+      "bord": "G3"
+    },
+    {
+      "id": "snelheid-004",
+      "module": "snelheid",
+      "type": "getal",
+      "vraag": "Je trekt met je personenauto een aanhangwagen met een toegestane maximummassa van 750 kg. Je rijdt op de autosnelweg. Wat is je maximumsnelheid?",
+      "antwoord": 90,
+      "eenheid": "km/u",
+      "uitleg": "Een personenauto met een aanhangwagen tot 3500 kg toegestane maximummassa mag nooit sneller dan 90 km/u, ook niet op de autosnelweg.",
+      "bron": "RVV art. 22 onderdeel e",
+      "niveau": 2
+    },
+    {
+      "id": "snelheid-005",
+      "module": "snelheid",
+      "type": "getal",
+      "vraag": "Je rijdt een woonstraat in die met dit bord is aangeduid. Hoe hard mag je hier maximaal rijden?",
+      "antwoord": 15,
+      "eenheid": "km/u",
+      "uitleg": "Dit is het bord erf. Binnen een erf mogen bestuurders niet sneller rijden dan 15 km/u, omdat voetgangers daar de hele breedte van de weg mogen gebruiken.",
+      "bron": "RVV art. 45; Bijlage 1 RVV, bord G5",
+      "niveau": 1,
+      "bord": "G5"
+    },
+    {
+      "id": "snelheid-006",
+      "module": "snelheid",
+      "type": "mk",
+      "vraag": "Langs de weg staat een bord met maximumsnelheid 100. Op het elektronische signaleringsbord boven jouw rijstrook staat 80. Hoe hard mag je maximaal?",
+      "opties": [
+        "100 km/u",
+        "90 km/u",
+        "80 km/u"
+      ],
+      "antwoord": 2,
+      "uitleg": "Geven een gewoon bord en een elektronisch signaleringsbord allebei een maximumsnelheid aan, dan geldt de laagste van de twee.",
+      "bron": "RVV art. 63b lid 2",
+      "niveau": 2
+    },
+    {
+      "id": "snelheid-007",
+      "module": "snelheid",
+      "type": "mk",
+      "vraag": "Wat betekent dit bord?",
+      "bord": "A1",
+      "bordWaarde": 60,
+      "opties": [
+        "Je mag hier niet sneller rijden dan 60 km/u",
+        "Je wordt aangeraden 60 km/u te rijden",
+        "Je moet minimaal 60 km/u rijden"
+      ],
+      "antwoord": 0,
+      "uitleg": "Dit is bord A1: een maximumsnelheid. Het getal is een verbod om harder te rijden, geen advies en geen minimum.",
+      "bron": "Bijlage 1 RVV, bord A1; RVV art. 62",
+      "niveau": 1
+    },
+    {
+      "id": "snelheid-008",
+      "module": "snelheid",
+      "type": "mk",
+      "vraag": "Wat betekent dit bord?",
+      "bord": "A4",
+      "bordWaarde": 70,
+      "opties": [
+        "Maximumsnelheid 70 km/u",
+        "Adviessnelheid 70 km/u",
+        "Einde maximumsnelheid 70 km/u"
+      ],
+      "antwoord": 1,
+      "uitleg": "Dit is bord A4: een adviessnelheid. Het geeft aan welke snelheid op dit stuk weg verstandig is, bijvoorbeeld vóór een bocht; de wettelijke maximumsnelheid blijft gelden.",
+      "bron": "Bijlage 1 RVV, bord A4",
+      "niveau": 2
+    },
+    {
+      "id": "snelheid-009",
+      "module": "snelheid",
+      "type": "mk",
+      "vraag": "Wat betekent dit bord?",
+      "bord": "A2",
+      "bordWaarde": 30,
+      "opties": [
+        "Vanaf hier geldt een maximumsnelheid van 30 km/u",
+        "Einde van de adviessnelheid van 30 km/u",
+        "De maximumsnelheid van 30 km/u houdt hier op"
+      ],
+      "antwoord": 2,
+      "uitleg": "Dit is bord A2: einde maximumsnelheid. Na dit bord geldt de limiet van 30 km/u niet meer en val je terug op de snelheid die op die weg geldt.",
+      "bron": "Bijlage 1 RVV, bord A2",
+      "niveau": 1
+    },
+    {
+      "id": "snelheid-010",
+      "module": "snelheid",
+      "type": "mk",
+      "vraag": "Je rijdt 's nachts buiten de bebouwde kom op een onverlichte weg waar 80 km/u is toegestaan. Door een heuvel kun je maar zo'n 40 meter ver zien. Hoe hard mag je rijden?",
+      "opties": [
+        "Gewoon 80 km/u, want dat is de maximumsnelheid",
+        "Zo hard dat je binnen die 40 meter kunt stoppen",
+        "Precies 60 km/u, dat is de nachtlimiet"
+      ],
+      "antwoord": 1,
+      "uitleg": "De maximumsnelheid is een bovengrens, geen recht. Je moet je auto altijd tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is.",
+      "bron": "RVV art. 19",
+      "niveau": 2
+    },
+    {
+      "id": "snelheid-011",
+      "module": "snelheid",
+      "type": "mk",
+      "vraag": "Je rijdt met een personenauto met aanhangwagen (toegestane maximummassa 1200 kg) op een autosnelweg. De borden langs de weg geven een maximumsnelheid van 130 km/u aan. Hoe hard mag je maximaal?",
+      "opties": [
+        "90 km/u",
+        "100 km/u",
+        "130 km/u"
+      ],
+      "antwoord": 0,
+      "uitleg": "Met een aanhangwagen tot 3500 kg geldt voor jou maximaal 90 km/u. Geeft een bord een hogere snelheid aan dan voor jouw voertuigcombinatie geldt, dan geldt de laagste.",
+      "bron": "RVV art. 22 onderdeel e; art. 63b lid 1 onder a",
+      "niveau": 3
+    },
+    {
+      "id": "snelheid-012",
+      "module": "snelheid",
+      "type": "gevaar",
+      "vraag": "Je rijdt 80 km/u op een smalle weg buiten de bebouwde kom. Op ruim 250 meter voor je ligt een scherpe bocht naar links met hoge begroeiing, zodat je niet door de bocht kunt kijken. Er is geen ander verkeer te zien. Wat doe je?",
+      "opties": [
+        "Remmen",
+        "Gas loslaten",
+        "Niets doen"
+      ],
+      "antwoord": 1,
+      "uitleg": "Je moet kunnen stoppen binnen de afstand die je kunt overzien. De bocht is nog ver weg, dus gas loslaten is nu genoeg om op tijd je snelheid aan te passen; hard remmen is nog niet nodig.",
+      "bron": "RVV art. 19",
+      "niveau": 2
+    },
+    {
+      "id": "inhalen-001",
+      "module": "inhalen",
+      "type": "jn",
+      "vraag": "Een auto voor je heeft links voorgesorteerd en geeft richting aan naar links. Mag je hem rechts inhalen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Bestuurders die links hebben voorgesorteerd en aangeven linksaf te gaan, worden juist rechts ingehaald. Links langs hem gaan zou gevaarlijk zijn.",
+      "bron": "RVV art. 11 lid 2",
+      "niveau": 1
+    },
+    {
+      "id": "inhalen-002",
+      "module": "inhalen",
+      "type": "jn",
+      "vraag": "Je nadert een voetgangersoversteekplaats (zebra). Voor je rijdt een langzame auto. Mag je die vlak vóór de zebra nog inhalen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Vlak voor of op een voetgangersoversteekplaats inhalen is altijd verboden, omdat de auto die je inhaalt een overstekende voetganger voor jou kan verbergen.",
+      "bron": "RVV art. 12",
+      "niveau": 1
+    },
+    {
+      "id": "inhalen-003",
+      "module": "inhalen",
+      "type": "jn",
+      "vraag": "In de straat rijdt een tram over rails in het midden van de weg. Mag je de tram rechts inhalen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Trams mag je rechts inhalen. Dat is een van de uitzonderingen op de hoofdregel dat inhalen links gebeurt.",
+      "bron": "RVV art. 11 lid 5",
+      "niveau": 1
+    },
+    {
+      "id": "inhalen-004",
+      "module": "inhalen",
+      "type": "jn",
+      "vraag": "Op een weg met twee rijstroken in jouw richting staat het verkeer op de linker rijstrook in de file. Op de rechter rijstrook kun je langzaam doorrijden. Mag je de file zo rechts inhalen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Files mogen aan de rechterkant worden ingehaald. Bij fileverkeer hoef je ook niet per se de meest rechtse rijstrook te volgen.",
+      "bron": "RVV art. 13 lid 1 en 2",
+      "niveau": 2
+    },
+    {
+      "id": "inhalen-005",
+      "module": "inhalen",
+      "type": "mk",
+      "vraag": "Tussen jouw rijstrook en de rijstrook links ernaast liggen twee strepen naast elkaar: aan jouw kant een onderbroken streep, aan de andere kant een doorgetrokken streep. Mag jij de strepen overschrijden?",
+      "opties": [
+        "Nee, een doorgetrokken streep mag nooit worden overschreden",
+        "Alleen om af te slaan",
+        "Ja, want aan jouw kant ligt de onderbroken streep"
+      ],
+      "antwoord": 2,
+      "uitleg": "Een doorgetrokken streep mag je niet overschrijden, behalve als aan de kant waar jij vandaan komt een onderbroken streep ligt. Het verkeer aan de andere kant mag er dus niet overheen, jij wel.",
+      "bron": "RVV art. 76 lid 1 en lid 2 onder b",
+      "niveau": 2
+    },
+    {
+      "id": "inhalen-006",
+      "module": "inhalen",
+      "type": "mk",
+      "vraag": "Je rijdt op een autosnelweg met drie rijstroken en hebt net een vrachtauto ingehaald. De rechter rijstrook is verder helemaal vrij. Wat doe je?",
+      "opties": [
+        "Terug naar de rechter rijstrook",
+        "Op de middelste rijstrook blijven, dat is ook goed",
+        "Op de linker rijstrook blijven als je de maximumsnelheid rijdt"
+      ],
+      "antwoord": 0,
+      "uitleg": "Bestuurders moeten zoveel mogelijk rechts houden. Is de rechter rijstrook vrij en is er geen file, dan ga je daar weer rijden.",
+      "bron": "RVV art. 3 lid 1",
+      "niveau": 2
+    },
+    {
+      "id": "inhalen-007",
+      "module": "inhalen",
+      "type": "jn",
+      "vraag": "Je rijdt op een autoweg met twee rijstroken in jouw richting. Het is rustig, er is geen file. Een auto op de linker rijstrook rijdt langzamer dan jij. Mag je hem rechts inhalen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Inhalen gebeurt links. Rechts inhalen mag alleen in uitzonderingsgevallen, zoals bij een links voorgesorteerde afslaander, een tram, rechts van een blokmarkering of bij file. Daar is hier geen sprake van.",
+      "bron": "RVV art. 11 lid 1; art. 13 lid 2",
+      "niveau": 2
+    },
+    {
+      "id": "inhalen-008",
+      "module": "inhalen",
+      "type": "jn",
+      "vraag": "Je rijdt op de uitrijstrook van een autosnelweg. Die is met een blokmarkering van de doorgaande rijbaan gescheiden. Op de doorgaande rijbaan links van je rijdt het verkeer langzamer dan jij. Mag je dat verkeer rechts inhalen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Wie rechts van een blokmarkering rijdt, mag bestuurders links van die markering rechts inhalen. Een uitrijstrook is met zo'n blokmarkering van de doorgaande rijbaan gescheiden.",
+      "bron": "RVV art. 11 lid 4; art. 1 (uitrijstrook)",
+      "niveau": 3
+    },
+    {
+      "id": "inhalen-009",
+      "module": "inhalen",
+      "type": "mk",
+      "vraag": "Het verkeerslicht staat op groen. Vlak achter het kruispunt staat het verkeer stil, waardoor je midden op het kruispunt zou moeten stoppen. Wat doe je?",
+      "opties": [
+        "Doorrijden, want je hebt groen",
+        "Vóór het kruispunt wachten tot er achter het kruispunt plek is",
+        "Tot halverwege het kruispunt rijden en daar wachten"
+      ],
+      "antwoord": 1,
+      "uitleg": "Je mag een kruispunt niet blokkeren. Ook bij groen licht rijd je pas het kruispunt op als je er ook weer af kunt.",
+      "bron": "RVV art. 14",
+      "niveau": 2
+    },
+    {
+      "id": "inhalen-010",
+      "module": "inhalen",
+      "type": "mk",
+      "vraag": "Je rijdt op een weg met verkeer in beide richtingen en wilt bij het volgende kruispunt linksaf. Hoe sorteer je voor?",
+      "opties": [
+        "Je gaat tijdig zoveel mogelijk rechts rijden",
+        "Je blijft in het midden van je weghelft",
+        "Je gaat tijdig zoveel mogelijk tegen de wegas (het midden van de weg) rijden"
+      ],
+      "antwoord": 2,
+      "uitleg": "Wie linksaf wil, sorteert voor door tijdig zoveel mogelijk tegen de wegas te rijden. Zo kan verkeer dat rechtdoor gaat je rechts passeren.",
+      "bron": "RVV art. 17 lid 1 onder b",
+      "niveau": 1
+    },
+    {
+      "id": "inhalen-011",
+      "module": "inhalen",
+      "type": "jn",
+      "vraag": "Je rijdt buiten de bebouwde kom achter een langzame tractor. Tussen jouw weghelft en die van de tegenliggers ligt een doorgetrokken streep. Mag je over de streep heen de tractor inhalen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Een doorgetrokken streep die niet langs de rand van de rijbaan ligt, mag niet worden overschreden. Je blijft dus achter de tractor tot de streep onderbroken is.",
+      "bron": "RVV art. 76 lid 1",
+      "niveau": 2
+    },
+    {
+      "id": "inhalen-012",
+      "module": "inhalen",
+      "type": "jn",
+      "vraag": "Je bent bijna je afslag voorbij. Mag je over het verdrijvingsvlak (het vlak met schuine strepen) naar de uitrijstrook rijden?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Verdrijvingsvlakken en puntstukken mag je niet gebruiken. Mis je je afslag, dan rijd je door naar de volgende.",
+      "bron": "RVV art. 77 lid 1",
+      "niveau": 1
+    },
+    {
+      "id": "inhalen-013",
+      "module": "inhalen",
+      "type": "mk",
+      "vraag": "Je staat voor een kruispunt op een voorsorteerstrook met een pijl rechtdoor. Nu pas merk je dat je linksaf had gemoeten. Wat doe je?",
+      "opties": [
+        "Rechtdoor rijden en verderop omrijden",
+        "Linksaf slaan, als je maar richting aangeeft",
+        "Op de kruising stoppen tot je kunt wisselen"
+      ],
+      "antwoord": 0,
+      "uitleg": "Op een kruispunt moet je de richting volgen die de voorsorteerstrook aangeeft waarop je staat. Je rijdt dus rechtdoor en zoekt een andere route.",
+      "bron": "RVV art. 78 lid 1",
+      "niveau": 2
+    },
+    {
+      "id": "inhalen-014",
+      "module": "inhalen",
+      "type": "jn",
+      "vraag": "Rechts van jouw rijstrook ligt een fietsstrook, gemarkeerd met doorgetrokken strepen. Voor je wacht een auto om linksaf te slaan. Mag je over de fietsstrook rechts langs die auto rijden?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Een fietsstrook met doorgetrokken strepen mag alleen door fietsers en bestuurders van een gehandicaptenvoertuig worden gebruikt. Als automobilist wacht je dus, of je passeert alleen als dat op je eigen rijstrook kan.",
+      "bron": "RVV art. 10 lid 2",
+      "niveau": 2
+    },
+    {
+      "id": "autosnelweg-001",
+      "module": "autosnelweg",
+      "type": "getal",
+      "vraag": "Met welke snelheid moet je voertuig ten minste kunnen en mogen rijden om de autosnelweg op te mogen?",
+      "antwoord": 60,
+      "eenheid": "km/u",
+      "uitleg": "De autosnelweg is alleen toegestaan voor motorvoertuigen die minstens 60 km/u kunnen en mogen rijden. Zo blijven veel te langzame voertuigen eraf.",
+      "bron": "RVV art. 42 lid 1",
+      "niveau": 1
+    },
+    {
+      "id": "autosnelweg-002",
+      "module": "autosnelweg",
+      "type": "mk",
+      "vraag": "Boven jouw rijstrook brandt een rood kruis. Wat betekent dat?",
+      "opties": [
+        "Langzaam rijden, er is gevaar",
+        "Deze rijstrook mag niet worden gebruikt",
+        "Deze rijstrook is alleen voor bussen"
+      ],
+      "antwoord": 1,
+      "uitleg": "Een rood kruis boven een rijstrook betekent dat je die rijstrook niet mag gebruiken. Je gaat tijdig naar een rijstrook die wel open is.",
+      "bron": "RVV art. 73 onder b",
+      "niveau": 1
+    },
+    {
+      "id": "autosnelweg-003",
+      "module": "autosnelweg",
+      "type": "jn",
+      "vraag": "Je hebt op de autosnelweg je afslag gemist. Mag je over de vluchtstrook een stukje achteruitrijden naar de afslag?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Keren en achteruitrijden zijn op een autosnelweg verboden en de vluchtstrook is alleen voor noodgevallen. Je rijdt door naar de volgende afrit.",
+      "bron": "RVV art. 43 lid 1 en 3",
+      "niveau": 1
+    },
+    {
+      "id": "autosnelweg-004",
+      "module": "autosnelweg",
+      "type": "mk",
+      "vraag": "Wat betekent dit bord?",
+      "bord": "G1",
+      "opties": [
+        "Autoweg",
+        "Einde autosnelweg",
+        "Autosnelweg"
+      ],
+      "antwoord": 2,
+      "uitleg": "Dit is bord G1. Een weg met dit bord is een autosnelweg; daar gelden onder meer de eis dat je voertuig minstens 60 km/u kan en mag rijden en het verbod op keren en achteruitrijden.",
+      "bron": "Bijlage 1 RVV, bord G1; RVV art. 1 (autosnelweg)",
+      "niveau": 1
+    },
+    {
+      "id": "autosnelweg-005",
+      "module": "autosnelweg",
+      "type": "getal",
+      "vraag": "Je wilt een weg op die met dit bord begint. Welke snelheid moet je voertuig daar ten minste kunnen en mogen halen?",
+      "bord": "G3",
+      "antwoord": 50,
+      "eenheid": "km/u",
+      "uitleg": "Dit is het bord autoweg. Een autoweg mag je alleen gebruiken met een motorvoertuig dat minstens 50 km/u kan en mag rijden (voor de autosnelweg is dat 60 km/u).",
+      "bron": "RVV art. 42 lid 2; Bijlage 1 RVV, bord G3",
+      "niveau": 2
+    },
+    {
+      "id": "autosnelweg-006",
+      "module": "autosnelweg",
+      "type": "jn",
+      "vraag": "Je krijgt op de autosnelweg een lekke band en kunt niet veilig doorrijden naar de volgende afrit. Mag je over de doorgetrokken streep naar de vluchtstrook rijden en daar stoppen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Dit is een noodgeval, en daarvoor is de vluchtstrook bedoeld. De doorgetrokken streep mag je overschrijden om de vluchtstrook te bereiken. Voor iets als je navigatie instellen mag het niet: dat is geen noodgeval.",
+      "bron": "RVV art. 43 lid 2 en 3; art. 76 lid 2 onder a",
+      "niveau": 2
+    },
+    {
+      "id": "autosnelweg-007",
+      "module": "autosnelweg",
+      "type": "mk",
+      "vraag": "Je rijdt met een personenauto met caravan, samen 11 meter lang, op een autosnelweg met drie rijstroken in jouw richting. Je hoeft niet voor te sorteren. Welke rijstroken mag je gebruiken, bijvoorbeeld om in te halen?",
+      "opties": [
+        "Alleen de rechter rijstrook",
+        "De rechter en de middelste rijstrook",
+        "Alle drie de rijstroken"
+      ],
+      "antwoord": 1,
+      "uitleg": "Een samenstel van voertuigen langer dan 7 meter mag op een rijbaan met drie of meer rijstroken alleen de twee meest rechtse rijstroken gebruiken, behalve om voor te sorteren.",
+      "bron": "RVV art. 43 lid 4",
+      "niveau": 3
+    },
+    {
+      "id": "autosnelweg-008",
+      "module": "autosnelweg",
+      "type": "mk",
+      "vraag": "Boven jouw rijstrook verschijnt een witte, schuine pijl. Wat betekent dat?",
+      "opties": [
+        "Voorwaarschuwing: verderop wordt deze rijstrook afgesloten met een rood kruis",
+        "Je mag deze rijstrook gewoon blijven gebruiken",
+        "Deze rijstrook is alleen voor afslaand verkeer"
+      ],
+      "antwoord": 0,
+      "uitleg": "Een witte pijl is de voorwaarschuwing voor een rood kruis. Je gaat dus tijdig in de richting van de pijl naar een andere rijstrook.",
+      "bron": "RVV art. 73 onder c",
+      "niveau": 2
+    },
+    {
+      "id": "autosnelweg-009",
+      "module": "autosnelweg",
+      "type": "jn",
+      "vraag": "Je rijdt van de autosnelweg een parkeerplaats op die langs de snelweg ligt. Mag je daar achteruitrijden om in een parkeervak te komen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Parkeerplaatsen, tankstations en bushaltes langs een autosnelweg horen niet bij de autosnelweg. Het verbod op achteruitrijden geldt daar dus niet; je laat wel het overige verkeer voorgaan.",
+      "bron": "RVV art. 1 (autosnelweg); art. 43 lid 1",
+      "niveau": 3
+    },
+    {
+      "id": "autosnelweg-010",
+      "module": "autosnelweg",
+      "type": "gevaar",
+      "vraag": "Je rijdt 120 km/u op de linker rijstrook van een autosnelweg. Op ongeveer 150 meter voor je staat het verkeer op alle rijstroken stil; achteraan knipperen alarmlichten. Wat doe je?",
+      "opties": [
+        "Remmen",
+        "Gas loslaten",
+        "Niets doen"
+      ],
+      "antwoord": 0,
+      "uitleg": "Bij 120 km/u is 150 meter weinig om tot stilstand te komen. Je moet kunnen stoppen binnen de afstand die vrij is, dus je remt meteen.",
+      "bron": "RVV art. 19",
+      "niveau": 2
+    },
+    {
+      "id": "parkeren-001",
+      "module": "parkeren",
+      "type": "getal",
+      "vraag": "Je mag je auto niet laten stilstaan op een oversteekplaats en ook niet binnen een afstand van … meter daarvan.",
+      "antwoord": 5,
+      "eenheid": "meter",
+      "uitleg": "Op en binnen 5 meter van een oversteekplaats is stilstaan verboden, zodat overstekers en naderend verkeer elkaar goed kunnen zien.",
+      "bron": "RVV art. 23 lid 1 onder c",
+      "niveau": 1
+    },
+    {
+      "id": "parkeren-002",
+      "module": "parkeren",
+      "type": "jn",
+      "vraag": "Je wilt je auto parkeren op 3 meter van een kruispunt. Mag dat?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Parkeren op minder dan 5 meter van een kruispunt is verboden, omdat je auto daar het zicht op het kruispunt wegneemt.",
+      "bron": "RVV art. 24 lid 1 onder a",
+      "niveau": 1
+    },
+    {
+      "id": "parkeren-003",
+      "module": "parkeren",
+      "type": "mk",
+      "vraag": "Je stopt langs de stoep om een passagier direct te laten uitstappen en rijdt meteen weer door. Is dat parkeren?",
+      "opties": [
+        "Ja, elke stop langs de kant is parkeren",
+        "Alleen als je de motor uitzet",
+        "Nee, dat is stilstaan"
+      ],
+      "antwoord": 2,
+      "uitleg": "Parkeren is langer stilstaan dan nodig voor het direct in- of uitstappen van passagiers of het direct laden en lossen van goederen. Iemand direct laten uitstappen is dus geen parkeren.",
+      "bron": "RVV art. 1 (parkeren)",
+      "niveau": 1
+    },
+    {
+      "id": "parkeren-004",
+      "module": "parkeren",
+      "type": "mk",
+      "vraag": "Langs de stoeprand ligt een gele onderbroken streep. Wat geldt daar?",
+      "opties": [
+        "Parkeren is verboden, stilstaan mag",
+        "Stilstaan is verboden",
+        "Je mag er alleen laden en lossen"
+      ],
+      "antwoord": 0,
+      "uitleg": "Langs een gele onderbroken streep geldt een parkeerverbod: even stoppen om iemand te laten uitstappen mag wel. Bij een gele doorgetrokken streep mag je zelfs niet stilstaan.",
+      "bron": "RVV art. 24 lid 1 onder e; art. 23 lid 1 onder g",
+      "niveau": 2
+    },
+    {
+      "id": "parkeren-005",
+      "module": "parkeren",
+      "type": "getal",
+      "vraag": "Bij een bushalte zonder geblokte markering mag je niet stilstaan op een afstand van minder dan … meter van het bord bushalte (behalve om passagiers direct te laten in- of uitstappen).",
+      "antwoord": 12,
+      "eenheid": "meter",
+      "uitleg": "Zonder geblokte markering is stilstaan verboden binnen 12 meter van het bushaltebord, zodat de bus kan stoppen. Direct passagiers laten in- of uitstappen mag wel.",
+      "bron": "RVV art. 23 lid 1 onder e en lid 2",
+      "niveau": 2
+    },
+    {
+      "id": "parkeren-006",
+      "module": "parkeren",
+      "type": "mk",
+      "vraag": "Je parkeert om 10:10 uur in een blauwe zone. Welke aankomsttijd mag je op je parkeerschijf zetten?",
+      "opties": [
+        "10:00 uur",
+        "11:00 uur",
+        "10:30 uur"
+      ],
+      "antwoord": 2,
+      "uitleg": "Bij het instellen van de parkeerschijf mag je de aankomsttijd naar boven afronden op het eerstvolgende hele of halve uur. Om 10:10 is dat 10:30; terugdraaien naar 10:00 mag niet.",
+      "bron": "RVV art. 25 lid 3 en 4",
+      "niveau": 2
+    },
+    {
+      "id": "parkeren-007",
+      "module": "parkeren",
+      "type": "jn",
+      "vraag": "Je rijdt buiten de bebouwde kom op een voorrangsweg. Mag je je auto op de rijbaan parkeren?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Buiten de bebouwde kom is parkeren op de rijbaan van een voorrangsweg verboden. Daar wordt hard gereden en verwacht niemand een geparkeerde auto.",
+      "bron": "RVV art. 24 lid 1 onder c",
+      "niveau": 2
+    },
+    {
+      "id": "parkeren-008",
+      "module": "parkeren",
+      "type": "mk",
+      "vraag": "Wat betekent dit bord?",
+      "bord": "E1",
+      "opties": [
+        "Verbod stil te staan",
+        "Parkeerverbod; even stoppen om iemand direct te laten in- of uitstappen mag wel",
+        "Parkeergelegenheid"
+      ],
+      "antwoord": 1,
+      "uitleg": "Dit is bord E1: parkeerverbod. Parkeren is langer stilstaan dan nodig voor direct in- of uitstappen of laden en lossen, dus dat korte stoppen blijft toegestaan.",
+      "bron": "Bijlage 1 RVV, bord E1; RVV art. 1 (parkeren)",
+      "niveau": 1
+    },
+    {
+      "id": "parkeren-009",
+      "module": "parkeren",
+      "type": "jn",
+      "vraag": "Je ziet dit bord. Mag je hier even stoppen om een passagier direct te laten uitstappen?",
+      "bord": "E2",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Dit is bord E2: verbod stil te staan. Ook kort stoppen om iemand te laten uitstappen is stilstaan en dus verboden.",
+      "bron": "Bijlage 1 RVV, bord E2; RVV art. 62",
+      "niveau": 2
+    },
+    {
+      "id": "parkeren-010",
+      "module": "parkeren",
+      "type": "jn",
+      "vraag": "Je rijdt een parkeerterrein op dat met dit bord is aangeduid. Er zijn parkeervakken, maar die zijn allemaal bezet. Mag je je auto naast de vakken op het terrein parkeren?",
+      "bord": "E4",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Dit is bord E4: parkeergelegenheid. Is zo'n parkeergelegenheid voorzien van parkeervakken, dan mag je alleen in die vakken parkeren.",
+      "bron": "RVV art. 24 lid 4; Bijlage 1 RVV, bord E4",
+      "niveau": 3
+    },
+    {
+      "id": "parkeren-011",
+      "module": "parkeren",
+      "type": "mk",
+      "vraag": "Je wilt snel iets afgeven bij een winkel en zet je auto vijf minuten voor de uitrit van een garage, terwijl jij de winkel in loopt. Mag dat?",
+      "opties": [
+        "Ja, zolang je binnen een kwartier terug bent",
+        "Ja, als je je alarmlichten aanzet",
+        "Nee, dit is parkeren en parkeren voor een uitrit is verboden"
+      ],
+      "antwoord": 2,
+      "uitleg": "Vijf minuten wachten terwijl jij weg bent is langer dan nodig voor direct in- of uitstappen of laden en lossen, dus dat is parkeren. Parkeren voor een in- of uitrit is verboden.",
+      "bron": "RVV art. 24 lid 1 onder b; art. 1 (parkeren)",
+      "niveau": 2
+    },
+    {
+      "id": "parkeren-012",
+      "module": "parkeren",
+      "type": "jn",
+      "vraag": "Je stopt langs de stoeprand op 3 meter vóór een kruispunt om je passagier direct te laten uitstappen, en rijdt daarna meteen weer door. Er zijn geen borden of gele strepen. Mag dat?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Binnen 5 meter van een kruispunt geldt een parkeerverbod, maar geen stilstaanverbod; stilstaan is alleen óp het kruispunt verboden. Direct iemand laten uitstappen is stilstaan, geen parkeren.",
+      "bron": "RVV art. 24 lid 1 onder a; art. 23 lid 1 onder a; art. 1 (parkeren)",
+      "niveau": 3
+    },
+    {
+      "id": "parkeren-013",
+      "module": "parkeren",
+      "type": "jn",
+      "vraag": "Je passagier wil uitstappen precies waar je over een overweg rijdt. Mag je even op de overweg stilstaan om hem te laten uitstappen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Op een overweg en op een kruispunt mag je je voertuig helemaal niet laten stilstaan, ook niet even om iemand te laten uitstappen.",
+      "bron": "RVV art. 23 lid 1 onder a",
+      "niveau": 1
+    },
+    {
+      "id": "parkeren-014",
+      "module": "parkeren",
+      "type": "jn",
+      "vraag": "Je leent de auto van je moeder. Zij heeft een geldige gehandicaptenparkeerkaart, maar rijdt deze keer niet mee. Mag je met haar kaart achter de voorruit op een gehandicaptenparkeerplaats parkeren?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Met een gehandicaptenparkeerkaart mag je daar alleen parkeren als het parkeren rechtstreeks te maken heeft met het vervoer van degene aan wie de kaart is verstrekt. Zonder je moeder geldt dat niet.",
+      "bron": "RVV art. 26 lid 1 onder b",
+      "niveau": 2
+    },
+    {
+      "id": "parkeren-015",
+      "module": "parkeren",
+      "type": "getal",
+      "vraag": "Je vervoert een passagier met een geldige gehandicaptenparkeerkaart, die op de voorgeschreven wijze goed zichtbaar achter de voorruit is aangebracht. Hoeveel uur mag je dan maximaal parkeren langs een gele onderbroken streep?",
+      "antwoord": 3,
+      "eenheid": "uur",
+      "uitleg": "Met een geldige gehandicaptenparkeerkaart, bij vervoer van de kaarthouder, mag je langs een gele onderbroken streep (en bij bord E1) parkeren, maar niet langer dan drie uur; je gebruikt dan een parkeerschijf.",
+      "bron": "RVV art. 85 lid 1, 3 en 4",
+      "niveau": 3
+    },
+    {
+      "id": "parkeren-016",
+      "module": "parkeren",
+      "type": "jn",
+      "vraag": "Je bent op bezoek in een straat die met dit bord is aangeduid. Er zijn geen parkeerplaatsen aangegeven. Mag je je auto langs de kant van de weg parkeren?",
+      "bord": "G5",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Dit is het bord erf. Binnen een erf mag je een motorvoertuig alleen parkeren op plaatsen die als parkeerplaats zijn aangeduid of aangegeven.",
+      "bron": "RVV art. 46 lid 1; Bijlage 1 RVV, bord G5",
+      "niveau": 2
+    }
+  ]
+}

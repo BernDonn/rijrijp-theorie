@@ -1,0 +1,608 @@
+{
+  "modules": [
+    {
+      "id": "rangorde",
+      "titel": "Rangorde van regels",
+      "samenvatting": [
+        "Aanwijzingen van bevoegde personen (politie, verkeersregelaar) gaan boven verkeerstekens en verkeersregels (RVV art. 84, art. 82)",
+        "Verkeerslichten gaan boven verkeerstekens die de voorrang regelen, zoals B6, B7 en haaientanden (RVV art. 64)",
+        "Verkeerstekens gaan boven de algemene verkeersregels als ze daarmee in strijd zijn (RVV art. 63)",
+        "Tijdelijk aangebrachte markeringen op het wegdek gaan boven de vaste markeringen ter plekke (RVV art. 63a)",
+        "Geven een gewoon bord en een elektronisch signaleringsbord een verschillende maximumsnelheid aan, dan geldt de laagste (RVV art. 63b lid 2)",
+        "Verkeerstekens met een gebod of verbod moet je altijd opvolgen (RVV art. 62)",
+        "Een stopteken met een rode lamp of een verlicht 'stop politie' moet je opvolgen (RVV art. 83)"
+      ],
+      "ezelsbruggetjes": [
+        "Mens > machine > metaal > papier: agent gaat voor het verkeerslicht, het licht voor het bord, het bord voor de wet.",
+        "Wat later is neergelegd, telt: tijdelijke strepen winnen van de vaste.",
+        "Twee snelheden in beeld? Kies altijd de kleinste.",
+        "Knippert het licht alleen geel, dan zwijgt het licht en spreekt het bord."
+      ]
+    },
+    {
+      "id": "voorrang",
+      "titel": "Voorrang",
+      "samenvatting": [
+        "Op een kruispunt zonder voorrangsregeling gaat verkeer van rechts voor, ook fietsers (RVV art. 15 lid 1)",
+        "Uitzonderingen: verkeer op een verharde weg gaat voor onverhard, en een tram gaat voor (RVV art. 15 lid 2)",
+        "Haaientanden, bord B6 en bord B7 betekenen: voorrang verlenen aan de kruisende weg; bij B7 eerst stoppen (RVV art. 80; Bijlage 1 RVV)",
+        "Afslaand verkeer laat verkeer op dezelfde weg voorgaan; linksaf laat tegemoetkomend rechtsaf voorgaan; voor trams geldt dit niet (RVV art. 18)",
+        "Bij een bijzondere manoeuvre (wegrijden, uitrit, invoegen, keren, rijstrook wisselen) laat je al het overige verkeer voorgaan (RVV art. 54)",
+        "Blinden met een witte stok met rode ring(en) en voetgangers op of bij een zebrapad laat je voorgaan (RVV art. 49)",
+        "Een voorrangsvoertuig (blauw licht én tweetonige hoorn) laat je altijd voorgaan (RVV art. 29, art. 50)",
+        "Binnen de bebouwde kom laat je een bus van de halte wegrijden; bij een stilstaande tram of bus geef je passagiers ruimte (RVV art. 56, art. 52)"
+      ],
+      "ezelsbruggetjes": [
+        "Rechts is de baas, tenzij er een bord, tanden of een tram tussen komt.",
+        "Zand wacht op asfalt.",
+        "Wie iets bijzonders doet, wacht: wegrijden, keren, invoegen, uitrit uit.",
+        "Blauw én toeter? Opzij! Alleen blauw? Wel opletten, maar geen wettelijke voorrang.",
+        "Wie afslaat, wacht op wie rechtdoor gaat."
+      ]
+    }
+  ],
+  "vragen": [
+    {
+      "id": "rangorde-001",
+      "module": "rangorde",
+      "type": "mk",
+      "vraag": "Je nadert een kruispunt. Het verkeerslicht voor jou staat op groen. Bij hetzelfde kruispunt staat voor jou ook bord B6 (verleen voorrang). Wat geldt?",
+      "opties": [
+        "Bord B6: je verleent voorrang aan de kruisende weg",
+        "Het verkeerslicht: je mag doorrijden",
+        "Verkeer van rechts gaat voor"
+      ],
+      "antwoord": 1,
+      "uitleg": "Verkeerslichten gaan boven verkeerstekens die de voorrang regelen. Zolang het licht werkt, telt het licht en niet het voorrangsbord.",
+      "bron": "RVV art. 64",
+      "niveau": 2
+    },
+    {
+      "id": "rangorde-002",
+      "module": "rangorde",
+      "type": "mk",
+      "vraag": "Het verkeerslicht voor jou staat op groen, maar een herkenbare politieagent geeft je een stopteken. Wat doe je?",
+      "opties": [
+        "Stoppen",
+        "Doorrijden, want je hebt groen",
+        "Langzaam doorrijden en de agent voorzichtig passeren"
+      ],
+      "antwoord": 0,
+      "uitleg": "Aanwijzingen van een bevoegde ambtenaar gaan boven verkeerstekens (zoals verkeerslichten) en boven verkeersregels. Je moet ze opvolgen.",
+      "bron": "RVV art. 84; art. 82 lid 1a",
+      "niveau": 1
+    },
+    {
+      "id": "rangorde-003",
+      "module": "rangorde",
+      "type": "mk",
+      "vraag": "Welke volgorde, van hoogste naar laagste, geldt bij het regelen van de voorrang op een kruispunt?",
+      "opties": [
+        "Verkeersregels – verkeersborden – verkeerslichten – aanwijzingen",
+        "Verkeerslichten – aanwijzingen – verkeersborden – verkeersregels",
+        "Aanwijzingen – verkeerslichten – verkeersborden – verkeersregels",
+        "Aanwijzingen – verkeersborden – verkeerslichten – verkeersregels"
+      ],
+      "antwoord": 2,
+      "uitleg": "Aanwijzingen gaan boven alles (art. 84). Verkeerslichten gaan boven voorrangsborden (art. 64) en verkeerstekens gaan boven de algemene regels zoals 'rechts gaat voor' (art. 63).",
+      "bron": "RVV art. 84, art. 64 en art. 63",
+      "niveau": 2
+    },
+    {
+      "id": "rangorde-004",
+      "module": "rangorde",
+      "type": "mk",
+      "vraag": "Het verkeerslicht op een kruispunt knippert alleen geel. Voor jou staat bord B6 (verleen voorrang). Van links en van rechts naderen auto's. Wat doe je?",
+      "opties": [
+        "Doorrijden, want verkeerslichten gaan boven borden",
+        "Voorrang verlenen aan het verkeer op de kruisende weg",
+        "Alleen het verkeer van rechts voor laten gaan"
+      ],
+      "antwoord": 1,
+      "uitleg": "Geel knipperlicht betekent alleen: gevaarlijk punt, voorzichtigheid geboden. Het geeft geen opdracht om door te rijden, dus er is niets dat het bord tegenspreekt en het bord B6 regelt de voorrang.",
+      "bron": "RVV art. 75; art. 64; Bijlage 1 RVV, bord B6",
+      "niveau": 3
+    },
+    {
+      "id": "rangorde-005",
+      "module": "rangorde",
+      "type": "getal",
+      "vraag": "Je rijdt buiten de bebouwde kom op een gewone weg (geen autoweg of autosnelweg) en passeert dit bord. Wat is vanaf hier je maximumsnelheid?",
+      "antwoord": 60,
+      "eenheid": "km/u",
+      "uitleg": "Zonder bord geldt hier 80 km/u. Een verkeersbord gaat echter boven de algemene snelheidsregel, dus nu geldt 60 km/u.",
+      "bron": "RVV art. 63; art. 21 onder a; Bijlage 1 RVV, bord A1",
+      "niveau": 1,
+      "bord": "A1",
+      "bordWaarde": 60
+    },
+    {
+      "id": "rangorde-006",
+      "module": "rangorde",
+      "type": "mk",
+      "vraag": "Bij wegwerkzaamheden zijn tijdelijke strepen op het wegdek aangebracht. Ze lopen anders dan de vaste strepen, die ook nog zichtbaar zijn. Welke strepen volg je?",
+      "opties": [
+        "De vaste strepen",
+        "Je mag zelf kiezen",
+        "De tijdelijke strepen"
+      ],
+      "antwoord": 2,
+      "uitleg": "Tijdelijk aangebrachte verkeerstekens op het wegdek gaan boven de andere markeringen op die plek als ze elkaar tegenspreken.",
+      "bron": "RVV art. 63a",
+      "niveau": 2
+    },
+    {
+      "id": "rangorde-007",
+      "module": "rangorde",
+      "type": "mk",
+      "vraag": "Het verkeerslicht voor jou staat op rood. Een bevoegde, herkenbare verkeersregelaar gebaart dat je moet doorrijden. Wat doe je?",
+      "opties": [
+        "Doorrijden zoals de verkeersregelaar aangeeft",
+        "Wachten tot het licht op groen springt",
+        "De verkeersregelaar negeren, alleen politie mag aanwijzingen geven"
+      ],
+      "antwoord": 0,
+      "uitleg": "Je moet aanwijzingen opvolgen van bevoegde en herkenbare verkeersregelaars, niet alleen van politie. Aanwijzingen gaan boven verkeerslichten.",
+      "bron": "RVV art. 84; art. 82 lid 1c",
+      "niveau": 2
+    },
+    {
+      "id": "rangorde-008",
+      "module": "rangorde",
+      "type": "getal",
+      "vraag": "Op de autosnelweg staat langs de weg een bord met een maximumsnelheid van 120 km/u. Het elektronische signaleringsbord boven jouw rijstrook toont op dat moment 100. Hoe hard mag je maximaal rijden?",
+      "antwoord": 100,
+      "eenheid": "km/u",
+      "uitleg": "Als een gewoon bord en een elektronisch signaleringsbord allebei een maximumsnelheid aangeven, geldt de laagste van de twee.",
+      "bron": "RVV art. 63b lid 2",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-001",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je rijdt rechtdoor op een kruispunt zonder borden, haaientanden of verkeerslichten. Van rechts nadert een auto. Wie gaat eerst?",
+      "opties": [
+        "Jij",
+        "De auto van rechts",
+        "Wie het eerst bij het kruispunt is"
+      ],
+      "antwoord": 1,
+      "uitleg": "Op een kruispunt zonder voorrangsregeling verleen je voorrang aan verkeer dat van rechts komt.",
+      "bron": "RVV art. 15 lid 1",
+      "niveau": 1
+    },
+    {
+      "id": "voorrang-002",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je rijdt op een geasfalteerde weg en nadert een kruising met een zandpad. Van rechts komt een fietser over het zandpad. Er staan geen borden of haaientanden. Wie gaat eerst?",
+      "opties": [
+        "Jij",
+        "De fietser, want die komt van rechts",
+        "Wie het snelst rijdt"
+      ],
+      "antwoord": 0,
+      "uitleg": "Wie op een onverharde weg rijdt, verleent voorrang aan verkeer op een verharde weg. Dat is een uitzondering op 'rechts gaat voor'.",
+      "bron": "RVV art. 15 lid 2a",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-003",
+      "module": "voorrang",
+      "type": "jn",
+      "vraag": "Op een kruispunt zonder borden, haaientanden of verkeerslichten nadert van links een tram. Mag jij als eerste het kruispunt over?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Op kruispunten verleen je voorrang aan een tram, ook als die van links komt. Dat is een uitzondering op 'rechts gaat voor'.",
+      "bron": "RVV art. 15 lid 2b",
+      "niveau": 1
+    },
+    {
+      "id": "voorrang-004",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Vlak voor een kruispunt staan haaientanden op jouw weghelft. Van links nadert een auto op de kruisende weg. Wat doe je?",
+      "opties": [
+        "Doorrijden, want verkeer van links moet wachten",
+        "Alleen verkeer van rechts voor laten gaan",
+        "Voorrang verlenen aan de auto van links"
+      ],
+      "antwoord": 2,
+      "uitleg": "Haaientanden betekenen dat je voorrang verleent aan alle bestuurders op de kruisende weg, van links én van rechts.",
+      "bron": "RVV art. 80",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-005",
+      "module": "voorrang",
+      "type": "jn",
+      "vraag": "Je nadert dit bord. Het kruispunt is goed te overzien en er komt niemand aan. Moet je toch stoppen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Dit bord betekent: stop, en verleen voorrang aan bestuurders op de kruisende weg. Stoppen is altijd verplicht, ook als de weg vrij is; is er een stopstreep, dan stop je daarvoor.",
+      "bron": "Bijlage 1 RVV, bord B7; RVV art. 79",
+      "niveau": 1,
+      "bord": "B7"
+    },
+    {
+      "id": "voorrang-006",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je slaat op een kruispunt linksaf. Een tegenligger slaat op hetzelfde kruispunt rechtsaf. Wie gaat eerst?",
+      "opties": [
+        "De tegenligger",
+        "Jij",
+        "Wie het eerst richting aangaf"
+      ],
+      "antwoord": 0,
+      "uitleg": "Wie linksaf slaat, laat tegemoetkomende bestuurders die op hetzelfde kruispunt rechtsaf slaan voorgaan.",
+      "bron": "RVV art. 18 lid 2",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-007",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je slaat rechtsaf. Op het fietspad rechts naast je rijdt een fietser rechtdoor. Wie gaat eerst?",
+      "opties": [
+        "Jij, want je geeft richting aan",
+        "Wie het eerst bij de bocht is",
+        "De fietser"
+      ],
+      "antwoord": 2,
+      "uitleg": "Wie afslaat, laat verkeer op dezelfde weg voorgaan dat naast hem of dicht achter hem rijdt. Het fietspad hoort bij dezelfde weg.",
+      "bron": "RVV art. 18 lid 1; WVW art. 1 lid 1b",
+      "niveau": 1
+    },
+    {
+      "id": "voorrang-008",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je rijdt een uitrit uit om de weg op te gaan. Op het trottoir loopt een voetganger langs. Wat doe je?",
+      "opties": [
+        "De voetganger laten voorgaan",
+        "Doorrijden, voetgangers moeten zelf uitkijken",
+        "Claxonneren en doorrijden"
+      ],
+      "antwoord": 0,
+      "uitleg": "Uit een uitrit de weg oprijden is een bijzondere manoeuvre: je laat al het overige verkeer voorgaan. 'Verkeer' betekent alle weggebruikers, dus ook voetgangers.",
+      "bron": "RVV art. 54; art. 1 (verkeer)",
+      "niveau": 1
+    },
+    {
+      "id": "voorrang-009",
+      "module": "voorrang",
+      "type": "jn",
+      "vraag": "Een ambulance rijdt met blauw zwaailicht, maar zonder sirene (tweetonige hoorn). Ben je volgens de wet verplicht hem voorrang te verlenen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Een voertuig is pas een voorrangsvoertuig als het blauw licht én de tweetonige hoorn voert. Zonder sirene geldt de voorrangsplicht dus niet. Je mag wel geen gevaar of hinder veroorzaken, en het is verstandig ruimte te maken.",
+      "bron": "RVV art. 1 (voorrangsvoertuig), art. 29 lid 1, art. 50; WVW art. 5",
+      "niveau": 3
+    },
+    {
+      "id": "voorrang-010",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je rijdt op een rotonde. Bij de ingangen staat alleen dit bord; er zijn geen haaientanden en geen voorrangsborden. Een auto wil van rechts de rotonde oprijden. Wie gaat eerst?",
+      "opties": [
+        "Jij, want je zit al op de rotonde",
+        "De auto die de rotonde oprijdt",
+        "Wie het grootst is"
+      ],
+      "antwoord": 1,
+      "uitleg": "Dit bord geeft alleen de verplichte rijrichting aan, het regelt geen voorrang. Dan geldt de hoofdregel: verkeer van rechts gaat voor.",
+      "bron": "RVV art. 15 lid 1; Bijlage 1 RVV, bord D1",
+      "niveau": 3,
+      "bord": "D1"
+    },
+    {
+      "id": "voorrang-011",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je wilt met de auto rechtdoor op een kruispunt van twee geasfalteerde wegen, zonder borden, haaientanden of verkeerslichten. Van rechts nadert een fietser. Wie gaat eerst?",
+      "opties": [
+        "Jij, want een auto is sneller",
+        "De fietser",
+        "Jij, want je rijdt op de rijbaan"
+      ],
+      "antwoord": 1,
+      "uitleg": "'Rechts gaat voor' geldt voor alle bestuurders, dus ook voor fietsers. De fietser komt van rechts en gaat eerst.",
+      "bron": "RVV art. 15 lid 1; art. 1 (bestuurders)",
+      "niveau": 1
+    },
+    {
+      "id": "voorrang-012",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je rijdt rechtdoor over een kruispunt. Van links nadert een tram. Voor de tram staat vlak voor het kruispunt bord B6 (verleen voorrang); voor jou staat geen bord. Wie gaat eerst?",
+      "opties": [
+        "De tram, want een tram heeft altijd voorrang",
+        "De tram, want die kan niet uitwijken",
+        "Jij"
+      ],
+      "antwoord": 2,
+      "uitleg": "Normaal gaat een tram op een kruispunt voor, maar verkeerstekens gaan boven verkeersregels. Het bord geldt ook voor de trambestuurder, dus die verleent jou voorrang.",
+      "bron": "RVV art. 63; art. 15 lid 2b; Bijlage 1 RVV, bord B6",
+      "niveau": 3
+    },
+    {
+      "id": "voorrang-013",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je wilt op een kruispunt linksaf. Een tegenligger op dezelfde weg wil rechtdoor. Wie gaat eerst?",
+      "opties": [
+        "De tegenligger",
+        "Jij, want je hebt al voorgesorteerd",
+        "Wie van rechts komt"
+      ],
+      "antwoord": 0,
+      "uitleg": "Wie afslaat, laat verkeer voorgaan dat hem op dezelfde weg tegemoet komt.",
+      "bron": "RVV art. 18 lid 1",
+      "niveau": 1
+    },
+    {
+      "id": "voorrang-014",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je hebt richting aangegeven en wilt linksaf een zijweg in. Een bromfietser rijdt links dicht achter je en begint je in te halen. Wat doe je?",
+      "opties": [
+        "Afslaan, want jij gaf als eerste richting aan",
+        "De bromfietser eerst laten passeren",
+        "Claxonneren zodat de bromfietser remt"
+      ],
+      "antwoord": 1,
+      "uitleg": "Wie afslaat, moet verkeer op dezelfde weg voor laten gaan dat naast hem of links of rechts dicht achter hem rijdt. Richting aangeven geeft je geen voorrang.",
+      "bron": "RVV art. 18 lid 1",
+      "niveau": 3
+    },
+    {
+      "id": "voorrang-015",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je rijdt rechtdoor over een kruispunt zonder borden of verkeerslichten. Een tegemoetkomende tram slaat op dit kruispunt linksaf en kruist daarbij jouw weg. Wie gaat eerst?",
+      "opties": [
+        "De tram",
+        "Jij, want afslaand verkeer moet rechtdoorgaand verkeer voor laten gaan",
+        "Jij, want je komt voor de tram van rechts"
+      ],
+      "antwoord": 0,
+      "uitleg": "De regel dat afslaand verkeer moet wachten, geldt niet voor trams. Op een kruispunt verleen je voorrang aan de tram.",
+      "bron": "RVV art. 18 lid 3; art. 15 lid 2b",
+      "niveau": 3
+    },
+    {
+      "id": "voorrang-016",
+      "module": "voorrang",
+      "type": "jn",
+      "vraag": "Iemand met een witte stok met rode ringen steekt de straat over, niet bij een zebrapad. Moet je hem voor laten gaan?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Blinden met een witte stok met één of meer rode ringen moet je altijd voor laten gaan, ook buiten een oversteekplaats. Hetzelfde geldt voor iedereen die zich moeilijk voortbeweegt.",
+      "bron": "RVV art. 49 lid 1",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-017",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je nadert een zebrapad zonder verkeerslichten. Een voetganger staat aan de rand en wil duidelijk oversteken. Wat doe je?",
+      "opties": [
+        "Doorrijden, want hij staat nog niet op het zebrapad",
+        "Claxonneren zodat hij blijft staan",
+        "Stoppen en hem laten oversteken"
+      ],
+      "antwoord": 2,
+      "uitleg": "Je laat voetgangers voorgaan die op een oversteekplaats oversteken én voetgangers die kennelijk op het punt staan dat te doen.",
+      "bron": "RVV art. 49 lid 2",
+      "niveau": 1
+    },
+    {
+      "id": "voorrang-018",
+      "module": "voorrang",
+      "type": "jn",
+      "vraag": "Bij een zebrapad staat iemand die zijn fiets aan de hand meevoert en duidelijk wil oversteken. Moet je hem voor laten gaan?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Wie te voet een fiets aan de hand meevoert, valt onder de regels voor voetgangers. Bij een zebrapad laat je hem dus voorgaan.",
+      "bron": "RVV art. 2 lid 2; art. 49 lid 2",
+      "niveau": 3
+    },
+    {
+      "id": "voorrang-019",
+      "module": "voorrang",
+      "type": "jn",
+      "vraag": "Bij een voetgangersoversteekplaats met verkeerslichten heb jij groen. Voor de voetgangers brandt rood. Een voetganger wacht aan de stoeprand. Moet je stoppen om hem voor te laten gaan?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "De plicht om voetgangers bij een oversteekplaats voor te laten gaan, vervalt als voor hen een rood voetgangerslicht geldt. Stapt iemand toch de weg op, dan moet je uiteraard gevaar voorkomen.",
+      "bron": "RVV art. 49 lid 4; WVW art. 5",
+      "niveau": 3
+    },
+    {
+      "id": "voorrang-020",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "De overweglichten knipperen wit: er nadert geen trein. Vlak achter de overweg staat een file, waardoor je niet helemaal van het spoor af kunt komen. Wat doe je?",
+      "opties": [
+        "Op de overweg gaan staan, want er komt toch geen trein",
+        "Voor de overweg wachten tot je er in één keer helemaal overheen kunt",
+        "Langzaam de overweg op rijden en daar met alarmlichten wachten"
+      ],
+      "antwoord": 1,
+      "uitleg": "Je mag een overweg alleen oprijden als je direct kunt doorrijden en de overweg helemaal vrij kunt maken.",
+      "bron": "RVV art. 15a lid 1; art. 71 onder a",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-021",
+      "module": "voorrang",
+      "type": "jn",
+      "vraag": "Op een kruispunt zonder borden rijdt een uitvaartstoet van auto's langs. Jij komt van rechts. Mag je tussen de auto's van de stoet door het kruispunt oversteken?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "uitleg": "Een uitvaartstoet van motorvoertuigen (en een militaire colonne) mag je niet doorsnijden, ook niet als je van rechts komt.",
+      "bron": "RVV art. 16",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-022",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je rijdt binnen de bebouwde kom. Een bus staat bij een halte en zet zijn richtingaanwijzer aan om weg te rijden. Wat doe je?",
+      "opties": [
+        "Doorrijden, de bus moet wachten tot de weg vrij is",
+        "Claxonneren om te laten weten dat je eraan komt",
+        "De bus de gelegenheid geven weg te rijden"
+      ],
+      "antwoord": 2,
+      "uitleg": "Binnen de bebouwde kom moet je een bus die met zijn richtingaanwijzer aangeeft te willen wegrijden, de gelegenheid geven om van de halte weg te rijden.",
+      "bron": "RVV art. 56 lid 1",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-023",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Een tram staat stil bij een halte. Passagiers stappen in en uit aan de kant waar jij langs wilt rijden. Wat doe je?",
+      "opties": [
+        "Langzaam tussen de passagiers door rijden",
+        "Claxonneren en doorrijden",
+        "De passagiers de gelegenheid geven in en uit te stappen"
+      ],
+      "antwoord": 2,
+      "uitleg": "Wie een stilstaande tram of bus wil voorbijrijden aan de kant waar mensen in- en uitstappen, moet hun daartoe de gelegenheid geven.",
+      "bron": "RVV art. 52",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-024",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je staat geparkeerd langs de weg en wilt wegrijden. Van achteren nadert een fietser. Wie gaat eerst?",
+      "opties": [
+        "De fietser",
+        "Jij, want je geeft richting aan",
+        "Wie het eerst in beweging komt"
+      ],
+      "antwoord": 0,
+      "uitleg": "Wegrijden is een bijzondere manoeuvre: je laat al het overige verkeer voorgaan. Richting aangeven is verplicht, maar geeft je geen voorrang.",
+      "bron": "RVV art. 54; art. 55",
+      "niveau": 1
+    },
+    {
+      "id": "voorrang-025",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je rijdt over de invoegstrook van een autosnelweg en wilt de doorgaande rijbaan op. Op de rechterrijstrook rijdt een vrachtauto naast je. Wie moet wie voor laten gaan?",
+      "opties": [
+        "Jij moet de vrachtauto voor laten gaan",
+        "De vrachtauto moet jou laten invoegen",
+        "Wie het snelst rijdt, gaat eerst"
+      ],
+      "antwoord": 0,
+      "uitleg": "Van de invoegstrook de doorgaande rijbaan oprijden is een bijzondere manoeuvre. Je laat het verkeer op de doorgaande rijbaan voorgaan.",
+      "bron": "RVV art. 54",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-026",
+      "module": "voorrang",
+      "type": "jn",
+      "vraag": "Mag je vlak voor of op een rotonde een ander voertuig rechts inhalen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 0,
+      "uitleg": "Vlak voor en op rotondes is rechts inhalen uitdrukkelijk toegestaan. Bestuurders van motorvoertuigen mogen daar ook anders dan aan de rechterkant van de rijbaan rijden.",
+      "bron": "RVV art. 48; art. 47",
+      "niveau": 2
+    },
+    {
+      "id": "voorrang-027",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je wilt een rotonde oprijden. Bij de ingang staat dit bord. Op de rotonde nadert van links een auto. Wie gaat eerst?",
+      "opties": [
+        "Jij, want je komt van rechts",
+        "De auto op de rotonde",
+        "Wie het eerst bij de ingang is"
+      ],
+      "antwoord": 1,
+      "uitleg": "Dit bord betekent: verleen voorrang aan bestuurders op de kruisende weg, hier dus het verkeer op de rotonde. Het bord gaat boven de regel 'rechts gaat voor'.",
+      "bron": "Bijlage 1 RVV, bord B6; RVV art. 63",
+      "niveau": 2,
+      "bord": "B6"
+    },
+    {
+      "id": "voorrang-028",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Wat betekent dit bord?",
+      "opties": [
+        "Einde voorrangsweg",
+        "Voorrangskruispunt",
+        "Voorrangsweg"
+      ],
+      "antwoord": 2,
+      "uitleg": "Dit bord geeft aan dat je op een voorrangsweg rijdt. Het bord voor het einde daarvan is B2.",
+      "bron": "Bijlage 1 RVV, bord B1",
+      "niveau": 1,
+      "bord": "B1"
+    },
+    {
+      "id": "voorrang-029",
+      "module": "voorrang",
+      "type": "mk",
+      "vraag": "Je nadert een kruispunt en ziet dit bord. Wat betekent het?",
+      "opties": [
+        "Voorrangskruispunt: op het volgende kruispunt heb jij voorrang",
+        "Verleen voorrang aan bestuurders op de kruisende weg",
+        "Gevaarlijk kruispunt, rechts gaat voor"
+      ],
+      "antwoord": 0,
+      "uitleg": "Dit is bord B3, 'voorrangskruispunt'. Het kondigt aan dat jij op het kruispunt dat volgt voorrang hebt. Voorrang verlenen wordt aangegeven met B6 of B7.",
+      "bron": "Bijlage 1 RVV, bord B3",
+      "niveau": 1,
+      "bord": "B3"
+    },
+    {
+      "id": "voorrang-030",
+      "module": "voorrang",
+      "type": "gevaar",
+      "vraag": "Je rijdt 30 km/u in een woonwijk en bent nog 15 meter van een kruispunt van twee straten, zonder borden, haaientanden of verkeerslichten. Van rechts nadert een fietser die ongeveer even ver van het kruispunt is en rechtdoor wil. Wat doe je?",
+      "opties": [
+        "Remmen",
+        "Gas loslaten",
+        "Niets doen"
+      ],
+      "antwoord": 0,
+      "uitleg": "De fietser komt van rechts en heeft voorrang. Op 15 meter is gas loslaten niet genoeg om hem zeker voor te laten gaan; je moet remmen.",
+      "bron": "RVV art. 15 lid 1; art. 19",
+      "niveau": 2
+    }
+  ]
+}
