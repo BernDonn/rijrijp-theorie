@@ -84,7 +84,6 @@
 
     <section class="section faq"><div class="wrap">
       <h2>Veelgestelde vragen</h2>
-      <details><summary>Zijn dit echte CBR-vragen?</summary><p>Nee. Alle vragen zijn zelf geschreven op basis van de officiële wetteksten (RVV 1990, Wegenverkeerswet, Reglement rijbewijzen, Regeling voertuigen). Bij elke vraag staat het artikel waar de regel vandaan komt.</p></details>
       <details><summary>Hoe werkt het echte examen?</summary><p>Je krijgt 50 examenvragen en 2 testvragen die niet meetellen, in 30 minuten (met verlengd examen 45 minuten). Je slaagt met minimaal 44 goed. Kennis, inzicht en gevaarherkenning zitten door elkaar.</p></details>
       <details><summary>Wordt mijn voortgang bewaard?</summary><p>Ja, op dit apparaat in je browser. Er gaat niets naar een server.</p></details>
     </div></section>`;
