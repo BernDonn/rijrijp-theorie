@@ -5,17 +5,38 @@
     {
       "titel": "De vaste volgorde",
       "blokken": [
-        { "tekst": "In het verkeer krijg je opdrachten op vier manieren:\n- **Aanwijzingen**: een agent of verkeersregelaar die met gebaren of met woorden zegt wat je moet doen.\n- **Verkeerslichten**: rood, geel en groen.\n- **Verkeerstekens**: borden en strepen of tekens op de weg, zoals haaientanden.\n- **Verkeersregels**: de algemene regels uit de wet, zoals 'rechts gaat voor' of 80 km/u op een gewone weg buiten de bebouwde kom.\n\nMeestal zeggen ze allemaal hetzelfde. Maar spreken ze elkaar tegen, dan geldt een vaste volgorde. Wat hoger staat, wint." },
-        { "regel": "Van hoog naar laag:\n1. Aanwijzingen van bevoegde personen gaan boven verkeerstekens en verkeersregels.\n2. Verkeerslichten gaan boven verkeerstekens die de voorrang regelen.\n3. Verkeerstekens gaan boven verkeersregels, als die regels er niet mee samengaan.\n4. Pas als er niets anders is, gelden de algemene verkeersregels.", "bron": "RVV art. 84, 64 en 63" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 16, "haaientanden": true }, "licht": "groen", "borden": [ { "code": "B6", "z": 10 } ], "objecten": [ { "type": "voetganger", "x": 0, "z": 17, "richting": "tegen", "label": "Agent" } ], "snelheid": 20, "alt": "Kruispunt met een agent, een groen verkeerslicht, bord B6 en haaientanden" }, "onderschrift": "Agent, verkeerslicht, bord en haaientanden tegelijk: de agent staat het hoogst. Wat hij aangeeft, doe je." },
-        { "tip": "Mens > machine > metaal > papier: de agent gaat voor het verkeerslicht, het licht voor het bord, het bord voor de wet." },
-        { "letop": "Kijk op het examen goed naar alles wat in beeld staat. Staat er een agent of verkeersregelaar, dan bepaalt hij wat je doet. Zie je geen persoon, kijk dan naar het verkeerslicht, daarna naar de borden en pas als laatste naar de algemene regels." }
+        {
+          "tekst": "In het verkeer krijg je opdrachten op vier manieren:\n- **Aanwijzingen**: een agent of verkeersregelaar die met gebaren of met woorden zegt wat je moet doen.\n- **Verkeerslichten**: rood, geel en groen.\n- **Verkeerstekens**: borden en strepen of tekens op de weg, zoals haaientanden.\n- **Verkeersregels**: de algemene regels uit de wet, zoals 'rechts gaat voor' of 80 km/u op een gewone weg buiten de bebouwde kom.\n\nMeestal zeggen ze allemaal hetzelfde. Maar spreken ze elkaar tegen, dan geldt een vaste volgorde. Wat hoger staat, wint."
+        },
+        {
+          "regel": "Van hoog naar laag:\n1. Aanwijzingen van bevoegde personen gaan boven verkeerstekens en verkeersregels.\n2. Verkeerslichten gaan boven verkeerstekens die de voorrang regelen.\n3. Verkeerstekens gaan boven verkeersregels, als die regels er niet mee samengaan.\n4. Pas als er niets anders is, gelden de algemene verkeersregels.",
+          "bron": "RVV art. 84, 64 en 63"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_01_volgorde.jpg",
+            "snelheid": 20,
+            "alt": "Kruispunt met een agent, een groen verkeerslicht, bord B6 en haaientanden"
+          },
+          "onderschrift": "Agent, verkeerslicht, bord en haaientanden tegelijk: de agent staat het hoogst. Wat hij aangeeft, doe je."
+        },
+        {
+          "tip": "Mens > machine > metaal > papier: de agent gaat voor het verkeerslicht, het licht voor het bord, het bord voor de wet."
+        },
+        {
+          "letop": "Kijk op het examen goed naar alles wat in beeld staat. Staat er een agent of verkeersregelaar, dan bepaalt hij wat je doet. Zie je geen persoon, kijk dan naar het verkeerslicht, daarna naar de borden en pas als laatste naar de algemene regels."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Wat gaat het hoogst in de rangorde, van hoog naar laag?",
-          "opties": ["Verkeerslichten – aanwijzingen – verkeersborden – verkeersregels", "Aanwijzingen – verkeerslichten – verkeersborden – verkeersregels", "Verkeersborden – verkeerslichten – verkeersregels – aanwijzingen"],
+          "opties": [
+            "Verkeerslichten – aanwijzingen – verkeersborden – verkeersregels",
+            "Aanwijzingen – verkeerslichten – verkeersborden – verkeersregels",
+            "Verkeersborden – verkeerslichten – verkeersregels – aanwijzingen"
+          ],
           "antwoord": 1,
           "uitleg": "Aanwijzingen van bevoegde personen staan bovenaan. Daarna komen verkeerslichten, die boven voorrangsborden gaan. Borden gaan weer boven de algemene verkeersregels.",
           "bron": "RVV art. 84, 64 en 63"
@@ -23,7 +44,11 @@
         {
           "type": "mk",
           "vraag": "Op een kruispunt staan geen agent, geen verkeerslichten, geen borden en er zijn geen haaientanden. Wat bepaalt dan wie voorgaat?",
-          "opties": ["Wie het eerst bij het kruispunt is", "Wie het hardst rijdt", "De algemene verkeersregels, zoals 'rechts gaat voor'"],
+          "opties": [
+            "Wie het eerst bij het kruispunt is",
+            "Wie het hardst rijdt",
+            "De algemene verkeersregels, zoals 'rechts gaat voor'"
+          ],
           "antwoord": 2,
           "uitleg": "Als er geen aanwijzingen, verkeerslichten of verkeerstekens zijn, gelden de algemene verkeersregels. Op een kruispunt is dat: verkeer van rechts gaat voor.",
           "bron": "RVV art. 15 lid 1; art. 63"
@@ -33,27 +58,59 @@
     {
       "titel": "Aanwijzingen en stoptekens",
       "blokken": [
-        { "tekst": "Een **aanwijzing** is een opdracht die iemand je geeft met gebaren of met woorden. Je moet aanwijzingen opvolgen van:\n- bevoegde en herkenbare ambtenaren, zoals de politie\n- militairen van de Koninklijke Marechaussee\n- bevoegde en herkenbare verkeersregelaars\n\nDe aanwijzing gaat boven alles: boven het verkeerslicht, boven de borden en boven de verkeersregels. Geeft een agent een stopteken terwijl jij groen hebt, dan stop je. Wenkt een verkeersregelaar dat je moet doorrijden terwijl jij rood hebt, dan rijd je door." },
-        { "regel": "Weggebruikers moeten de aanwijzingen opvolgen van bevoegde en herkenbare ambtenaren, de Koninklijke Marechaussee en bevoegde en herkenbare verkeersregelaars. Aanwijzingen gaan boven verkeerstekens en verkeersregels.", "bron": "RVV art. 82 lid 1 en art. 84; WVW art. 12" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 16 }, "licht": "rood", "objecten": [ { "type": "voetganger", "x": 0, "z": 17, "richting": "tegen", "label": "Verkeersregelaar" } ], "snelheid": 15, "alt": "Kruispunt met een rood verkeerslicht en een verkeersregelaar" }, "onderschrift": "Het licht is rood, maar de verkeersregelaar wenkt je door: je volgt de verkeersregelaar." },
-        { "tekst": "Je moet ook **stoppen** als je een stopteken krijgt met:\n- een **rode lamp**\n- een verlicht bord op een voertuig van de politie of van Rijkswaterstaat met de woorden **'stop'** of **'stop politie'** in rode letters\n\nOok teksten in verlichte borden op auto's of motoren van onder andere de politie en Rijkswaterstaat zijn aanwijzingen die je moet opvolgen." },
-        { "regel": "Je moet stoppen als iemand je een stopteken geeft met een rode lamp, of met een verlicht bord op een voertuig van de politie of Rijkswaterstaat met de woorden 'stop' of 'stop politie'.", "bron": "RVV art. 83 en 82a" },
-        { "letop": "Geeft een bevoegde en herkenbare **verkeersbrigadier** je een teken om te stoppen, dan moet je dat ook opvolgen." }
+        {
+          "tekst": "Een **aanwijzing** is een opdracht die iemand je geeft met gebaren of met woorden. Je moet aanwijzingen opvolgen van:\n- bevoegde en herkenbare ambtenaren, zoals de politie\n- militairen van de Koninklijke Marechaussee\n- bevoegde en herkenbare verkeersregelaars\n\nDe aanwijzing gaat boven alles: boven het verkeerslicht, boven de borden en boven de verkeersregels. Geeft een agent een stopteken terwijl jij groen hebt, dan stop je. Wenkt een verkeersregelaar dat je moet doorrijden terwijl jij rood hebt, dan rijd je door."
+        },
+        {
+          "regel": "Weggebruikers moeten de aanwijzingen opvolgen van bevoegde en herkenbare ambtenaren, de Koninklijke Marechaussee en bevoegde en herkenbare verkeersregelaars. Aanwijzingen gaan boven verkeerstekens en verkeersregels.",
+          "bron": "RVV art. 82 lid 1 en art. 84; WVW art. 12"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_02_regelaar_rood.jpg",
+            "snelheid": 15,
+            "alt": "Kruispunt met een rood verkeerslicht en een verkeersregelaar die doorwenkt"
+          },
+          "onderschrift": "Het licht is rood, maar de verkeersregelaar wenkt je door: je volgt de verkeersregelaar."
+        },
+        {
+          "tekst": "Je moet ook **stoppen** als je een stopteken krijgt met:\n- een **rode lamp**\n- een verlicht bord op een voertuig van de politie of van Rijkswaterstaat met de woorden **'stop'** of **'stop politie'** in rode letters\n\nOok teksten in verlichte borden op auto's of motoren van onder andere de politie en Rijkswaterstaat zijn aanwijzingen die je moet opvolgen."
+        },
+        {
+          "regel": "Je moet stoppen als iemand je een stopteken geeft met een rode lamp, of met een verlicht bord op een voertuig van de politie of Rijkswaterstaat met de woorden 'stop' of 'stop politie'.",
+          "bron": "RVV art. 83 en 82a"
+        },
+        {
+          "letop": "Geeft een bevoegde en herkenbare **verkeersbrigadier** je een teken om te stoppen, dan moet je dat ook opvolgen."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Het verkeerslicht voor jou is groen. De agent op het kruispunt geeft je een stopteken. Mag je doorrijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 15 }, "licht": "groen", "objecten": [ { "type": "voetganger", "x": 0, "z": 16, "richting": "tegen", "label": "Agent" } ], "snelheid": 30 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_03_agent_groen.jpg",
+            "snelheid": 30,
+            "alt": "Kruispunt met groen verkeerslicht en een agent die een stopteken geeft"
+          },
           "uitleg": "Aanwijzingen van een bevoegde en herkenbare agent gaan boven verkeerslichten. Je stopt dus, ook al heb je groen.",
           "bron": "RVV art. 82 lid 1 en art. 84"
         },
         {
           "type": "mk",
           "vraag": "Achter je rijdt een politieauto. Op het dak licht in rode letters 'STOP POLITIE' op. Wat doe je?",
-          "opties": ["Doorrijden tot je thuis bent", "Op een veilige plek stoppen", "Alleen langzamer gaan rijden"],
+          "opties": [
+            "Doorrijden tot je thuis bent",
+            "Op een veilige plek stoppen",
+            "Alleen langzamer gaan rijden"
+          ],
           "antwoord": 1,
           "uitleg": "Een verlicht bord met 'stop politie' op een politievoertuig is een stopteken. Dat moet je opvolgen: je stopt.",
           "bron": "RVV art. 83"
@@ -63,30 +120,74 @@
     {
       "titel": "Verkeerslichten gaan boven voorrangsborden",
       "blokken": [
-        { "tekst": "Op veel kruispunten staan verkeerslichten én voorrangsborden of haaientanden. Zolang het verkeerslicht werkt, regelt het **licht** de voorrang. Heb je groen, dan mag je door, ook als er bord B6 of haaientanden voor je staan.\n\nWaarom staan die borden er dan? Voor als het licht niet werkt. **Knippert het licht alleen geel** of is het **uit**, dan geeft het licht geen opdracht. Dan regelen de borden en haaientanden weer de voorrang." },
-        { "regel": "Verkeerslichten gaan boven verkeerstekens die de voorrang regelen.", "bron": "RVV art. 64" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 16, "haaientanden": true }, "licht": "groen", "borden": [ { "code": "B6", "z": 10 } ], "snelheid": 30, "alt": "Groen verkeerslicht met bord B6 en haaientanden" }, "onderschrift": "Groen licht en bord B6: het licht werkt, dus het licht telt. Je mag door." },
-        { "regel": "Geel knipperlicht betekent: gevaarlijk punt, wees voorzichtig. Het zegt niet wie voorgaat.", "bron": "RVV art. 75" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 16, "haaientanden": true }, "licht": "geel-knipper", "borden": [ { "code": "B6", "z": 10 } ], "objecten": [ { "type": "auto", "x": 9, "z": 16.6, "richting": "links", "kleur": "#2a9d8f" } ], "snelheid": 20, "alt": "Geel knipperlicht met bord B6 en een auto van rechts" }, "onderschrift": "Geel knipperlicht: het bord B6 telt. Je verleent voorrang aan het verkeer op de kruisende weg." },
-        { "tip": "Knippert het licht alleen geel, dan zwijgt het licht en spreekt het bord." },
-        { "letop": "Deze regel gaat alleen over borden en tekens die de **voorrang** regelen, zoals B6, B7 en haaientanden. Op het examen staat het bord vaak klein naast het verkeerslicht: kijk eerst welke kleur het licht heeft." }
+        {
+          "tekst": "Op veel kruispunten staan verkeerslichten én voorrangsborden of haaientanden. Zolang het verkeerslicht werkt, regelt het **licht** de voorrang. Heb je groen, dan mag je door, ook als er bord B6 of haaientanden voor je staan.\n\nWaarom staan die borden er dan? Voor als het licht niet werkt. **Knippert het licht alleen geel** of is het **uit**, dan geeft het licht geen opdracht. Dan regelen de borden en haaientanden weer de voorrang."
+        },
+        {
+          "regel": "Verkeerslichten gaan boven verkeerstekens die de voorrang regelen.",
+          "bron": "RVV art. 64"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_04_groen_b6.jpg",
+            "snelheid": 30,
+            "alt": "Groen verkeerslicht met bord B6 en haaientanden"
+          },
+          "onderschrift": "Groen licht en bord B6: het licht werkt, dus het licht telt. Je mag door."
+        },
+        {
+          "regel": "Geel knipperlicht betekent: gevaarlijk punt, wees voorzichtig. Het zegt niet wie voorgaat.",
+          "bron": "RVV art. 75"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_05_geel_rechts.jpg",
+            "snelheid": 20,
+            "alt": "Geel knipperlicht met bord B6, haaientanden en een auto van rechts"
+          },
+          "onderschrift": "Geel knipperlicht: het bord B6 telt. Je verleent voorrang aan het verkeer op de kruisende weg."
+        },
+        {
+          "tip": "Knippert het licht alleen geel, dan zwijgt het licht en spreekt het bord."
+        },
+        {
+          "letop": "Deze regel gaat alleen over borden en tekens die de **voorrang** regelen, zoals B6, B7 en haaientanden. Op het examen staat het bord vaak klein naast het verkeerslicht: kijk eerst welke kleur het licht heeft."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je wilt rechtdoor. Het licht is groen. Moet je voorrang verlenen aan verkeer op de kruisende weg, omdat er bord B6 en haaientanden zijn?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 15, "haaientanden": true }, "licht": "groen", "borden": [ { "code": "B6", "z": 9 } ], "snelheid": 30 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_04_groen_b6.jpg",
+            "snelheid": 30,
+            "alt": "Groen verkeerslicht met bord B6 en haaientanden"
+          },
           "uitleg": "Het verkeerslicht werkt en is groen. Verkeerslichten gaan boven borden en haaientanden die de voorrang regelen. Je mag dus doorrijden.",
           "bron": "RVV art. 64"
         },
         {
           "type": "jn",
           "vraag": "Het verkeerslicht knippert geel. Mag je vóór de auto van links het kruispunt oprijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 15, "haaientanden": true }, "licht": "geel-knipper", "borden": [ { "code": "B6", "z": 9 } ], "objecten": [ { "type": "auto", "x": -8, "z": 15.5, "richting": "rechts", "kleur": "#3a86ff" } ], "snelheid": 20 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_06_geel_links.jpg",
+            "snelheid": 20,
+            "alt": "Geel knipperlicht met bord B6, haaientanden en een auto van links"
+          },
           "uitleg": "Geel knipperlicht zegt alleen: wees voorzichtig. Dan regelen bord B6 en de haaientanden de voorrang. Je laat al het verkeer op de kruisende weg voorgaan, ook van links.",
           "bron": "RVV art. 75, art. 80; Bijlage 1 RVV, bord B6"
         }
@@ -95,13 +196,53 @@
     {
       "titel": "Borden gaan boven de algemene regels",
       "blokken": [
-        { "tekst": "De wet heeft algemene regels voor situaties waar niets staat. Voorbeelden:\n- Op een kruispunt gaat verkeer van rechts voor.\n- Buiten de bebouwde kom mag je op een gewone weg 80 km/u.\n\nStaat er een bord of een teken op de weg dat iets anders zegt, dan geldt het **bord**. Bij bord B3 of B6 geldt 'rechts gaat voor' dus niet. En staat er buiten de bebouwde kom een bord A1 met 60, dan mag je daar niet harder dan 60 km/u." },
-        { "regel": "Verkeerstekens gaan boven verkeersregels, voor zover die regels er niet mee samengaan. Verkeerstekens met een gebod of verbod moet je altijd opvolgen.", "bron": "RVV art. 63 en 62" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "borden": [ { "code": "A1", "waarde": 60, "z": 12 } ], "snelheid": 60, "alt": "Weg buiten de bebouwde kom met bord A1 60" }, "onderschrift": "Buiten de bebouwde kom geldt normaal 80 km/u. Dit bord gaat voor: hier mag je maximaal 60 km/u." },
-        { "beeld": { "type": "borden", "items": [ { "code": "B3", "tekst": "Voorrangskruispunt: jij gaat voor, ook op verkeer van rechts" }, { "code": "B6", "tekst": "Verleen voorrang: ook verkeer van links gaat voor" }, { "code": "A1", "waarde": 60, "tekst": "Maximumsnelheid 60 km/u, ook waar normaal 80 geldt" } ] }, "onderschrift": "Deze borden veranderen een algemene regel." },
-        { "tekst": "Er is één belangrijke grens. Een bord met een **hogere** snelheid geeft je niet altijd meer ruimte. Geldt er voor jouw voertuig een lagere maximumsnelheid, dan blijft die laagste snelheid gelden. Voorbeelden:\n- Rijd je met een personenauto met een aanhangwagen (toegestane maximummassa niet meer dan 3500 kg), dan mag je nooit harder dan **90 km/u**, ook niet als het bord 130 aangeeft.\n- Op een **erf** mag je niet harder dan **15 km/u**." },
-        { "regel": "Geeft een bord een hogere maximumsnelheid aan dan de vaste maximumsnelheid voor jouw voertuig of voor een erf, dan geldt de laagste snelheid.", "bron": "RVV art. 63b lid 1; art. 22 en 45" },
-        { "letop": "Op het examen wordt vaak gevraagd naar je snelheid buiten de bebouwde kom. Staat er een bord in beeld, dan geldt het bord en niet de standaardsnelheid." }
+        {
+          "tekst": "De wet heeft algemene regels voor situaties waar niets staat. Voorbeelden:\n- Op een kruispunt gaat verkeer van rechts voor.\n- Buiten de bebouwde kom mag je op een gewone weg 80 km/u.\n\nStaat er een bord of een teken op de weg dat iets anders zegt, dan geldt het **bord**. Bij bord B3 of B6 geldt 'rechts gaat voor' dus niet. En staat er buiten de bebouwde kom een bord A1 met 60, dan mag je daar niet harder dan 60 km/u."
+        },
+        {
+          "regel": "Verkeerstekens gaan boven verkeersregels, voor zover die regels er niet mee samengaan. Verkeerstekens met een gebod of verbod moet je altijd opvolgen.",
+          "bron": "RVV art. 63 en 62"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_07_buiten_60.jpg",
+            "snelheid": 60,
+            "alt": "Weg buiten de bebouwde kom met bord A1 60"
+          },
+          "onderschrift": "Buiten de bebouwde kom geldt normaal 80 km/u. Dit bord gaat voor: hier mag je maximaal 60 km/u."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "B3",
+                "tekst": "Voorrangskruispunt: jij gaat voor, ook op verkeer van rechts"
+              },
+              {
+                "code": "B6",
+                "tekst": "Verleen voorrang: ook verkeer van links gaat voor"
+              },
+              {
+                "code": "A1",
+                "waarde": 60,
+                "tekst": "Maximumsnelheid 60 km/u, ook waar normaal 80 geldt"
+              }
+            ]
+          },
+          "onderschrift": "Deze borden veranderen een algemene regel."
+        },
+        {
+          "tekst": "Er is één belangrijke grens. Een bord met een **hogere** snelheid geeft je niet altijd meer ruimte. Geldt er voor jouw voertuig een lagere maximumsnelheid, dan blijft die laagste snelheid gelden. Voorbeelden:\n- Rijd je met een personenauto met een aanhangwagen (toegestane maximummassa niet meer dan 3500 kg), dan mag je nooit harder dan **90 km/u**, ook niet als het bord 130 aangeeft.\n- Op een **erf** mag je niet harder dan **15 km/u**."
+        },
+        {
+          "regel": "Geeft een bord een hogere maximumsnelheid aan dan de vaste maximumsnelheid voor jouw voertuig of voor een erf, dan geldt de laagste snelheid.",
+          "bron": "RVV art. 63b lid 1; art. 22 en 45"
+        },
+        {
+          "letop": "Op het examen wordt vaak gevraagd naar je snelheid buiten de bebouwde kom. Staat er een bord in beeld, dan geldt het bord en niet de standaardsnelheid."
+        }
       ],
       "vragen": [
         {
@@ -109,7 +250,12 @@
           "vraag": "Je rijdt buiten de bebouwde kom op een gewone weg, dus geen autoweg of autosnelweg. Je rijdt langs dit bord. Hoe hard mag je hier maximaal?",
           "antwoord": 70,
           "eenheid": "km/u",
-          "beeld": { "type": "zicht", "weg": "buiten", "borden": [ { "code": "A1", "waarde": 70, "z": 11 } ], "snelheid": 80 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_08_buiten_70.jpg",
+            "snelheid": 80,
+            "alt": "Weg buiten de bebouwde kom met bord A1 70"
+          },
           "uitleg": "Zonder bord zou hier 80 km/u gelden. Het bord gaat boven de algemene regel, dus nu is je maximum 70 km/u.",
           "bron": "RVV art. 63; art. 21 onder a; Bijlage 1 RVV, bord A1"
         },
@@ -126,26 +272,55 @@
     {
       "titel": "Tijdelijke strepen bij werk aan de weg",
       "blokken": [
-        { "tekst": "Bij werk aan de weg worden soms **tijdelijke strepen** op de weg aangebracht. De oude, vaste strepen zijn dan vaak nog te zien. Lopen ze anders, dan volg je de **tijdelijke** strepen. Die zijn neergelegd voor de nieuwe situatie." },
-        { "regel": "Tijdelijke tekens op het wegdek gaan boven de andere tekens die daar op het wegdek staan, als ze elkaar tegenspreken.", "bron": "RVV art. 63a" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "borden": [ { "code": "J16", "z": 12 } ], "objecten": [ { "type": "pion", "x": 1.4, "z": 18 }, { "type": "pion", "x": 1.2, "z": 22 }, { "type": "pion", "x": 1.0, "z": 26 }, { "type": "pion", "x": 0.8, "z": 30 } ], "snelheid": 50, "alt": "Weg met bord J16 (werk in uitvoering) en pionnen" }, "onderschrift": "Bord J16 waarschuwt voor werk in uitvoering. Verderop kunnen tijdelijke strepen liggen: die volg je." },
-        { "tip": "Wat later is neergelegd, telt: tijdelijke strepen winnen van de vaste." },
-        { "letop": "Bord J16 is een waarschuwingsbord: het waarschuwt voor werk in uitvoering. Pas je snelheid aan en let goed op hoe de strepen lopen." }
+        {
+          "tekst": "Bij werk aan de weg worden soms **tijdelijke strepen** op de weg aangebracht. De oude, vaste strepen zijn dan vaak nog te zien. Lopen ze anders, dan volg je de **tijdelijke** strepen. Die zijn neergelegd voor de nieuwe situatie."
+        },
+        {
+          "regel": "Tijdelijke tekens op het wegdek gaan boven de andere tekens die daar op het wegdek staan, als ze elkaar tegenspreken.",
+          "bron": "RVV art. 63a"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_09_werk_strepen.jpg",
+            "snelheid": 50,
+            "alt": "Werk in uitvoering met bord J16, pionnen en gele tijdelijke strepen"
+          },
+          "onderschrift": "Bord J16 waarschuwt voor werk in uitvoering. Verderop kunnen tijdelijke strepen liggen: die volg je."
+        },
+        {
+          "tip": "Wat later is neergelegd, telt: tijdelijke strepen winnen van de vaste."
+        },
+        {
+          "letop": "Bord J16 is een waarschuwingsbord: het waarschuwt voor werk in uitvoering. Pas je snelheid aan en let goed op hoe de strepen lopen."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Bij werk aan de weg zie je twee soorten strepen. De tijdelijke strepen buigen naar links. De oude, vaste strepen lopen rechtdoor. Welke strepen volg je?",
-          "opties": ["De tijdelijke strepen", "De vaste strepen", "Je kiest zelf de strepen die het prettigst rijden"],
+          "opties": [
+            "De tijdelijke strepen",
+            "De vaste strepen",
+            "Je kiest zelf de strepen die het prettigst rijden"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "buiten", "borden": [ { "code": "J16", "z": 11 } ], "objecten": [ { "type": "pion", "x": 1.3, "z": 19 }, { "type": "pion", "x": 1.0, "z": 24 } ], "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_09_werk_strepen.jpg",
+            "snelheid": 50,
+            "alt": "Werk in uitvoering met gele tijdelijke strepen die naar links buigen"
+          },
           "uitleg": "Tijdelijke tekens op het wegdek gaan boven de vaste tekens op die plek, als ze elkaar tegenspreken. Je volgt dus de tijdelijke strepen.",
           "bron": "RVV art. 63a"
         },
         {
           "type": "jn",
           "vraag": "Bij werk aan de weg staat een tijdelijke onderbroken streep op de plek waar ook nog een oude doorgetrokken streep te zien is. Geldt de tijdelijke streep?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
           "uitleg": "Spreken een tijdelijk teken en een vast teken op het wegdek elkaar tegen, dan gaat het tijdelijke teken voor.",
           "bron": "RVV art. 63a"
@@ -155,13 +330,45 @@
     {
       "titel": "Elektronische borden boven de weg",
       "blokken": [
-        { "tekst": "Op de autosnelweg zie je vaak **elektronische signaleringsborden** boven de rijstroken. Daarop kan een maximumsnelheid staan (bord A3) of een rood kruis. Een verkeersbord mag ook op zo'n elektronisch bord getoond worden.\n\nStaat er langs de weg een gewoon bord met een maximumsnelheid en boven je rijstrook een elektronisch bord met een andere snelheid? Dan geldt de **laagste** van de twee." },
-        { "regel": "Geven een gewoon bord en een elektronisch signaleringsbord allebei een maximumsnelheid aan, dan geldt de laagste maximumsnelheid.", "bron": "RVV art. 63b lid 2; art. 64a; Bijlage 1 RVV, bord A3" },
-        { "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "portaal": { "z": 45, "borden": [ { "tekst": "80" }, { "tekst": "80" }, { "tekst": "80" } ] }, "borden": [ { "code": "A1", "waarde": 100, "z": 14 } ], "snelheid": 80, "alt": "Autosnelweg met een bord A1 100 langs de weg en 80 op de elektronische borden" }, "onderschrift": "Langs de weg staat 100, boven de weg 80: je mag niet harder dan 80 km/u." },
-        { "tekst": "Een **rood kruis** boven een rijstrook betekent: deze rijstrook mag je niet gebruiken. Zit je op die strook, ga dan op tijd naar een strook zonder kruis." },
-        { "beeld": { "type": "lichten", "items": [ { "kleur": "rood", "soort": "kruis", "tekst": "Rood kruis: deze rijstrook niet gebruiken" } ] }, "onderschrift": "Een rood kruis boven je rijstrook: deze strook is dicht." },
-        { "regel": "Rood kruis boven een rijstrook: de rijstrook mag niet worden gebruikt.", "bron": "RVV art. 73 onder b" },
-        { "tip": "Twee snelheden in beeld? Kies altijd de kleinste." }
+        {
+          "tekst": "Op de autosnelweg zie je vaak **elektronische signaleringsborden** boven de rijstroken. Daarop kan een maximumsnelheid staan (bord A3) of een rood kruis. Een verkeersbord mag ook op zo'n elektronisch bord getoond worden.\n\nStaat er langs de weg een gewoon bord met een maximumsnelheid en boven je rijstrook een elektronisch bord met een andere snelheid? Dan geldt de **laagste** van de twee."
+        },
+        {
+          "regel": "Geven een gewoon bord en een elektronisch signaleringsbord allebei een maximumsnelheid aan, dan geldt de laagste maximumsnelheid.",
+          "bron": "RVV art. 63b lid 2; art. 64a; Bijlage 1 RVV, bord A3"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_10_snelweg_80.jpg",
+            "snelheid": 80,
+            "alt": "Autosnelweg met bord 100 langs de weg en 80 op de elektronische borden"
+          },
+          "onderschrift": "Langs de weg staat 100, boven de weg 80: je mag niet harder dan 80 km/u."
+        },
+        {
+          "tekst": "Een **rood kruis** boven een rijstrook betekent: deze rijstrook mag je niet gebruiken. Zit je op die strook, ga dan op tijd naar een strook zonder kruis."
+        },
+        {
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "kleur": "rood",
+                "soort": "kruis",
+                "tekst": "Rood kruis: deze rijstrook niet gebruiken"
+              }
+            ]
+          },
+          "onderschrift": "Een rood kruis boven je rijstrook: deze strook is dicht."
+        },
+        {
+          "regel": "Rood kruis boven een rijstrook: de rijstrook mag niet worden gebruikt.",
+          "bron": "RVV art. 73 onder b"
+        },
+        {
+          "tip": "Twee snelheden in beeld? Kies altijd de kleinste."
+        }
       ],
       "vragen": [
         {
@@ -169,16 +376,29 @@
           "vraag": "Langs de autosnelweg staat een bord met 100 km/u. Het elektronische bord boven jouw rijstrook geeft 80 aan. Hoe hard mag je maximaal rijden?",
           "antwoord": 80,
           "eenheid": "km/u",
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "portaal": { "z": 45, "borden": [ { "tekst": "80" }, { "tekst": "80" }, { "tekst": "80" } ] }, "borden": [ { "code": "A1", "waarde": 100, "z": 14 } ], "snelheid": 100 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_10_snelweg_80.jpg",
+            "snelheid": 100,
+            "alt": "Autosnelweg met bord 100 langs de weg en 80 boven de rijstroken"
+          },
           "uitleg": "Geven een gewoon bord en een elektronisch signaleringsbord een verschillende maximumsnelheid aan, dan geldt de laagste. Dat is hier 80 km/u.",
           "bron": "RVV art. 63b lid 2"
         },
         {
           "type": "jn",
           "vraag": "Je rijdt op de rechterrijstrook. Boven jouw rijstrook staat een rood kruis. Mag je op deze rijstrook blijven rijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "portaal": { "z": 45, "borden": [ { "kruis": true }, { "tekst": "70" }, { "tekst": "70" } ] }, "snelheid": 70 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_11_snelweg_kruis.jpg",
+            "snelheid": 70,
+            "alt": "Autosnelweg met een rood kruis boven de rechterrijstrook"
+          },
           "uitleg": "Een rood kruis betekent dat je de rijstrook niet mag gebruiken. Ga op tijd en veilig naar een rijstrook zonder kruis.",
           "bron": "RVV art. 73 onder b"
         }

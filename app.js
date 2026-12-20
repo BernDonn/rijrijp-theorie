@@ -458,7 +458,7 @@
     if (b.regel) return `<div class="th-regel"><div class="th-regel-kop">📘 Regel</div>${md(b.regel)}${b.bron ? `<div class="bron">📖 ${esc(b.bron)}</div>` : ''}</div>`;
     if (b.letop) return `<div class="th-letop"><b>⚠️ Let op bij het examen</b>${md(b.letop)}</div>`;
     if (b.tip) return `<div class="tip">${md(b.tip).replace(/^<p>|<\/p>$/g, '')}</div>`;
-    if (b.beeld) return `<figure class="th-beeld ${b.beeld.type === 'zicht' || b.beeld.type === 'plattegrond' ? 'breed' : ''} ${b.beeld.type === 'boven' ? 'vierkant' : ''}">${beeldSVG(b.beeld)}${b.onderschrift ? `<figcaption>${md(b.onderschrift).replace(/^<p>|<\/p>$/g, '')}</figcaption>` : ''}</figure>`;
+    if (b.beeld) return `<figure class="th-beeld ${b.beeld.type === 'foto' || b.beeld.type === 'zicht' || b.beeld.type === 'plattegrond' ? 'breed' : ''} ${b.beeld.type === 'boven' ? 'vierkant' : ''}">${beeldSVG(b.beeld)}${b.onderschrift ? `<figcaption>${md(b.onderschrift).replace(/^<p>|<\/p>$/g, '')}</figcaption>` : ''}</figure>`;
     return '';
   }
   function thVraag(q) {

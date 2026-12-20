@@ -63,7 +63,14 @@ def check_beeld(b, waar, fout):
     t = b.get("type")
     def bord(code, w):
         if code not in BORDEN: fout.append(f"{w}: bord {code} bestaat niet (beschikbaar: {', '.join(sorted(BORDEN))})")
-    if t == "zicht":
+    if t == "foto":
+        for k in b:
+            if k not in ("type", "src", "snelheid", "route", "borden", "alt"): fout.append(f"{waar}: onbekende foto-sleutel '{k}'")
+        src = b.get("src", "")
+        if not src or not os.path.exists(os.path.join(ROOT, src)): fout.append(f"{waar}: foto niet gevonden: {src}")
+        if b.get("route") not in (None, "links", "rechts", "rechtdoor"): fout.append(f"{waar}: route {b.get('route')}")
+        for bb in b.get("borden", []): bord(bb.get("code"), waar)
+    elif t == "zicht":
         for k in b:
             if k not in ZICHT_KEYS: fout.append(f"{waar}: onbekende zicht-sleutel '{k}'")
         if b.get("weg", "binnen") not in ("binnen", "buiten", "snelweg", "erf"): fout.append(f"{waar}: weg {b.get('weg')}")

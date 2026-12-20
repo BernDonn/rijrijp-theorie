@@ -5,15 +5,26 @@
     {
       "titel": "Wat betekent voorrang verlenen?",
       "blokken": [
-        { "tekst": "**Voorrang verlenen** betekent dat je de ander niet dwingt om te remmen of uit te wijken. Je laat hem eerst gaan. Rijd je toch door en moet de ander daardoor inhouden, dan heb je hem de voorrang _ontnomen_.\n\nVoorrang heb je nooit 'gewoon'. Het is de ander die jou voorrang moet verlenen. Heb jij voorrang en ziet de ander je niet, dan rem je toch. Een aanrijding voorkomen gaat altijd voor je recht." },
-        { "regel": "Bij een kruispunt bepaal je wie voorgaat in deze volgorde:\n1. Aanwijzingen van een verkeersregelaar of de politie\n2. Verkeerslichten\n3. Verkeersborden en haaientanden\n4. De algemene verkeersregels, zoals 'rechts gaat voor'", "bron": "RVV art. 63, 64 en 82" },
-        { "letop": "Op het examen staat vaak een bord of haaientanden klein in beeld. Kijk dus altijd eerst naar de borden en de wegmarkering voordat je 'rechts gaat voor' toepast." }
+        {
+          "tekst": "**Voorrang verlenen** betekent dat je de ander niet dwingt om te remmen of uit te wijken. Je laat hem eerst gaan. Rijd je toch door en moet de ander daardoor inhouden, dan heb je hem de voorrang _ontnomen_.\n\nVoorrang heb je nooit 'gewoon'. Het is de ander die jou voorrang moet verlenen. Heb jij voorrang en ziet de ander je niet, dan rem je toch. Een aanrijding voorkomen gaat altijd voor je recht."
+        },
+        {
+          "regel": "Bij een kruispunt bepaal je wie voorgaat in deze volgorde:\n1. Aanwijzingen van een verkeersregelaar of de politie\n2. Verkeerslichten\n3. Verkeersborden en haaientanden\n4. De algemene verkeersregels, zoals 'rechts gaat voor'",
+          "bron": "RVV art. 63, 64 en 82"
+        },
+        {
+          "letop": "Op het examen staat vaak een bord of haaientanden klein in beeld. Kijk dus altijd eerst naar de borden en de wegmarkering voordat je 'rechts gaat voor' toepast."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Wat betekent 'voorrang verlenen'?",
-          "opties": ["Je stopt altijd volledig voor het kruispunt", "Je laat de ander eerst gaan, zodat hij niet hoeft te remmen of uit te wijken", "Je rijdt door zolang je eerder bij het kruispunt bent"],
+          "opties": [
+            "Je stopt altijd volledig voor het kruispunt",
+            "Je laat de ander eerst gaan, zodat hij niet hoeft te remmen of uit te wijken",
+            "Je rijdt door zolang je eerder bij het kruispunt bent"
+          ],
           "antwoord": 1,
           "uitleg": "Voorrang verlenen betekent dat de ander zonder te remmen of uit te wijken zijn weg kan vervolgen. Stoppen hoeft alleen als dat nodig is, of bij een stopbord (B7).",
           "bron": "RVV art. 1"
@@ -23,31 +34,89 @@
     {
       "titel": "Gelijkwaardige kruispunten: rechts gaat voor",
       "blokken": [
-        { "tekst": "Een kruispunt zonder verkeerslichten, voorrangsborden of haaientanden heet een **gelijkwaardig kruispunt**. Daar verleen je voorrang aan bestuurders die van **rechts** komen. Dat geldt voor alle bestuurders, dus ook voor fietsers en bromfietsers.\n\nKomen er van meerdere kanten weggebruikers, dan gaat degene voor die niemand van rechts heeft." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 15 }, "objecten": [ { "type": "fietser", "x": 7, "z": 16, "richting": "links", "label": "Fietser" } ], "snelheid": 30, "alt": "Gelijkwaardig kruispunt met een fietser van rechts" }, "onderschrift": "Geen borden, geen haaientanden: de fietser komt van rechts en mag voor." },
-        { "regel": "Op een kruispunt verleen je voorrang aan bestuurders die van rechts naderen.", "bron": "RVV art. 15 lid 1" },
-        { "tekst": "Er zijn twee uitzonderingen op 'rechts gaat voor':\n- **Trams** gaan altijd voor, ook als ze van links komen.\n- Wie van een **onverharde weg** (zandweg) komt, verleent voorrang aan verkeer op een verharde weg, ook als hij van rechts komt." },
-        { "beeld": { "type": "boven", "tramrails": ["W"], "arms": { "S": { "type": "auto", "kleur": "#e63946", "label": "Jij", "dir": "rechtdoor" }, "W": { "type": "tram", "label": "Tram", "dir": "rechtdoor" } } }, "onderschrift": "De tram komt van links, maar gaat toch voor." },
-        { "regel": "Bestuurders op een onverharde weg verlenen voorrang aan bestuurders op een verharde weg. Alle bestuurders verlenen voorrang aan trams.", "bron": "RVV art. 15 lid 2" },
-        { "tip": "Rechts is de baas, tenzij er een bord, tanden of een tram tussen komt. En: zand wacht op asfalt." }
+        {
+          "tekst": "Een kruispunt zonder verkeerslichten, voorrangsborden of haaientanden heet een **gelijkwaardig kruispunt**. Daar verleen je voorrang aan bestuurders die van **rechts** komen. Dat geldt voor alle bestuurders, dus ook voor fietsers en bromfietsers.\n\nKomen er van meerdere kanten weggebruikers, dan gaat degene voor die niemand van rechts heeft."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_01_fietser_rechts.jpg",
+            "snelheid": 30,
+            "alt": "Gelijkwaardig kruispunt met een fietser van rechts"
+          },
+          "onderschrift": "Geen borden, geen haaientanden: de fietser komt van rechts en mag voor."
+        },
+        {
+          "regel": "Op een kruispunt verleen je voorrang aan bestuurders die van rechts naderen.",
+          "bron": "RVV art. 15 lid 1"
+        },
+        {
+          "tekst": "Er zijn twee uitzonderingen op 'rechts gaat voor':\n- **Trams** gaan altijd voor, ook als ze van links komen.\n- Wie van een **onverharde weg** (zandweg) komt, verleent voorrang aan verkeer op een verharde weg, ook als hij van rechts komt."
+        },
+        {
+          "beeld": {
+            "type": "boven",
+            "tramrails": [
+              "W"
+            ],
+            "arms": {
+              "S": {
+                "type": "auto",
+                "kleur": "#e63946",
+                "label": "Jij",
+                "dir": "rechtdoor"
+              },
+              "W": {
+                "type": "tram",
+                "label": "Tram",
+                "dir": "rechtdoor"
+              }
+            }
+          },
+          "onderschrift": "De tram komt van links, maar gaat toch voor."
+        },
+        {
+          "regel": "Bestuurders op een onverharde weg verlenen voorrang aan bestuurders op een verharde weg. Alle bestuurders verlenen voorrang aan trams.",
+          "bron": "RVV art. 15 lid 2"
+        },
+        {
+          "tip": "Rechts is de baas, tenzij er een bord, tanden of een tram tussen komt. En: zand wacht op asfalt."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je wilt rechtdoor. Er staan geen borden en er zijn geen haaientanden. Mag je als eerste het kruispunt over?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 14 }, "objecten": [ { "type": "auto", "x": 8, "z": 14.5, "richting": "links", "kleur": "#2a9d8f" } ], "snelheid": 30 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_02_auto_rechts.jpg",
+            "snelheid": 30,
+            "alt": "Gelijkwaardig kruispunt met een auto van rechts"
+          },
           "uitleg": "De auto komt van rechts. Op een gelijkwaardig kruispunt gaat verkeer van rechts voor.",
           "bron": "RVV art. 15 lid 1"
         },
         {
           "type": "mk",
           "vraag": "Gelijkwaardig kruispunt. Wie mag als eerste rijden?",
-          "opties": ["De auto (A)", "De fietser (B)", "Jij"],
+          "opties": [
+            "De auto van rechts",
+            "De fietser van links",
+            "Jij"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 15 }, "objecten": [ { "type": "auto", "x": 8, "z": 15.6, "richting": "links", "label": "A" }, { "type": "fietser", "x": -7, "z": 14.4, "richting": "rechts", "label": "B" } ], "snelheid": 25 },
-          "uitleg": "De auto (A) heeft niemand van rechts en gaat als eerste. Daarna ga jij, want de fietser (B) komt voor jou van links. De fietser gaat als laatste.",
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_03_auto_en_fietser.jpg",
+            "snelheid": 25,
+            "alt": "Gelijkwaardig kruispunt met een auto van rechts en een fietser van links"
+          },
+          "uitleg": "De auto van rechts heeft niemand van rechts en gaat als eerste. Daarna ga jij, want de fietser komt voor jou van links. De fietser gaat als laatste.",
           "bron": "RVV art. 15 lid 1"
         }
       ]
@@ -55,30 +124,106 @@
     {
       "titel": "Voorrangsborden en haaientanden",
       "blokken": [
-        { "tekst": "Met borden en haaientanden wordt de voorrang anders geregeld dan met 'rechts gaat voor'. Borden met een **gele ruit** en **driehoeken met een zwarte streep** vertellen dat jij voorrang hebt. Een **omgekeerde driehoek**, een **stopbord** of **haaientanden** op jouw weg betekenen dat jij voorrang moet verlenen." },
-        { "beeld": { "type": "borden", "items": [ { "code": "B1", "tekst": "Voorrangsweg: je hebt voorrang op alle kruispunten" }, { "code": "B2", "tekst": "Einde voorrangsweg" }, { "code": "B3", "tekst": "Voorrangskruispunt: je hebt voorrang op het volgende kruispunt" }, { "code": "B4", "tekst": "Voorrangskruispunt, zijweg links" }, { "code": "B5", "tekst": "Voorrangskruispunt, zijweg rechts" } ] }, "onderschrift": "Met deze borden heb jij voorrang." },
-        { "beeld": { "type": "borden", "items": [ { "code": "B6", "tekst": "Verleen voorrang aan bestuurders op de kruisende weg" }, { "code": "B7", "tekst": "Stop en verleen voorrang" } ] }, "onderschrift": "Met deze borden moet jij voorrang verlenen." },
-        { "tekst": "**Haaientanden** zijn witte driehoeken op de weg, met de punt naar jou toe. Ze betekenen hetzelfde als bord B6: je verleent voorrang aan al het verkeer op de kruisende weg, van links én van rechts. Vaak staan bord B6 en haaientanden samen." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "rechts", "kruispunt": { "z": 15, "haaientanden": true }, "borden": [ { "code": "B6", "z": 10 } ], "objecten": [ { "type": "auto", "x": -9, "z": 16.6, "richting": "rechts", "kleur": "#8338ec" } ], "snelheid": 20, "alt": "Haaientanden en bord B6 voor een kruispunt" }, "onderschrift": "Haaientanden en bord B6: ook de auto van links gaat voor." },
-        { "regel": "Bij bord B7 (STOP) moet je altijd eerst stoppen, ook als er niemand aankomt. Daarna verleen je voorrang aan het verkeer op de kruisende weg.", "bron": "Bijlage 1 RVV, bord B7; RVV art. 79" },
-        { "letop": "Bord B3 betekent dat jij voorrang hebt op het éérstvolgende kruispunt. Bord B1 geldt voor alle kruispunten op de weg, tot je bord B2 (einde voorrangsweg) ziet." }
+        {
+          "tekst": "Met borden en haaientanden wordt de voorrang anders geregeld dan met 'rechts gaat voor'. Borden met een **gele ruit** en **driehoeken met een zwarte streep** vertellen dat jij voorrang hebt. Een **omgekeerde driehoek**, een **stopbord** of **haaientanden** op jouw weg betekenen dat jij voorrang moet verlenen."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "B1",
+                "tekst": "Voorrangsweg: je hebt voorrang op alle kruispunten"
+              },
+              {
+                "code": "B2",
+                "tekst": "Einde voorrangsweg"
+              },
+              {
+                "code": "B3",
+                "tekst": "Voorrangskruispunt: je hebt voorrang op het volgende kruispunt"
+              },
+              {
+                "code": "B4",
+                "tekst": "Voorrangskruispunt, zijweg links"
+              },
+              {
+                "code": "B5",
+                "tekst": "Voorrangskruispunt, zijweg rechts"
+              }
+            ]
+          },
+          "onderschrift": "Met deze borden heb jij voorrang."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "B6",
+                "tekst": "Verleen voorrang aan bestuurders op de kruisende weg"
+              },
+              {
+                "code": "B7",
+                "tekst": "Stop en verleen voorrang"
+              }
+            ]
+          },
+          "onderschrift": "Met deze borden moet jij voorrang verlenen."
+        },
+        {
+          "tekst": "**Haaientanden** zijn witte driehoeken op de weg, met de punt naar jou toe. Ze betekenen hetzelfde als bord B6: je verleent voorrang aan al het verkeer op de kruisende weg, van links én van rechts. Vaak staan bord B6 en haaientanden samen."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_04_haaientanden_links.jpg",
+            "snelheid": 20,
+            "alt": "Haaientanden en bord B6 voor een kruispunt met een auto van links"
+          },
+          "onderschrift": "Haaientanden en bord B6: ook de auto van links gaat voor."
+        },
+        {
+          "regel": "Bij bord B7 (STOP) moet je altijd eerst stoppen, ook als er niemand aankomt. Daarna verleen je voorrang aan het verkeer op de kruisende weg.",
+          "bron": "Bijlage 1 RVV, bord B7; RVV art. 79"
+        },
+        {
+          "letop": "Bord B3 betekent dat jij voorrang hebt op het éérstvolgende kruispunt. Bord B1 geldt voor alle kruispunten op de weg, tot je bord B2 (einde voorrangsweg) ziet."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je wilt rechtdoor. Mag je voor de auto van links het kruispunt oprijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 14, "haaientanden": true }, "borden": [ { "code": "B6", "z": 9 } ], "objecten": [ { "type": "auto", "x": -8, "z": 15.5, "richting": "rechts", "kleur": "#3a86ff" } ], "snelheid": 20 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_04_haaientanden_links.jpg",
+            "snelheid": 20,
+            "alt": "Haaientanden en bord B6 met een auto van links"
+          },
           "uitleg": "Bord B6 en haaientanden: je verleent voorrang aan al het verkeer op de kruisende weg, ook aan verkeer van links.",
           "bron": "RVV art. 80; Bijlage 1 RVV, bord B6"
         },
         {
           "type": "mk",
           "vraag": "Je nadert dit kruispunt. Wie mag als eerste?",
-          "opties": ["Jij", "De auto van rechts", "Wie het eerst bij het kruispunt is"],
+          "opties": [
+            "Jij",
+            "De auto van rechts",
+            "Wie het eerst bij het kruispunt is"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 16, "haaientandenZij": true }, "borden": [ { "code": "B3", "z": 9 } ], "objecten": [ { "type": "auto", "x": 9, "z": 16.6, "richting": "links", "kleur": "#e9c46a" } ], "snelheid": 40 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_05_voorrang_b3.jpg",
+            "snelheid": 40,
+            "alt": "Voorrangskruispunt met bord B3 en een gele auto van rechts"
+          },
           "uitleg": "Bord B3 betekent: voorrangskruispunt. De zijwegen hebben haaientanden. Jij hebt voorrang, ook op verkeer van rechts.",
           "bron": "Bijlage 1 RVV, bord B3; RVV art. 80"
         }
@@ -87,28 +232,82 @@
     {
       "titel": "Afslaan: rechtdoor gaat voor",
       "blokken": [
-        { "tekst": "Sla je af, dan laat je het verkeer op **dezelfde weg** eerst gaan: tegenliggers en verkeer dat naast je of links of rechts dicht achter je rijdt. Dat geldt ook voor fietsers en bromfietsers op het fietspad naast je.\n\nSla je **linksaf** en slaat een tegenligger op hetzelfde kruispunt **rechtsaf**, dan laat jij de tegenligger voorgaan. Wie rechtsaf slaat, kruist jouw pad niet en gaat dus eerst." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "rechts", "kruispunt": { "z": 16 }, "route": "rechts", "objecten": [ { "type": "fietser", "x": "fietspad", "z": 9, "label": "Fietser" } ], "snelheid": 15, "alt": "Rechtsaf slaan met een fietser op het fietspad" }, "onderschrift": "Jij slaat rechtsaf. De fietser op het fietspad gaat rechtdoor en mag eerst." },
-        { "regel": "Bestuurders die afslaan, laten het verkeer voorgaan dat hen op dezelfde weg tegemoetkomt of dat naast of dicht achter hen rijdt. Wie linksaf slaat, laat tegemoetkomende bestuurders die op hetzelfde kruispunt rechtsaf slaan voorgaan.", "bron": "RVV art. 18" },
-        { "beeld": { "type": "boven", "arms": { "S": { "type": "auto", "kleur": "#e63946", "label": "Jij", "dir": "links" }, "N": { "type": "auto", "kleur": "#ffbe0b", "label": "Auto", "dir": "rechts" } } }, "onderschrift": "Jij gaat linksaf, de tegenligger rechtsaf: de tegenligger gaat eerst." },
-        { "letop": "Voor een tram geldt deze regel niet: een tram gaat altijd voor, ook als de tram afslaat en jij rechtdoor gaat." }
+        {
+          "tekst": "Sla je af, dan laat je het verkeer op **dezelfde weg** eerst gaan: tegenliggers en verkeer dat naast je of links of rechts dicht achter je rijdt. Dat geldt ook voor fietsers en bromfietsers op het fietspad naast je.\n\nSla je **linksaf** en slaat een tegenligger op hetzelfde kruispunt **rechtsaf**, dan laat jij de tegenligger voorgaan. Wie rechtsaf slaat, kruist jouw pad niet en gaat dus eerst."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_06_rechtsaf_fietser.jpg",
+            "snelheid": 15,
+            "route": "rechts",
+            "alt": "Rechtsaf slaan met een fietser rechtdoor op het fietspad"
+          },
+          "onderschrift": "Jij slaat rechtsaf. De fietser op het fietspad gaat rechtdoor en mag eerst."
+        },
+        {
+          "regel": "Bestuurders die afslaan, laten het verkeer voorgaan dat hen op dezelfde weg tegemoetkomt of dat naast of dicht achter hen rijdt. Wie linksaf slaat, laat tegemoetkomende bestuurders die op hetzelfde kruispunt rechtsaf slaan voorgaan.",
+          "bron": "RVV art. 18"
+        },
+        {
+          "beeld": {
+            "type": "boven",
+            "arms": {
+              "S": {
+                "type": "auto",
+                "kleur": "#e63946",
+                "label": "Jij",
+                "dir": "links"
+              },
+              "N": {
+                "type": "auto",
+                "kleur": "#ffbe0b",
+                "label": "Auto",
+                "dir": "rechts"
+              }
+            }
+          },
+          "onderschrift": "Jij gaat linksaf, de tegenligger rechtsaf: de tegenligger gaat eerst."
+        },
+        {
+          "letop": "Voor een tram geldt deze regel niet: een tram gaat altijd voor, ook als de tram afslaat en jij rechtdoor gaat."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je wilt rechtsaf. Mag je voor de fietser afslaan?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "rechts", "kruispunt": { "z": 15 }, "route": "rechts", "objecten": [ { "type": "fietser", "x": "fietspad", "z": 8 } ], "snelheid": 15 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_06_rechtsaf_fietser.jpg",
+            "snelheid": 15,
+            "route": "rechts",
+            "alt": "Rechtsaf slaan met een fietser op het fietspad"
+          },
           "uitleg": "De fietser gaat rechtdoor op dezelfde weg. Wie afslaat, laat het rechtdoorgaande verkeer eerst gaan.",
           "bron": "RVV art. 18 lid 1"
         },
         {
           "type": "mk",
           "vraag": "Jij wilt linksaf. De tegenligger wil rechtdoor. Wie gaat eerst?",
-          "opties": ["Jij, want je hebt richting aangegeven", "De tegenligger, want die gaat rechtdoor", "Wie het eerst bij het kruispunt is"],
+          "opties": [
+            "Jij, want je hebt richting aangegeven",
+            "De tegenligger, want die gaat rechtdoor",
+            "Wie het eerst bij het kruispunt is"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 16 }, "route": "links", "objecten": [ { "type": "auto", "x": "tegen", "z": 24, "richting": "tegen", "kleur": "#2a9d8f" } ], "snelheid": 15 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_07_linksaf_tegenligger.jpg",
+            "snelheid": 15,
+            "route": "links",
+            "alt": "Linksaf slaan met een groene tegenligger die rechtdoor wil"
+          },
           "uitleg": "Wie afslaat, verleent voorrang aan verkeer dat op dezelfde weg rechtdoor gaat. Dus ook aan de tegenligger.",
           "bron": "RVV art. 18 lid 1"
         }
@@ -117,18 +316,90 @@
     {
       "titel": "Bijzondere manoeuvres: wie iets bijzonders doet, wacht",
       "blokken": [
-        { "tekst": "Doe je iets anders dan gewoon je weg volgen, dan maak je een **bijzondere manoeuvre**. Je laat dan al het andere verkeer voorgaan, ook voetgangers. Bijzondere manoeuvres zijn onder andere:\n- wegrijden vanaf een parkeerplaats of vanaf de kant van de weg\n- een uitrit of een erf verlaten\n- keren en achteruitrijden\n- invoegen en van rijstrook wisselen" },
-        { "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "parkeerstrook" }, { "type": "fietspad" }, { "type": "stoep" } ], "lijnen": ["geen", "onderbroken", "geen", "geen", "geen"], "objecten": [ { "x": 24, "strook": 3, "label": "Jij", "kleur": "#e63946" }, { "x": 8, "strook": 2, "label": "Auto" }, { "x": 14, "strook": 4, "type": "fietser", "label": "Fietser" }, { "x": 36, "strook": 3, "kleur": "#8d99ae" } ] }, "onderschrift": "Jij wilt wegrijden uit een parkeerplaats: de auto en de fietser gaan eerst." },
-        { "regel": "Bestuurders die een bijzondere manoeuvre uitvoeren, zoals wegrijden, een uitrit verlaten, keren of achteruitrijden, laten het overige verkeer voorgaan.", "bron": "RVV art. 54" },
-        { "tip": "Rij je een uitrit uit, dan steek je eerst het trottoir over. Voetgangers op het trottoir gaan dan voor." }
+        {
+          "tekst": "Doe je iets anders dan gewoon je weg volgen, dan maak je een **bijzondere manoeuvre**. Je laat dan al het andere verkeer voorgaan, ook voetgangers. Bijzondere manoeuvres zijn onder andere:\n- wegrijden vanaf een parkeerplaats of vanaf de kant van de weg\n- een uitrit of een erf verlaten\n- keren en achteruitrijden\n- invoegen en van rijstrook wisselen"
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "stoep"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "parkeerstrook"
+              },
+              {
+                "type": "fietspad"
+              },
+              {
+                "type": "stoep"
+              }
+            ],
+            "lijnen": [
+              "geen",
+              "onderbroken",
+              "geen",
+              "geen",
+              "geen"
+            ],
+            "objecten": [
+              {
+                "x": 24,
+                "strook": 3,
+                "label": "Jij",
+                "kleur": "#e63946"
+              },
+              {
+                "x": 8,
+                "strook": 2,
+                "label": "Auto"
+              },
+              {
+                "x": 14,
+                "strook": 4,
+                "type": "fietser",
+                "label": "Fietser"
+              },
+              {
+                "x": 36,
+                "strook": 3,
+                "kleur": "#8d99ae"
+              }
+            ]
+          },
+          "onderschrift": "Jij wilt wegrijden uit een parkeerplaats: de auto en de fietser gaan eerst."
+        },
+        {
+          "regel": "Bestuurders die een bijzondere manoeuvre uitvoeren, zoals wegrijden, een uitrit verlaten, keren of achteruitrijden, laten het overige verkeer voorgaan.",
+          "bron": "RVV art. 54"
+        },
+        {
+          "tip": "Rij je een uitrit uit, dan steek je eerst het trottoir over. Voetgangers op het trottoir gaan dan voor."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je staat geparkeerd en wilt wegrijden. Van achteren nadert een fietser. Wie gaat eerst?",
-          "opties": ["Jij, want je staat er al", "De fietser", "Wie het snelst is"],
+          "opties": [
+            "Jij, want je staat er al",
+            "De fietser",
+            "Wie het snelst is"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 9, "kleur": "#6d597a" } ] },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_08_uitrijden_parkeer.jpg",
+            "alt": "Geparkeerd langs de stoep, met in de binnenspiegel een naderende fietser"
+          },
           "uitleg": "Wegrijden vanaf de kant van de weg is een bijzondere manoeuvre. Je laat al het overige verkeer voorgaan, dus ook de fietser.",
           "bron": "RVV art. 54"
         }
@@ -137,27 +408,64 @@
     {
       "titel": "Voetgangers, blinden, bussen en hulpdiensten",
       "blokken": [
-        { "tekst": "Voetgangers hebben geen voorrang zoals bestuurders. Je moet ze in een aantal gevallen wel **voor laten gaan**:\n- voetgangers die op een **zebrapad** lopen of duidelijk willen oversteken\n- **blinden** met een witte stok met één of meer rode ringen, en andere mensen die zich moeilijk voortbewegen, waar ze ook oversteken" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "zebra": 13, "borden": [ { "code": "L2", "z": 11 } ], "objecten": [ { "type": "voetganger", "x": 1.2, "z": 14.5, "richting": "links" } ], "snelheid": 25, "alt": "Voetganger op een zebrapad" }, "onderschrift": "Een voetganger op het zebrapad laat je voorgaan." },
-        { "regel": "Bestuurders laten voetgangers die op een voetgangersoversteekplaats lopen of deze oplopen voorgaan. Blinden met een witte stok met rode ring(en) en andere mensen die zich moeilijk voortbewegen laat je ook voorgaan.", "bron": "RVV art. 49" },
-        { "tekst": "**Voorrangsvoertuigen** zoals ambulance, brandweer en politie gebruiken een blauw zwaailicht én een sirene (tweetonige hoorn). Dan maak je ruim baan en laat je ze voorgaan, ook als jij groen hebt. Gebruiken ze alleen het blauwe licht, dan hebben ze wettelijk geen voorrang. Let wel goed op.\n\nBinnen de bebouwde kom laat je een **lijnbus** voorgaan die van een bushalte wegrijdt en richting aangeeft." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "stroken": 1, "objecten": [ { "type": "bus", "x": 2.4, "z": 22, "kleur": "#f1c40f" } ], "borden": [ { "code": "L3", "z": 20 } ], "snelheid": 40, "alt": "Bus bij een halte" }, "onderschrift": "Binnen de bebouwde kom: geeft de bus richting aan om weg te rijden, dan laat je hem gaan." },
-        { "letop": "Een begrafenisstoet en een militaire colonne mag je niet onderbreken, ook als je van rechts komt." }
+        {
+          "tekst": "Voetgangers hebben geen voorrang zoals bestuurders. Je moet ze in een aantal gevallen wel **voor laten gaan**:\n- voetgangers die op een **zebrapad** lopen of duidelijk willen oversteken\n- **blinden** met een witte stok met één of meer rode ringen, en andere mensen die zich moeilijk voortbewegen, waar ze ook oversteken"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_09_zebra_oversteken.jpg",
+            "snelheid": 25,
+            "alt": "Voetganger die oversteekt op een zebrapad"
+          },
+          "onderschrift": "Een voetganger op het zebrapad laat je voorgaan."
+        },
+        {
+          "regel": "Bestuurders laten voetgangers die op een voetgangersoversteekplaats lopen of deze oplopen voorgaan. Blinden met een witte stok met rode ring(en) en andere mensen die zich moeilijk voortbewegen laat je ook voorgaan.",
+          "bron": "RVV art. 49"
+        },
+        {
+          "tekst": "**Voorrangsvoertuigen** zoals ambulance, brandweer en politie gebruiken een blauw zwaailicht én een sirene (tweetonige hoorn). Dan maak je ruim baan en laat je ze voorgaan, ook als jij groen hebt. Gebruiken ze alleen het blauwe licht, dan hebben ze wettelijk geen voorrang. Let wel goed op.\n\nBinnen de bebouwde kom laat je een **lijnbus** voorgaan die van een bushalte wegrijdt en richting aangeeft."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_11_bus_halte.jpg",
+            "snelheid": 40,
+            "alt": "Stadsbus bij een bushalte met knipperlicht naar links"
+          },
+          "onderschrift": "Binnen de bebouwde kom: geeft de bus richting aan om weg te rijden, dan laat je hem gaan."
+        },
+        {
+          "letop": "Een begrafenisstoet en een militaire colonne mag je niet onderbreken, ook als je van rechts komt."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je nadert dit zebrapad. Moet je de voetganger voor laten gaan?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "zebra": 14, "borden": [ { "code": "L2", "z": 12 } ], "objecten": [ { "type": "voetganger", "x": "stoep", "z": 15, "richting": "links" } ], "snelheid": 30 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_10_zebra_wachten.jpg",
+            "snelheid": 30,
+            "alt": "Voetganger die bij een zebrapad staat te wachten om over te steken"
+          },
           "uitleg": "De voetganger staat bij het zebrapad en wil duidelijk oversteken. Dan laat je hem voorgaan.",
           "bron": "RVV art. 49 lid 2"
         },
         {
           "type": "mk",
           "vraag": "Een ambulance nadert met blauw zwaailicht en sirene. Jij hebt groen licht. Wat doe je?",
-          "opties": ["Doorrijden, want ik heb groen", "Ruim baan maken en de ambulance voor laten gaan", "Op de claxon drukken zodat de ambulance mij ziet"],
+          "opties": [
+            "Doorrijden, want ik heb groen",
+            "Ruim baan maken en de ambulance voor laten gaan",
+            "Op de claxon drukken zodat de ambulance mij ziet"
+          ],
           "antwoord": 1,
           "uitleg": "Een voorrangsvoertuig met blauw licht én tweetonige hoorn laat je altijd voorgaan, ook als jij groen hebt. Maak ruim baan.",
           "bron": "RVV art. 29 en 50"

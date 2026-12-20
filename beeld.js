@@ -610,10 +610,21 @@
     }).join('')}</div>`;
   }
 
+  /* ---------- fotorealistische CBR-situatie met optionele HUD (snelheid, route, bord-badge) ---------- */
+  function foto(s) {
+    const ROUTE = { links: '↩ Jij wilt linksaf', rechts: '↪ Jij wilt rechtsaf', rechtdoor: '↑ Jij wilt rechtdoor' };
+    const bordenHTML = (s.borden && s.borden.length && window.bordSVG)
+      ? `<div class="foto-borden">${s.borden.map(b => `<span class="foto-bord">${window.bordSVG(b.code, b.waarde)}</span>`).join('')}</div>` : '';
+    const speedHTML = s.snelheid != null ? `<span class="foto-hud foto-speed"><b>${esc(s.snelheid)}</b> km/u</span>` : '';
+    const routeHTML = s.route && ROUTE[s.route] ? `<span class="foto-hud foto-route">${ROUTE[s.route]}</span>` : '';
+    return `<div class="foto-wrap"><img class="foto-img" src="${esc(s.src)}" alt="${esc(s.alt || 'Verkeerssituatie vanuit de bestuurdersstoel')}" loading="lazy">${bordenHTML}${speedHTML}${routeHTML}</div>`;
+  }
+
   window.beeldSVG = function (spec) {
     if (!spec) return '';
     try {
       switch (spec.type) {
+        case 'foto': return foto(spec);
         case 'zicht': return zicht(spec);
         case 'boven': return window.sceneSVG ? window.sceneSVG(spec) : '';
         case 'plattegrond': return plattegrond(spec);
@@ -625,6 +636,6 @@
       }
     } catch (e) { console.error('beeld', e, spec); return ''; }
   };
-  window.BEELD_TYPES = ['zicht', 'boven', 'plattegrond', 'borden', 'bord', 'lichten', 'symbolen'];
+  window.BEELD_TYPES = ['foto', 'zicht', 'boven', 'plattegrond', 'borden', 'bord', 'lichten', 'symbolen'];
   window.BEELD_SYMBOLEN = Object.keys(SYM);
 })();
