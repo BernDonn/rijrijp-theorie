@@ -48,6 +48,7 @@
       "samenvatting": [
         "Autosnelweg = weg met bord G1, autoweg = weg met bord G3; parkeerplaatsen, tankstations en bushaltes ernaast horen er niet bij (RVV art. 1).",
         "Autosnelweg: je voertuig moet minstens 60 km/u kunnen en mogen; autoweg: minstens 50 km/u (RVV art. 42).",
+        "Op de meeste Nederlandse autosnelwegen geldt overdag (06:00–19:00) een maximumsnelheid van 100 km/u (aangegeven met bord A1-100 en onderbord 6–19h). Zonder borden geldt de algemene limiet van 130 km/u.",
         "Keren en achteruitrijden zijn verboden op autosnelweg en autoweg (RVV art. 43 lid 1).",
         "Niet stilstaan op de rijbaan; vluchtstrook, vluchthaven en berm alleen in noodgevallen (RVV art. 43 lid 2 en 3).",
         "Samenstel langer dan 7 meter: bij drie of meer rijstroken alleen de twee rechter rijstroken, behalve om voor te sorteren (RVV art. 43 lid 4).",
@@ -132,10 +133,10 @@
       "id": "snelheid-004",
       "module": "snelheid",
       "type": "getal",
-      "vraag": "Je trekt met je personenauto een aanhangwagen met een toegestane maximummassa van 750 kg. Je rijdt op de autosnelweg. Wat is je maximumsnelheid?",
+      "vraag": "Wat is de algemene wettelijke maximumsnelheid op een autosnelweg als er géén snelheidsborden staan (bijvoorbeeld na 19:00 uur op een 130-traject)?",
       "antwoord": 90,
       "eenheid": "km/u",
-      "uitleg": "Een personenauto met een aanhangwagen tot 3500 kg toegestane maximummassa mag nooit sneller dan 90 km/u, ook niet op de autosnelweg.",
+      "uitleg": "De algemene wettelijke limiet op de autosnelweg zonder borden is 130 km/u (RVV art. 21). Let op: in Nederland staat op bijna alle snelwegen overdag (06:00–19:00) een bord 100 km/u met onderbord 6–19h.",
       "bron": "RVV art. 22 onderdeel e",
       "niveau": 2,
       "beeld": {
@@ -1076,6 +1077,22 @@
       },
       "uitleg": "Op een fietsstrook en op of binnen 5 meter van een zebrapad geldt een verbod om stil te staan (RVV art. 23). Voor een uitrit en langs een onderbroken gele streep geldt een parkeerverbod.",
       "bron": "RVV art. 23 en 24"
+    },
+    {
+      "id": "snelheid-013",
+      "module": "snelheid",
+      "type": "getal",
+      "niveau": 1,
+      "vraag": "Het is dinsdagmiddag 14:00 uur. Je rijdt op een Nederlandse autosnelweg waar bord A1 (100) met onderbord \"6–19 h\" staat. Hoe hard mag je hier maximaal rijden?",
+      "antwoord": 100,
+      "eenheid": "km/u",
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_02_snelweg_100.jpg",
+        "snelheid": 100
+      },
+      "uitleg": "Overdag tussen 06:00 en 19:00 uur geldt op de meeste Nederlandse autosnelwegen een maximumsnelheid van 100 km/u, aangegeven met bord A1-100 en onderbord 6–19h.",
+      "bron": "RVV art. 62 en 67; Bijlage 1 RVV, bord A1"
     }
   ]
 }

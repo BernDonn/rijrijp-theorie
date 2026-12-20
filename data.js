@@ -89,6 +89,7 @@ window.DATA = {
 "samenvatting": [
 "Autosnelweg = weg met bord G1, autoweg = weg met bord G3; parkeerplaatsen, tankstations en bushaltes ernaast horen er niet bij (RVV art. 1).",
 "Autosnelweg: je voertuig moet minstens 60 km/u kunnen en mogen; autoweg: minstens 50 km/u (RVV art. 42).",
+"Op de meeste Nederlandse autosnelwegen geldt overdag (06:00–19:00) een maximumsnelheid van 100 km/u (aangegeven met bord A1-100 en onderbord 6–19h). Zonder borden geldt de algemene limiet van 130 km/u.",
 "Keren en achteruitrijden zijn verboden op autosnelweg en autoweg (RVV art. 43 lid 1).",
 "Niet stilstaan op de rijbaan; vluchtstrook, vluchthaven en berm alleen in noodgevallen (RVV art. 43 lid 2 en 3).",
 "Samenstel langer dan 7 meter: bij drie of meer rijstroken alleen de twee rechter rijstroken, behalve om voor te sorteren (RVV art. 43 lid 4).",
@@ -1178,10 +1179,10 @@ window.DATA = {
 "id": "snelheid-004",
 "module": "snelheid",
 "type": "getal",
-"vraag": "Je trekt met je personenauto een aanhangwagen met een toegestane maximummassa van 750 kg. Je rijdt op de autosnelweg. Wat is je maximumsnelheid?",
+"vraag": "Wat is de algemene wettelijke maximumsnelheid op een autosnelweg als er géén snelheidsborden staan (bijvoorbeeld na 19:00 uur op een 130-traject)?",
 "antwoord": 90,
 "eenheid": "km/u",
-"uitleg": "Een personenauto met een aanhangwagen tot 3500 kg toegestane maximummassa mag nooit sneller dan 90 km/u, ook niet op de autosnelweg.",
+"uitleg": "De algemene wettelijke limiet op de autosnelweg zonder borden is 130 km/u (RVV art. 21). Let op: in Nederland staat op bijna alle snelwegen overdag (06:00–19:00) een bord 100 km/u met onderbord 6–19h.",
 "bron": "RVV art. 22 onderdeel e",
 "niveau": 2,
 "beeld": {
@@ -1332,6 +1333,22 @@ window.DATA = {
 "src": "img/theorie/sc/h12_02_buiten_rustig.jpg",
 "snelheid": 80
 }
+},
+{
+"id": "snelheid-013",
+"module": "snelheid",
+"type": "getal",
+"niveau": 1,
+"vraag": "Het is dinsdagmiddag 14:00 uur. Je rijdt op een Nederlandse autosnelweg waar bord A1 (100) met onderbord \"6–19 h\" staat. Hoe hard mag je hier maximaal rijden?",
+"antwoord": 100,
+"eenheid": "km/u",
+"beeld": {
+"type": "foto",
+"src": "img/theorie/sc/h5_02_snelweg_100.jpg",
+"snelheid": 100
+},
+"uitleg": "Overdag tussen 06:00 en 19:00 uur geldt op de meeste Nederlandse autosnelwegen een maximumsnelheid van 100 km/u, aangegeven met bord A1-100 en onderbord 6–19h.",
+"bron": "RVV art. 62 en 67; Bijlage 1 RVV, bord A1"
 },
 {
 "id": "inhalen-001",
@@ -2606,14 +2623,14 @@ window.DATA = {
 "id": "lichten-006",
 "module": "lichten",
 "type": "mk",
-"vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Op 70 meter voor je springt het verkeerslicht op geel en er rijdt niemand dicht achter je. Wat doe je?",
+"vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Het verkeerslicht voor je springt op geel en je hebt ruim genoeg ruimte om rustig en veilig vóór de stopstreep te stoppen. Er rijdt niemand dicht achter je. Wat doe je?",
 "opties": [
 "Rustig afremmen en stoppen vóór de stopstreep",
 "Gas bijgeven zodat je het kruispunt nog vóór rood haalt",
 "Met dezelfde snelheid doorrijden, want geel is alleen een advies"
 ],
 "antwoord": 0,
-"uitleg": "Geel licht betekent: stoppen, tenzij je zo dichtbij bent dat veilig stoppen redelijkerwijs niet meer kan. Op 70 meter bij 50 km/u kun je ruim en veilig stoppen.",
+"uitleg": "Geel licht betekent: stoppen (RVV art. 68 lid 1b). Alleen als je zó dichtbij bent dat veilig stoppen redelijkerwijs niet meer mogelijk is, mag je doorrijden.",
 "bron": "RVV art. 68 lid 1b",
 "niveau": 2,
 "beeld": {
@@ -3911,19 +3928,21 @@ window.DATA = {
 {
 "id": "milieu-012",
 "module": "milieu",
-"type": "jn",
-"vraag": "Je rijdt in een dieselauto die 42 jaar geleden voor het eerst is toegelaten. Geldt de milieuzone voor diesels voor jouw auto?",
+"type": "mk",
+"vraag": "Na je vakantie laat je een lege dakkoffer op het dak van je auto zitten. Wat is het gevolg tijdens het rijden op de autosnelweg?",
 "opties": [
-"Ja",
-"Nee"
+"Geen merkbaar verschil, want de dakkoffer is leeg",
+"Hogere luchtweerstand en daardoor een merkbaar hoger brandstofverbruik",
+"Lagere luchtweerstand omdat de wind over het dak wordt geleid"
 ],
 "antwoord": 1,
-"uitleg": "Voertuigen met een datum van eerste toelating van veertig jaar of ouder zijn uitgezonderd van de milieuzone. Deze oldtimer mag er dus in.",
-"bron": "RVV art. 86d lid 3b",
+"uitleg": "Ook een lege dakkoffer of fietsendrager zorgt voor veel extra luchtweerstand, vooral bij hogere snelheden. Haal ze eraf zodra je ze niet gebruikt.",
+"bron": "Algemene rijkennis (Het Nieuwe Rijden)",
 "niveau": 3,
 "beeld": {
 "type": "foto",
-"src": "img/theorie/milieu.jpg"
+"src": "img/theorie/autosnelweg.jpg",
+"snelheid": 100
 }
 },
 {
@@ -3967,7 +3986,7 @@ window.DATA = {
 "3500 kg"
 ],
 "antwoord": 2,
-"uitleg": "Rijbewijs B geldt voor motorrijtuigen op vier of meer wielen met een toegestane maximum massa van niet meer dan 3500 kg. Alleen voor auto's op alternatieve brandstoffen (bijvoorbeeld elektrisch) geldt een uitzondering tot 4250 kg, en dan pas als je je rijbewijs B minstens twee jaar hebt.",
+"uitleg": "Rijbewijs B geldt voor motorrijtuigen tot en met 3500 kg (Reglement rijbewijzen art. 15). De uitzondering tot 4250 kg voor alternatief aangedreven bestelauto’s geldt alleen in Nederland, zonder aanhangwagen en als je minstens 2 jaar rijbewijs B hebt.",
 "bron": "Reglement rijbewijzen art. 15 lid 1e; art. 15 lid 8",
 "niveau": 1,
 "beeld": {
@@ -4239,18 +4258,22 @@ window.DATA = {
 {
 "id": "voertuig-018",
 "module": "voertuig",
-"type": "getal",
-"vraag": "De lichtdoorlatendheid van de voorruit en de zijruiten naast de bestuurder mag niet minder zijn dan ... procent.",
-"antwoord": 55,
-"eenheid": "%",
-"uitleg": "Door de voorruit en de zijruiten naast de bestuurder moet minstens 55% van het licht doorkomen. Sterk getinte folie op die ruiten belemmert je zicht en is daarom niet toegestaan.",
-"bron": "Regeling voertuigen art. 5.2.42 lid 3",
+"type": "mk",
+"vraag": "Je stapt ’s ochtends in de auto, maar de voorruit en zijruiten zijn zwaar beslagen door condens. Wat moet je doen voordat je wegrijdt?",
+"antwoord": 0,
+"uitleg": "Voor voldoende verkeersveiligheid moet je vanuit de bestuurdersstoel goed en onbelemmerd zicht hebben door voorruit en zijruiten. Maak beslagen of bevroren ruiten altijd eerst helemaal vrij.",
+"bron": "WVW art. 5; Regeling voertuigen art. 5.2.42",
 "niveau": 3,
 "beeld": {
 "type": "foto",
-"src": "img/theorie/sc/h5_04_links_vrij_rechts.jpg",
-"snelheid": 50
-}
+"src": "img/theorie/sc/h9_05_zware_regen.jpg",
+"snelheid": 0
+},
+"opties": [
+"Eerst de ruiten helemaal ontwasemen zodat je goed zicht rondom hebt",
+"Alleen een klein kijkgaatje vrijmaken en de verwarming tijdens het rijden laten werken",
+"Met open zijramen gaan rijden en de voorruit pas bij het eerste stoplicht schoonvegen"
+]
 },
 {
 "id": "voertuig-019",

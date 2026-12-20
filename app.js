@@ -336,6 +336,81 @@
     }
   }
 
+  /* ---------- Gausskromme (normaalverdeling van proefexamenscores op schaal 0–50) ---------- */
+  function gaussSVG({ score = null, punten = [], mu = 41, sigma = 4.2, titel = 'Scoreverdeling (Gausskromme)', bronTekst = 'Referentieverdeling (μ = 41, σ = 4,2 · slaaggrens 44/50)' } = {}) {
+    const W = 680, H = 250, pL = 36, pR = 24, pT = 44, pB = 42;
+    const cW = W - pL - pR, cH = H - pT - pB;
+    const allScores = [...(score != null ? [score] : []), ...punten.map(p => p.score)];
+    const xMin = Math.max(0, Math.min(20, ...(allScores.length ? allScores.map(s => Math.floor(s / 5) * 5 - 5) : [20])));
+    const xMax = 50;
+    const toX = (v) => pL + ((v - xMin) / (xMax - xMin)) * cW;
+    const pdf = (x) => Math.exp(-0.5 * Math.pow((x - mu) / sigma, 2));
+    const toY = (v) => pT + cH - pdf(v) * (cH - 8);
+    const yBase = pT + cH;
+    // normaal-CDF (benadering Abramowitz & Stegun) voor percentiel
+    const cdf = (z) => { const t = 1 / (1 + 0.2316419 * Math.abs(z)); const d = 0.3989423 * Math.exp(-z * z / 2); const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z >= 0 ? 1 - p : p; };
+    const pts = (a, b) => {
+      const arr = []; const n = 80;
+      for (let i = 0; i <= n; i++) { const v = a + (b - a) * (i / n); arr.push(`${toX(v).toFixed(1)},${toY(v).toFixed(1)}`); }
+      return arr;
+    };
+    const passX = toX(44);
+    const areaFail = `M${toX(xMin).toFixed(1)},${yBase} L${pts(xMin, 44).join(' L')} L${passX.toFixed(1)},${yBase} Z`;
+    const areaPass = `M${passX.toFixed(1)},${yBase} L${pts(44, xMax).join(' L')} L${toX(xMax).toFixed(1)},${yBase} Z`;
+    const curve = `M${pts(xMin, xMax).join(' L')}`;
+    const ticks = []; for (let v = Math.ceil(xMin / 5) * 5; v <= 50; v += 5) if (Math.abs(v - 44) >= 2) ticks.push(v);
+    let markers = '';
+    // groepspunten (Overzicht deelnemers)
+    if (punten.length) {
+      const seen = {};
+      punten.forEach(p => {
+        const s = Math.max(xMin, Math.min(50, p.score));
+        const k = Math.round(s); seen[k] = (seen[k] || 0) + 1;
+        const cx = toX(s), cy = toY(s) - (seen[k] - 1) * 14;
+        const col = s >= 44 ? '#1f9d55' : '#0d5c63';
+        markers += `<line x1="${cx.toFixed(1)}" y1="${yBase}" x2="${cx.toFixed(1)}" y2="${cy.toFixed(1)}" stroke="${col}" stroke-width="1.5" opacity=".35"/>
+          <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="5.5" fill="${col}" stroke="#fff" stroke-width="2"/>
+          <text x="${cx.toFixed(1)}" y="${(cy - 9).toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="700" fill="#10242b" font-family="-apple-system,Arial">${esc(p.label)} (${s})</text>`;
+      });
+    }
+    // eigen scoremarker
+    let toelichting = '';
+    if (score != null) {
+      const s = Math.max(xMin, Math.min(50, score));
+      const sx = toX(s), sy = toY(s), pass = score >= 44, col = pass ? '#1f9d55' : '#d64545';
+      const pct = Math.max(1, Math.min(99, Math.round(cdf((score - mu) / sigma) * 100)));
+      const labelX = Math.max(pL + 58, Math.min(W - pR - 58, sx));
+      markers += `<line x1="${sx.toFixed(1)}" y1="${yBase}" x2="${sx.toFixed(1)}" y2="${sy.toFixed(1)}" stroke="${col}" stroke-width="2.5"/>
+        <circle cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" r="9" fill="${col}" opacity=".22"/>
+        <circle cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" r="5.5" fill="${col}" stroke="#fff" stroke-width="2"/>
+        <rect x="${(labelX - 56).toFixed(1)}" y="${Math.max(4, sy - 36).toFixed(1)}" width="112" height="24" rx="12" fill="${col}"/>
+        <text x="${labelX.toFixed(1)}" y="${Math.max(20, sy - 20).toFixed(1)}" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff" font-family="-apple-system,Arial">Jouw score: ${score}/50</text>`;
+      toelichting = pass
+        ? `Je score van <b>${score}/50</b> ligt in de <b>bovenste ${100 - pct}%</b> van de verdeling — boven de CBR-slaaggrens van 44/50.`
+        : `Je score van <b>${score}/50</b> (percentiel ${pct}%) ligt nog <b>${44 - score} ${44 - score === 1 ? 'punt' : 'punten'}</b> onder de slaaggrens van 44/50.`;
+    }
+    return `<div class="gauss-card">
+      <div class="gauss-head"><h3 style="margin:0">${esc(titel)}</h3><span class="muted" style="font-size:13px">${esc(bronTekst)}</span></div>
+      <svg class="gauss-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(titel)}">
+        <defs>
+          <linearGradient id="gFail" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#94a3b8" stop-opacity=".35"/><stop offset="100%" stop-color="#94a3b8" stop-opacity=".05"/></linearGradient>
+          <linearGradient id="gPass" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1f9d55" stop-opacity=".42"/><stop offset="100%" stop-color="#1f9d55" stop-opacity=".08"/></linearGradient>
+        </defs>
+        <path d="${areaFail}" fill="url(#gFail)"/>
+        <path d="${areaPass}" fill="url(#gPass)"/>
+        <path d="${curve}" fill="none" stroke="#0d5c63" stroke-width="3" stroke-linecap="round"/>
+        <line x1="${pL}" y1="${yBase}" x2="${W - pR}" y2="${yBase}" stroke="#cbd5e1" stroke-width="1.5"/>
+        <line x1="${passX.toFixed(1)}" y1="${pT - 8}" x2="${passX.toFixed(1)}" y2="${yBase}" stroke="#1f9d55" stroke-width="2" stroke-dasharray="6 4"/>
+        <text x="${passX.toFixed(1)}" y="${pT - 14}" text-anchor="middle" font-size="12" font-weight="800" fill="#1f9d55" font-family="-apple-system,Arial">Slaaggrens 44</text>
+        <text x="${toX(mu).toFixed(1)}" y="${yBase + 32}" text-anchor="middle" font-size="11" fill="#64748b" font-family="-apple-system,Arial">gem. ${mu.toFixed(1).replace('.', ',')}</text>
+        ${ticks.map(v => `<line x1="${toX(v).toFixed(1)}" y1="${yBase}" x2="${toX(v).toFixed(1)}" y2="${yBase + 5}" stroke="#94a3b8"/><text x="${toX(v).toFixed(1)}" y="${yBase + 19}" text-anchor="middle" font-size="12" fill="#475569" font-family="-apple-system,Arial">${v}</text>`).join('')}
+        <text x="${passX.toFixed(1)}" y="${yBase + 19}" text-anchor="middle" font-size="12" font-weight="800" fill="#1f9d55" font-family="-apple-system,Arial">44</text>
+        ${markers}
+      </svg>
+      ${toelichting ? `<p class="gauss-note">${toelichting}</p>` : ''}
+    </div>`;
+  }
+
   function scoreRing(score, totaal, pass) {
     const pct = score / totaal; const r = 70, c = 2 * Math.PI * r;
     return `<svg class="score-ring" viewBox="0 0 170 170"><circle cx="85" cy="85" r="${r}" fill="none" stroke="#e9efee" stroke-width="16"/>
@@ -381,6 +456,7 @@
         </div>
         <div class="card"><h2 style="margin-top:0">Per onderwerp</h2>${perModuleTabel(lijst)}</div>
       </div>
+      <div class="card" style="margin-top:16px">${gaussSVG({ score, titel: 'Waar sta jij op de Gausskromme?' })}</div>
       <div class="card" style="margin-top:16px"><h2 style="margin-top:0">Je fouten (${fout.length})</h2>${fout.length ? reviewLijst(fout) : '<p>Geen fouten – perfect! 🏆</p>'}</div></div>`;
     Q = null; scrollTop();
   }
@@ -415,6 +491,9 @@
           <div class="card"><div class="muted">Vragen gezien</div><div style="font-size:36px;font-weight:800">${gezien}</div></div>
           <div class="card"><div class="muted">Proefexamens</div><div style="font-size:36px;font-weight:800">${s.examens.length}</div><div class="muted">${s.examens.filter(e => e.geslaagd).length} keer geslaagd</div></div>
         </div>
+        <div class="card" style="margin-top:16px">${s.examens.length
+          ? gaussSVG({ score: s.examens[s.examens.length - 1].score, titel: 'Jouw laatste proefexamen op de Gausskromme' })
+          : gaussSVG({ titel: 'Gausskromme proefexamenscore (0–50)' }) + '<p class="muted" style="margin:8px 0 0">Zodra je een <a href="#/examen">proefexamen</a> maakt, zie je jouw score direct op de Gausskromme.</p>'}</div>
         <div class="card" style="margin-top:16px"><h2 style="margin-top:0">Per onderwerp</h2>
           <table class="tbl"><tr><th>Onderwerp</th><th>Beheerst</th><th style="width:40%"></th><th></th></tr>
           ${D.modules.map(m => { const v = modVoortgang(m.id); return `<tr><td>${esc(m.titel)}</td><td>${v.beheerst}/${v.totaal}</td><td><div class="bar"><i style="width:${v.pct}%"></i></div></td><td><a href="#/oefenen/${m.id}">Oefen →</a></td></tr>`; }).join('')}</table></div>
@@ -661,10 +740,18 @@
           <div class="grid g2" style="margin-top:16px">
             <div class="card"><h2 style="margin-top:0">Per onderwerp</h2><table class="tbl">${perMod}</table></div>
             <div class="card"><h2 style="margin-top:0">Proefexamens</h2>${s.examens.length ? `<table class="tbl"><tr><th>Datum</th><th>Score</th><th>Uitslag</th></tr>${s.examens.slice().reverse().map(e => `<tr><td>${dt(e.tijd)}</td><td><b>${e.score}</b>/50</td><td>${e.geslaagd ? '✅ Geslaagd' : '❌ Gezakt'}</td></tr>`).join('')}</table>` : '<p class="muted">Nog geen proefexamens.</p>'}</div>
-          </div>`;
+          </div>
+          ${s.examens.length ? `<div class="card" style="margin-top:16px">${gaussSVG({ score: s.beste, titel: `Beste proefexamen van ${s.naam} op de Gausskromme` })}</div>` : ''}`;
       }
     } else {
-      html = `<div class="card"><div class="form-row" style="justify-content:space-between"><h2 style="margin:0">${rij.length} deelnemer${rij.length === 1 ? '' : 's'}</h2><button class="btn btn-light" data-action="ververs">↻ Vernieuwen</button></div>
+      const metEx = rij.filter(s => s.n > 0);
+      const scores = metEx.map(s => s.beste);
+      const mu = scores.length >= 3 ? scores.reduce((a, b) => a + b, 0) / scores.length : 41;
+      const sd = scores.length >= 3 ? Math.max(2.5, Math.sqrt(scores.reduce((a, b) => a + Math.pow(b - mu, 2), 0) / scores.length)) : 4.2;
+      const gaussBlok = metEx.length
+        ? `<div class="card" style="margin-bottom:16px">${gaussSVG({ punten: metEx.map(s => ({ label: s.naam, score: s.beste })), mu, sigma: sd, titel: 'Scoreverdeling deelnemers (beste proefexamen)', bronTekst: scores.length >= 3 ? `Groepsverdeling (n = ${scores.length}, μ = ${mu.toFixed(1).replace('.', ',')}, σ = ${sd.toFixed(1).replace('.', ',')})` : 'Referentieverdeling met huidige deelnemers (slaaggrens 44/50)' })}</div>`
+        : '';
+      html = `${gaussBlok}<div class="card"><div class="form-row" style="justify-content:space-between"><h2 style="margin:0">${rij.length} deelnemer${rij.length === 1 ? '' : 's'}</h2><button class="btn btn-light" data-action="ververs">↻ Vernieuwen</button></div>
         ${rij.length ? `<div style="overflow-x:auto"><table class="tbl" style="margin-top:10px"><tr><th>Voornaam</th><th>Beheerst</th><th></th><th>Examens</th><th>Laatste</th><th>Beste</th><th>Laatst actief</th></tr>
         ${rij.map(s => `<tr><td><a href="#/overzicht/${encodeURIComponent(s.student)}"><b>${esc(s.naam)}</b></a></td><td>${s.beh}/${TOT}</td><td style="min-width:120px"><div class="bar"><i style="width:${Math.round(s.beh / TOT * 100)}%"></i></div></td><td>${s.n}</td><td>${s.laatste ? `${s.laatste.score}/50 ${s.laatste.geslaagd ? '✅' : '❌'}` : '–'}</td><td>${s.n ? s.beste + '/50' : '–'}</td><td class="muted">${dt(s.actief)}</td></tr>`).join('')}</table></div>` : '<p class="muted">Nog geen deelnemers. Zodra iemand zijn voornaam invult en oefent, verschijnt die hier.</p>'}</div>`;
     }

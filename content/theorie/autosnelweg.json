@@ -135,6 +135,9 @@
         },
         {
           "tip": "Snelweg: minimaal 60, maximaal 130. Autoweg: minimaal 50, maximaal 100. Het verschil zit steeds in het eerste cijfer: 6 tegen 5 en 13 tegen 10."
+        },
+        {
+          "letop": "Op bijna alle Nederlandse autosnelwegen geldt **overdag tussen 06:00 en 19:00 uur** een maximumsnelheid van **100 km/u** (aangegeven met bord A1-100 en het onderbord `6–19 h`). Alleen buiten die tijden — en alleen als er geen lagere limiet staat — geldt de algemene regel van 130 km/u."
         }
       ],
       "vragen": [

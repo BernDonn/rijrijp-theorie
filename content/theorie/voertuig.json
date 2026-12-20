@@ -69,7 +69,7 @@
           "tekst": "Is een voertuig gebouwd voor **meer dan 8 passagiers**, dan heb je rijbewijs D1 of D nodig. Is een voertuig **zwaarder dan 3500 kg**, dan heb je rijbewijs C1 of C nodig."
         },
         {
-          "letop": "Er is één uitzondering. Een auto op **alternatieve brandstof** (bijvoorbeeld elektrisch) mag met rijbewijs B tot **4250 kg** wegen. Dat mag alleen als je je rijbewijs B al minstens **2 jaar** hebt en als er geen aanhangwagen achter de auto zit."
+          "letop": "Er is één uitzondering. Een auto op **alternatieve brandstof** (bijvoorbeeld elektrisch) mag met rijbewijs B tot **4250 kg (let op: deze uitzondering voor alternatief aangedreven bestelauto’s geldt alleen in Nederland, zonder aanhangwagen en als je minstens 2 jaar rijbewijs B hebt)** wegen. Dat mag alleen als je je rijbewijs B al minstens **2 jaar** hebt en als er geen aanhangwagen achter de auto zit."
         },
         {
           "tip": "B = 3-5-8: 3500 kg auto, 750 kg aanhangwagen, 8 passagiers."
@@ -102,10 +102,10 @@
       "titel": "Een aanhangwagen achter je auto",
       "blokken": [
         {
-          "tekst": "Met rijbewijs B mag je ook een **aanhangwagen** trekken. Je kijkt dan naar de toegestane maximum massa van de aanhangwagen en van het **samenstel**. Het samenstel is de auto en de aanhangwagen samen. Ga zo te werk:\n1. Is de aanhangwagen **niet zwaarder dan 750 kg**? Dan mag het altijd met rijbewijs B.\n2. Is de aanhangwagen zwaarder dan 750 kg? Tel dan de auto en de aanhangwagen bij elkaar op. Is het samenstel **niet meer dan 3500 kg**, dan mag het met rijbewijs B.\n3. Is het samenstel **meer dan 3500 kg, maar niet meer dan 4250 kg**? Dan mag het alleen als je een **extra rijproef** hebt gedaan en er een **code** op je rijbewijs staat.\n4. Is het samenstel nog zwaarder? Dan is rijbewijs B niet genoeg."
+          "tekst": "Met rijbewijs B mag je ook een **aanhangwagen** trekken. Je kijkt dan naar de toegestane maximum massa van de aanhangwagen en van het **samenstel**. Het samenstel is de auto en de aanhangwagen samen. Ga zo te werk:\n1. Is de aanhangwagen **niet zwaarder dan 750 kg**? Dan mag het altijd met rijbewijs B.\n2. Is de aanhangwagen zwaarder dan 750 kg? Tel dan de auto en de aanhangwagen bij elkaar op. Is het samenstel **niet meer dan 3500 kg**, dan mag het met rijbewijs B.\n3. Is het samenstel **meer dan 3500 kg, maar niet meer dan 4250 kg (let op: deze uitzondering voor alternatief aangedreven bestelauto’s geldt alleen in Nederland, zonder aanhangwagen en als je minstens 2 jaar rijbewijs B hebt)**? Dan mag het alleen als je een **extra rijproef** hebt gedaan en er een **code** op je rijbewijs staat.\n4. Is het samenstel nog zwaarder? Dan is rijbewijs B niet genoeg."
         },
         {
-          "regel": "Met rijbewijs B mag je een aanhangwagen trekken van niet meer dan 750 kg. Een zwaardere aanhangwagen mag als het samenstel niet meer dan 3500 kg is. Een samenstel van meer dan 3500 kg tot en met 4250 kg mag alleen als je bent geslaagd voor een extra rijproef en dit met een code op je rijbewijs staat.",
+          "regel": "Met rijbewijs B mag je een aanhangwagen trekken van niet meer dan 750 kg. Een zwaardere aanhangwagen mag als het samenstel niet meer dan 3500 kg is. Een samenstel van meer dan 3500 kg tot en met 4250 kg (let op: deze uitzondering voor alternatief aangedreven bestelauto’s geldt alleen in Nederland, zonder aanhangwagen en als je minstens 2 jaar rijbewijs B hebt) mag alleen als je bent geslaagd voor een extra rijproef en dit met een code op je rijbewijs staat.",
           "bron": "Reglement rijbewijzen art. 15 lid 1e en lid 5; art. 72 lid 2"
         },
         {

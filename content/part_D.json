@@ -1035,19 +1035,21 @@
     {
       "id": "milieu-012",
       "module": "milieu",
-      "type": "jn",
-      "vraag": "Je rijdt in een dieselauto die 42 jaar geleden voor het eerst is toegelaten. Geldt de milieuzone voor diesels voor jouw auto?",
+      "type": "mk",
+      "vraag": "Na je vakantie laat je een lege dakkoffer op het dak van je auto zitten. Wat is het gevolg tijdens het rijden op de autosnelweg?",
       "opties": [
-        "Ja",
-        "Nee"
+        "Geen merkbaar verschil, want de dakkoffer is leeg",
+        "Hogere luchtweerstand en daardoor een merkbaar hoger brandstofverbruik",
+        "Lagere luchtweerstand omdat de wind over het dak wordt geleid"
       ],
       "antwoord": 1,
-      "uitleg": "Voertuigen met een datum van eerste toelating van veertig jaar of ouder zijn uitgezonderd van de milieuzone. Deze oldtimer mag er dus in.",
-      "bron": "RVV art. 86d lid 3b",
+      "uitleg": "Ook een lege dakkoffer of fietsendrager zorgt voor veel extra luchtweerstand, vooral bij hogere snelheden. Haal ze eraf zodra je ze niet gebruikt.",
+      "bron": "Algemene rijkennis (Het Nieuwe Rijden)",
       "niveau": 3,
       "beeld": {
         "type": "foto",
-        "src": "img/theorie/milieu.jpg"
+        "src": "img/theorie/autosnelweg.jpg",
+        "snelheid": 100
       }
     },
     {
@@ -1091,7 +1093,7 @@
         "3500 kg"
       ],
       "antwoord": 2,
-      "uitleg": "Rijbewijs B geldt voor motorrijtuigen op vier of meer wielen met een toegestane maximum massa van niet meer dan 3500 kg. Alleen voor auto's op alternatieve brandstoffen (bijvoorbeeld elektrisch) geldt een uitzondering tot 4250 kg, en dan pas als je je rijbewijs B minstens twee jaar hebt.",
+      "uitleg": "Rijbewijs B geldt voor motorrijtuigen tot en met 3500 kg (Reglement rijbewijzen art. 15). De uitzondering tot 4250 kg voor alternatief aangedreven bestelauto’s geldt alleen in Nederland, zonder aanhangwagen en als je minstens 2 jaar rijbewijs B hebt.",
       "bron": "Reglement rijbewijzen art. 15 lid 1e; art. 15 lid 8",
       "niveau": 1,
       "beeld": {
@@ -1363,18 +1365,22 @@
     {
       "id": "voertuig-018",
       "module": "voertuig",
-      "type": "getal",
-      "vraag": "De lichtdoorlatendheid van de voorruit en de zijruiten naast de bestuurder mag niet minder zijn dan ... procent.",
-      "antwoord": 55,
-      "eenheid": "%",
-      "uitleg": "Door de voorruit en de zijruiten naast de bestuurder moet minstens 55% van het licht doorkomen. Sterk getinte folie op die ruiten belemmert je zicht en is daarom niet toegestaan.",
-      "bron": "Regeling voertuigen art. 5.2.42 lid 3",
+      "type": "mk",
+      "vraag": "Je stapt ’s ochtends in de auto, maar de voorruit en zijruiten zijn zwaar beslagen door condens. Wat moet je doen voordat je wegrijdt?",
+      "antwoord": 0,
+      "uitleg": "Voor voldoende verkeersveiligheid moet je vanuit de bestuurdersstoel goed en onbelemmerd zicht hebben door voorruit en zijruiten. Maak beslagen of bevroren ruiten altijd eerst helemaal vrij.",
+      "bron": "WVW art. 5; Regeling voertuigen art. 5.2.42",
       "niveau": 3,
       "beeld": {
         "type": "foto",
-        "src": "img/theorie/sc/h5_04_links_vrij_rechts.jpg",
-        "snelheid": 50
-      }
+        "src": "img/theorie/sc/h9_05_zware_regen.jpg",
+        "snelheid": 0
+      },
+      "opties": [
+        "Eerst de ruiten helemaal ontwasemen zodat je goed zicht rondom hebt",
+        "Alleen een klein kijkgaatje vrijmaken en de verwarming tijdens het rijden laten werken",
+        "Met open zijramen gaan rijden en de voorruit pas bij het eerste stoplicht schoonvegen"
+      ]
     },
     {
       "id": "mens-021",

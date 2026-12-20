@@ -229,6 +229,9 @@ svg.bord{filter:drop-shadow(0 3px 5px rgba(15,23,42,.16))}
 .ev-beeld .bordrij svg.bord{width:92px;height:92px}
 .ev-vraag .qtext{font-size:18px;margin-top:0}
 .ev-vraag .opt{font-size:15.5px;padding:11px 14px}
+.gauss-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.gauss-svg{width:100%;height:auto;display:block;max-height:270px}
+.gauss-note{margin:8px 0 0;font-size:15px;color:var(--ink)}
 .pill-good{background:var(--good-bg);color:var(--good)}
 .pill-bad{background:var(--bad-bg);color:var(--bad)}
 .th-volgende{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px}

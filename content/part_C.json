@@ -524,14 +524,14 @@
       "id": "lichten-006",
       "module": "lichten",
       "type": "mk",
-      "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Op 70 meter voor je springt het verkeerslicht op geel en er rijdt niemand dicht achter je. Wat doe je?",
+      "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Het verkeerslicht voor je springt op geel en je hebt ruim genoeg ruimte om rustig en veilig vóór de stopstreep te stoppen. Er rijdt niemand dicht achter je. Wat doe je?",
       "opties": [
         "Rustig afremmen en stoppen vóór de stopstreep",
         "Gas bijgeven zodat je het kruispunt nog vóór rood haalt",
         "Met dezelfde snelheid doorrijden, want geel is alleen een advies"
       ],
       "antwoord": 0,
-      "uitleg": "Geel licht betekent: stoppen, tenzij je zo dichtbij bent dat veilig stoppen redelijkerwijs niet meer kan. Op 70 meter bij 50 km/u kun je ruim en veilig stoppen.",
+      "uitleg": "Geel licht betekent: stoppen (RVV art. 68 lid 1b). Alleen als je zó dichtbij bent dat veilig stoppen redelijkerwijs niet meer mogelijk is, mag je doorrijden.",
       "bron": "RVV art. 68 lid 1b",
       "niveau": 2,
       "beeld": {
