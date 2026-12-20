@@ -6,59 +6,102 @@
     const r = (a * Math.PI) / 180, dx = x - C, dy = y - C;
     return [C + dx * Math.cos(r) - dy * Math.sin(r), C + dx * Math.sin(r) + dy * Math.cos(r)];
   }
-  function arrow(dir) {
+  let suid = 0;
+  function arrow(dir, mid) {
     // in S-frame: voertuig rijdt omhoog vanaf (220,300)
     const p = {
-      rechtdoor: 'M220 292 L220 120',
-      links: 'M220 292 L220 230 Q220 180 170 180 L118 180',
-      rechts: 'M220 292 L220 255 Q220 220 255 220 L285 220',
+      rechtdoor: 'M220 288 L220 124',
+      links: 'M220 288 L220 226 Q220 180 174 180 L120 180',
+      rechts: 'M220 288 L220 254 Q220 220 254 220 L286 220',
     }[dir];
-    return p ? `<path d="${p}" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#ah)"/>` : '';
+    return p ? `<path d="${p}" fill="none" stroke="rgba(15,23,42,.38)" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 9"/>
+      <path d="${p}" fill="none" stroke="#ffb703" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="10 9" marker-end="url(#${mid})"/>` : '';
   }
-  function vehicle(v) {
+  function vehicle(v, shid) {
     if (v.type === 'tram') {
-      return `<rect class="ring" x="202" y="268" width="36" height="96" rx="10" fill="none"/>
-        <rect class="body" x="206" y="272" width="28" height="88" rx="8" fill="${v.kleur || '#f2c230'}" stroke="#333" stroke-width="2"/>
-        <rect x="210" y="278" width="20" height="12" rx="3" fill="#cfe3ff"/><rect x="210" y="300" width="20" height="10" fill="#fff" opacity=".7"/><rect x="210" y="320" width="20" height="10" fill="#fff" opacity=".7"/>`;
+      return `<rect class="ring" x="200" y="266" width="40" height="100" rx="11" fill="none"/>
+        <g class="body" filter="url(#${shid})">
+          <rect x="206" y="272" width="28" height="88" rx="9" fill="${v.kleur || '#eab308'}" stroke="#854d0e" stroke-width="1.5"/>
+          <rect x="209" y="277" width="22" height="13" rx="4" fill="#bfdbfe"/>
+          <rect x="209" y="344" width="22" height="10" rx="3" fill="#93c5fd" opacity=".8"/>
+          <rect x="211" y="298" width="18" height="12" rx="2" fill="#fff" opacity=".65"/>
+          <rect x="211" y="318" width="18" height="12" rx="2" fill="#fff" opacity=".65"/>
+          <line x1="214" y1="312" x2="226" y2="312" stroke="#334155" stroke-width="2"/>
+        </g>`;
     }
     if (v.type === 'fiets') {
-      return `<rect class="ring" x="206" y="290" width="28" height="56" rx="10" fill="none"/>
-        <g class="body"><rect x="217" y="296" width="6" height="44" rx="3" fill="#333"/><circle cx="220" cy="318" r="9" fill="${v.kleur || '#2a9d8f'}"/><rect x="210" y="306" width="20" height="5" rx="2" fill="#333"/></g>`;
+      return `<rect class="ring" x="204" y="288" width="32" height="60" rx="11" fill="none"/>
+        <g class="body" filter="url(#${shid})">
+          <rect x="217.5" y="294" width="5" height="46" rx="2.5" fill="#1e293b"/>
+          <rect x="208" y="305" width="24" height="4.5" rx="2" fill="#1e293b"/>
+          <ellipse cx="220" cy="321" rx="9" ry="11" fill="${v.kleur || '#0f766e'}" stroke="#fff" stroke-width="1.2"/>
+          <circle cx="220" cy="316" r="5.5" fill="#f1c27d"/>
+          <path d="M214.5 316 A5.5 5.5 0 0 0 225.5 316 Z" fill="#3b2f2f"/>
+        </g>`;
     }
-    return `<rect class="ring" x="202" y="292" width="36" height="58" rx="10" fill="none"/>
-      <rect class="body" x="206" y="296" width="28" height="50" rx="7" fill="${v.kleur || '#3a86ff'}" stroke="#1b1b1b" stroke-width="1.5"/>
-      <rect x="210" y="304" width="20" height="10" rx="2" fill="#d8ecff"/><rect x="210" y="332" width="20" height="7" rx="2" fill="#d8ecff" opacity=".8"/>`;
+    const c = v.kleur || '#2563eb';
+    return `<rect class="ring" x="200" y="290" width="40" height="62" rx="11" fill="none"/>
+      <g class="body" filter="url(#${shid})">
+        <rect x="205" y="295" width="30" height="52" rx="9" fill="${c}" stroke="rgba(15,23,42,.55)" stroke-width="1.4"/>
+        <rect x="209" y="303" width="22" height="12" rx="3.5" fill="#bfdbfe"/>
+        <rect x="210" y="331" width="20" height="8" rx="2.5" fill="#93c5fd" opacity=".8"/>
+        <rect x="210" y="317" width="20" height="12" rx="3" fill="rgba(255,255,255,.16)"/>
+        <rect x="208" y="295" width="6" height="3" rx="1" fill="#fef08a"/><rect x="226" y="295" width="6" height="3" rx="1" fill="#fef08a"/>
+        <rect x="208" y="344" width="6" height="3" rx="1" fill="#dc2626"/><rect x="226" y="344" width="6" height="3" rx="1" fill="#dc2626"/>
+      </g>`;
   }
   window.sceneSVG = function (scene) {
+    const id = 'sc' + (++suid);
+    const mid = id + 'ah', shid = id + 'sh';
     let s = `<svg class="scene" viewBox="0 0 400 400" role="img" aria-label="Kruispunt van bovenaf">
-      <defs><marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fff"/></marker></defs>
-      <rect width="400" height="400" fill="#8cc56b"/>
-      <rect x="0" y="0" width="150" height="150" fill="#7dba5c"/><rect x="250" y="250" width="150" height="150" fill="#7dba5c"/>
-      <rect x="160" y="0" width="80" height="400" fill="#555b5e"/><rect x="0" y="160" width="400" height="80" fill="#555b5e"/>`;
+      <defs>
+        <marker id="${mid}" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#ffb703"/></marker>
+        <filter id="${shid}" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#0f172a" flood-opacity=".38"/></filter>
+      </defs>
+      <rect width="400" height="400" fill="#7cb35d"/>
+      <!-- stoep + afgeronde hoeken -->
+      <rect x="144" y="0" width="112" height="400" fill="#d5d1c8"/>
+      <rect x="0" y="144" width="400" height="112" fill="#d5d1c8"/>
+      <rect x="0" y="0" width="144" height="144" rx="26" fill="#6fa651" stroke="#b9b3a7" stroke-width="2"/>
+      <rect x="256" y="0" width="144" height="144" rx="26" fill="#76ad57" stroke="#b9b3a7" stroke-width="2"/>
+      <rect x="0" y="256" width="144" height="144" rx="26" fill="#76ad57" stroke="#b9b3a7" stroke-width="2"/>
+      <rect x="256" y="256" width="144" height="144" rx="26" fill="#6fa651" stroke="#b9b3a7" stroke-width="2"/>
+      <!-- subtiele bomen/struiken in de hoeken -->
+      <g opacity=".85">
+        <circle cx="48" cy="48" r="24" fill="#4f823b"/><circle cx="42" cy="42" r="16" fill="#639a4b"/>
+        <circle cx="352" cy="54" r="22" fill="#4f823b"/><circle cx="346" cy="48" r="14" fill="#639a4b"/>
+        <circle cx="52" cy="348" r="22" fill="#4f823b"/><circle cx="46" cy="342" r="14" fill="#639a4b"/>
+        <circle cx="348" cy="346" r="25" fill="#4f823b"/><circle cx="342" cy="340" r="16" fill="#639a4b"/>
+      </g>
+      <!-- asfalt kruispunt met afgeronde bochten -->
+      <rect x="158" y="0" width="84" height="400" fill="#525962"/>
+      <rect x="0" y="158" width="400" height="84" fill="#525962"/>
+      <path d="M138 158 Q158 158 158 138 V158 Z M262 158 Q242 158 242 138 V158 Z M138 242 Q158 242 158 262 V242 Z M262 242 Q242 242 242 262 V242 Z" fill="#525962"/>`;
     (scene.onverhard || []).forEach(a => {
-      s += `<g transform="rotate(${ANG[a]} 200 200)"><rect x="160" y="240" width="80" height="160" fill="#c9a86a"/><g fill="#b08d50">${[0,1,2,3,4,5].map(i=>`<circle cx="${172+(i*29)%60}" cy="${258+i*24}" r="3"/>`).join('')}</g></g>`;
+      s += `<g transform="rotate(${ANG[a]} 200 200)"><rect x="158" y="242" width="84" height="158" fill="#c6a56b"/><g fill="#a9864c">${[0,1,2,3,4,5,6,7].map(i=>`<circle cx="${170+(i*29)%62}" cy="${254+i*18}" r="3"/>`).join('')}</g></g>`;
     });
     // middenstrepen
-    s += `<g stroke="#fff" stroke-width="3" stroke-dasharray="14 12">`;
-    ['S','N','W','E'].forEach(a => { if (!(scene.onverhard || []).includes(a)) s += `<line x1="200" y1="246" x2="200" y2="400" transform="rotate(${ANG[a]} 200 200)"/>`; });
+    s += `<g stroke="#f8fafc" stroke-width="3" stroke-dasharray="13 11">`;
+    ['S','N','W','E'].forEach(a => { if (!(scene.onverhard || []).includes(a)) s += `<line x1="200" y1="248" x2="200" y2="400" transform="rotate(${ANG[a]} 200 200)"/>`; });
     s += `</g>`;
     (scene.tramrails || []).forEach(a => {
-      s += `<g transform="rotate(${ANG[a]} 200 200)" stroke="#9aa0a3" stroke-width="2.5"><line x1="212" y1="0" x2="212" y2="400"/><line x1="228" y1="0" x2="228" y2="400"/></g>`;
+      s += `<g transform="rotate(${ANG[a]} 200 200)" stroke="#cbd5e1" stroke-width="2.5"><line x1="212" y1="0" x2="212" y2="400"/><line x1="228" y1="0" x2="228" y2="400"/></g>`;
     });
     (scene.haaientanden || []).forEach(a => {
-      s += `<g transform="rotate(${ANG[a]} 200 200)" fill="#fff">${[0,1,2,3].map(i=>`<path d="M${202+i*10} 246 h8 l-4 9 z"/>`).join('')}</g>`;
+      s += `<g transform="rotate(${ANG[a]} 200 200)" fill="#f8fafc">${[0,1,2,3].map(i=>`<path d="M${202+i*10} 246 h8 l-4 10 z"/>`).join('')}</g>`;
     });
     const arms = scene.arms || {};
     Object.keys(arms).forEach(a => {
       const v = arms[a];
-      s += `<g transform="rotate(${ANG[a]} 200 200)">${arrow(v.dir)}</g>`;
+      s += `<g transform="rotate(${ANG[a]} 200 200)">${arrow(v.dir, mid)}</g>`;
     });
     Object.keys(arms).forEach(a => {
       const v = arms[a];
-      s += `<g class="veh" data-veh="${a}" transform="rotate(${ANG[a]} 200 200)">${vehicle(v)}</g>`;
+      s += `<g class="veh" data-veh="${a}" transform="rotate(${ANG[a]} 200 200)">${vehicle(v, shid)}</g>`;
       const [lx, ly] = rot(220, v.type === 'tram' ? 378 : 368, ANG[a]);
-      const tx = Math.min(370, Math.max(30, lx)), ty = Math.min(392, Math.max(14, ly));
-      s += `<g pointer-events="none"><rect x="${tx-30}" y="${ty-12}" width="60" height="22" rx="11" fill="rgba(0,0,0,.65)"/><text x="${tx}" y="${ty+4}" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="-apple-system,Arial">${v.label}</text></g>`;
+      const tx = Math.min(364, Math.max(36, lx)), ty = Math.min(388, Math.max(18, ly));
+      const w = Math.max(46, 18 + String(v.label || '').length * 7.5);
+      s += `<g pointer-events="none" filter="url(#${shid})"><rect x="${tx - w / 2}" y="${ty - 12}" width="${w}" height="24" rx="12" fill="#10242b" stroke="#fff" stroke-width="1.8"/><text x="${tx}" y="${ty + 4.5}" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif">${v.label}</text></g>`;
     });
     return s + `</svg>`;
   };
