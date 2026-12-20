@@ -57,12 +57,12 @@
           "bron": "RVV art. 19"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt binnen de bebouwde kom. Rechts staan geparkeerde auto's. Op de stoep spelen kinderen. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt binnen de bebouwde kom. Rechts staan geparkeerde auto’s en op de stoep spelen kinderen. Wat is hier verstandig?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Gewoon 50 km/u blijven rijden, want de kinderen staan op de stoep",
+            "Snelheid minderen en remklaar zijn voor het geval een kind oversteekt",
+            "Even kort claxonneren zodat de kinderen op de stoep blijven staan"
           ],
           "antwoord": 1,
           "beeld": {

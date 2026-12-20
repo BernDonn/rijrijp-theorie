@@ -25,19 +25,17 @@
       "id": "gevaar",
       "titel": "Gevaarherkenning",
       "samenvatting": [
-        "Je moet altijd kunnen stoppen binnen de afstand die je kunt overzien en die vrij is (RVV art. 19).",
-        "Remmen: er is een direct gevaar dichtbij en je moet nu snelheid minderen om een botsing te voorkomen (RVV art. 19; WVW art. 5).",
-        "Gas loslaten: er is een mogelijk gevaar verderop; door je snelheid alvast te laten zakken houd je ruimte en tijd (RVV art. 19).",
-        "Niets doen: de situatie vraagt geen aanpassing; onnodig remmen kan zelf gevaar of hinder veroorzaken (WVW art. 5).",
-        "Voetgangers op of vlak bij een zebra laat je voorgaan (RVV art. 49 lid 2).",
-        "Binnen de bebouwde kom geef je een bus die richting aangeeft de ruimte om van de halte weg te rijden (RVV art. 56 lid 1).",
-        "Voorrangsvoertuigen met blauw licht en tweetonige hoorn laat je voorgaan (RVV art. 50; art. 29)."
+        "Op het vernieuwde CBR-examen (sinds april 2025) zit gevaarherkenning door het hele examen verweven met realistische situaties, zonder het oude format met drie vaste knoppen.",
+        "Acuut gevaar (kind of bal op de weg, plotselinge remlichten, overstekende fietser): direct krachtig remmen om een botsing te voorkomen (RVV art. 19; WVW art. 5).",
+        "Mogelijk gevaar (spelende kinderen op de stoep, bus die wil wegrijden, wegwerkzaamheden, slecht zicht): op tijd gas loslaten, snelheid aanpassen en remklaar zijn.",
+        "Rustige, overzichtelijke situatie met passende snelheid: alert blijven en gelijkmatig doorrijden zonder onnodig te remmen.",
+        "Kijk altijd in de juiste volgorde: ver vooruit, dichtbij, opzij (stoep, fietspad, zijwegen) en in je spiegels vóórdat je remt of opzij gaat."
       ],
       "ezelsbruggetjes": [
-        "Dichtbij en nu? Remmen. Verderop en misschien? Gas los. Niks aan de hand? Rijden zo.",
-        "Een bal komt nooit alleen: na de bal komt het kind.",
-        "Kijk ver vooruit: wat je vroeg ziet, hoef je laat niet hard af te remmen.",
-        "Stoppen binnen je zicht: zie je minder, rij je minder hard."
+        "Acuut gevaar vlak voor je = direct remmen. Mogelijk gevaar verderop = gas loslaten en remklaar zijn.",
+        "Bal op straat? Reken altijd op een kind erachteraan.",
+        "Eerst spiegelen voordat je afremt of uitwijkt, zodat je weet wie er achter je zit.",
+        "Bij slecht zicht (mist, regen, donker): pas je snelheid aan zodat je binnen je zicht kunt stoppen."
       ]
     },
     {
@@ -96,7 +94,11 @@
       "antwoord": 1,
       "uitleg": "Tijdens het rijden een mobiel elektronisch apparaat vasthouden is verboden, ongeacht waarvoor je het gebruikt. Ook navigeren of de route bekijken valt daaronder.",
       "bron": "RVV art. 61a",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/mens.jpg"
+      }
     },
     {
       "id": "mens-002",
@@ -107,7 +109,11 @@
       "eenheid": "meter",
       "uitleg": "Kinderen onder de 18 die kleiner zijn dan 1,35 m zijn te klein voor alleen de gewone gordel. Zij gebruiken een goedgekeurd kinderbeveiligingssysteem.",
       "bron": "RVV art. 59 lid 1",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/mens.jpg"
+      }
     },
     {
       "id": "mens-003",
@@ -121,7 +127,11 @@
       "antwoord": 1,
       "uitleg": "Een naar achteren gericht kinderzitje mag niet op een plaats met een werkende voorairbag: de airbag kan het kind bij een botsing ernstig verwonden. Het mag alleen als de airbag is uitgeschakeld.",
       "bron": "RVV art. 59 lid 3",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/mens.jpg"
+      }
     },
     {
       "id": "mens-004",
@@ -132,7 +142,12 @@
       "eenheid": "promille",
       "uitleg": "Wie zijn eerste rijbewijs op 18 jaar of ouder haalt, is de eerste vijf jaar beginnend bestuurder. Dan geldt een grens van 0,2 milligram per milliliter bloed (0,2 promille) in plaats van 0,5.",
       "bron": "WVW art. 8 lid 3 onder 2°",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h10_01_remmen_fietser.jpg",
+        "snelheid": 40
+      }
     },
     {
       "id": "mens-005",
@@ -146,7 +161,12 @@
       "antwoord": 1,
       "uitleg": "Wie bij een ongeval met schade betrokken is, mag pas weg als hij de gelegenheid heeft geboden zijn identiteit en die van zijn auto vast te stellen, bijvoorbeeld door je gegevens achter te laten of de politie te bellen.",
       "bron": "WVW art. 7 lid 1b en lid 2",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_03_nacht_tegenligger.jpg",
+        "snelheid": 70
+      }
     },
     {
       "id": "mens-006",
@@ -157,7 +177,12 @@
       "eenheid": "meter",
       "uitleg": "Bij slepen mag de tussenruimte niet groter zijn dan vijf meter. Zo blijft de combinatie goed herkenbaar en beheersbaar voor ander verkeer.",
       "bron": "RVV art. 53",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_03_nacht_tegenligger.jpg",
+        "snelheid": 70
+      }
     },
     {
       "id": "mens-007",
@@ -172,7 +197,12 @@
       "antwoord": 0,
       "uitleg": "Voor ervaren bestuurders ligt de grens op 0,5 milligram alcohol per milliliter bloed, oftewel 0,5 promille. De lagere grens van 0,2 geldt alleen voor beginnende bestuurders.",
       "bron": "WVW art. 8 lid 2b",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_03_nacht_tegenligger.jpg",
+        "snelheid": 70
+      }
     },
     {
       "id": "mens-008",
@@ -186,7 +216,11 @@
       "antwoord": 1,
       "uitleg": "Het verbod gaat over het vasthouden van het apparaat. Handsfree bellen zonder vasthouden is niet verboden, maar het leidt wel af; je mag nooit zo rijden dat er gevaar ontstaat.",
       "bron": "RVV art. 61a; WVW art. 5",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/mens.jpg"
+      }
     },
     {
       "id": "mens-009",
@@ -194,14 +228,19 @@
       "type": "mk",
       "vraag": "Je verhuist met een gehuurde bestelauto. Een vriend wil achterin tussen de dozen in de laadruimte meerijden. Mag dat?",
       "opties": [
-        "Ja, als hij stevig zit",
-        "Ja, maar alleen op een korte afstand",
-        "Nee, personen vervoeren in de laadruimte is verboden"
+        "Ja, zolang de passagier stevig blijft zitten",
+        "Ja, maar alleen op korte ritten binnen de kom",
+        "Nee, vervoer in de laadruimte is verboden"
       ],
       "antwoord": 2,
       "uitleg": "Personen vervoeren in de open of gesloten laadruimte van een motorvoertuig is verboden. Er zijn alleen uitzonderingen voor onder meer ambulances, politie en brandweer en vergunde optochten.",
       "bron": "RVV art. 61b lid 1",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "mens-010",
@@ -215,7 +254,11 @@
       "antwoord": 1,
       "uitleg": "Iedereen moet op een eigen zitplaats zitten, en op zitplaatsen met gordels mogen niet meer passagiers mee dan er gordels zijn. Een zesde persoon heeft geen zitplaats en geen gordel.",
       "bron": "RVV art. 58a lid 1; art. 59 lid 1",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/mens.jpg"
+      }
     },
     {
       "id": "mens-011",
@@ -230,7 +273,12 @@
       "antwoord": 0,
       "uitleg": "Het kinderzitje is verplicht voor kinderen onder de 18 die kleiner zijn dan 1,35 m. Dit kind is langer, dus het gebruikt de gewone autogordel, net als volwassenen.",
       "bron": "RVV art. 59 lid 1",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "mens-012",
@@ -245,7 +293,12 @@
       "antwoord": 1,
       "uitleg": "Het is de bestuurder verboden passagiers jonger dan 12 jaar anders te vervoeren dan de wet voorschrijft. Als bestuurder ben jij dus verantwoordelijk voor de beveiliging van jonge kinderen.",
       "bron": "RVV art. 59 lid 8",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h10_01_remmen_fietser.jpg",
+        "snelheid": 40
+      }
     },
     {
       "id": "mens-013",
@@ -260,7 +313,12 @@
       "antwoord": 1,
       "uitleg": "Bij incidenteel vervoer over een korte afstand mag een kind vanaf 3 jaar en kleiner dan 1,35 m achterin met de gewone autogordel. Dit geldt niet als een ouder van het kind de auto bestuurt of de eigenaar of houder is.",
       "bron": "RVV art. 59b lid 2",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_08_pech_vluchtstrook.jpg",
+        "snelheid": 0
+      }
     },
     {
       "id": "mens-014",
@@ -268,14 +326,19 @@
       "type": "mk",
       "vraag": "Je auto staat met pech stil op een plek waar naderend verkeer hem niet op tijd kan zien. Je alarmlichten werken niet. Waar plaats je de gevarendriehoek?",
       "opties": [
-        "Op ongeveer 30 meter achter de auto, aan de kant van het naderende verkeer",
-        "Direct achter de achterbumper",
-        "Op het dak van de auto"
+        "Ongeveer 30 meter achter de auto",
+        "Ongeveer 5 meter achter de achterbumper",
+        "Direct naast het linker voorwiel van de auto"
       ],
       "antwoord": 0,
       "uitleg": "De gevarendriehoek moet goed zichtbaar op de weg staan, op ongeveer 30 meter van de auto, aan de kant van het verkeer dat gevaar loopt. Met werkende alarmlichten (knipperend waarschuwingslicht) is de driehoek niet verplicht.",
       "bron": "RVV art. 58 lid 1, 2 en 3",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_08_pech_vluchtstrook.jpg",
+        "snelheid": 0
+      }
     },
     {
       "id": "mens-015",
@@ -289,7 +352,12 @@
       "antwoord": 1,
       "uitleg": "Het is verboden een voertuig te besturen onder zodanige invloed van een stof waarvan je weet of moet weten dat die de rijvaardigheid kan verminderen, dat je niet meer behoorlijk kunt rijden. Dat geldt ook voor medicijnen.",
       "bron": "WVW art. 8 lid 1",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_09_vluchtstrook_leeg.jpg",
+        "snelheid": 80
+      }
     },
     {
       "id": "mens-016",
@@ -297,14 +365,19 @@
       "type": "mk",
       "vraag": "Een vriend heeft op een feest duidelijk te veel gedronken en vraagt of hij jouw auto mag lenen om naar huis te rijden. Wat zegt de wet?",
       "opties": [
-        "Het mag, hij is zelf verantwoordelijk",
-        "Het mag als hij heel rustig rijdt",
-        "Het is verboden om hem te laten rijden"
+        "Dat mag, want hij is zelf verantwoordelijk",
+        "Dat mag als hij rustig in een woonwijk rijdt",
+        "Dat is verboden: je mag hem niet laten rijden"
       ],
       "antwoord": 2,
       "uitleg": "Het is ook verboden iemand een motorrijtuig te laten besturen als je weet of redelijkerwijs moet weten dat hij onder invloed is. Jij bent dan ook strafbaar.",
       "bron": "WVW art. 8 lid 6",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_03_nacht_tegenligger.jpg",
+        "snelheid": 60
+      }
     },
     {
       "id": "mens-017",
@@ -318,7 +391,12 @@
       "antwoord": 0,
       "uitleg": "De wet verbiedt niet alleen gedrag dat gevaar veroorzaakt, maar ook gedrag dat gevaar kan veroorzaken of het verkeer kan hinderen. Er hoeft dus niets te gebeuren om in overtreding te zijn.",
       "bron": "WVW art. 5",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "mens-018",
@@ -326,14 +404,19 @@
       "type": "mk",
       "vraag": "Je bent betrokken bij een ongeval waarbij een fietser gewond raakt en niet zelf hulp kan halen. Je hebt je naam en kenteken al aan een omstander gegeven. Mag je nu wegrijden?",
       "opties": [
-        "Ja, je gegevens zijn bekend",
-        "Nee, je mag een gewonde niet hulpeloos achterlaten",
-        "Ja, als je zelf haast hebt"
+        "Ja, want je hebt je gegevens achtergelaten",
+        "Nee, een gewonde mag je niet achterlaten",
+        "Ja, als omstanders al 112 hebben gebeld"
       ],
       "antwoord": 1,
       "uitleg": "Je gegevens achterlaten is genoeg bij gewone schade of letsel, maar nooit als een gewonde daardoor in hulpeloze toestand achterblijft. Je blijft dan en zorgt dat het slachtoffer geholpen wordt.",
       "bron": "WVW art. 7 lid 1c en lid 2",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_08_pech_vluchtstrook.jpg",
+        "snelheid": 0
+      }
     },
     {
       "id": "mens-019",
@@ -348,7 +431,11 @@
       "antwoord": 2,
       "uitleg": "Ook een begeleider mag niet onder invloed zijn. Voor hem geldt de algemene grens van 0,5 promille; de grens van 0,2 is voor beginnende bestuurders.",
       "bron": "WVW art. 8 lid 2",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/mens.jpg"
+      }
     },
     {
       "id": "mens-020",
@@ -362,277 +449,380 @@
       "antwoord": 0,
       "uitleg": "Het is verboden je zo te gedragen dat door jouw schuld een ongeval gebeurt waarbij een ander overlijdt of (zwaar) letsel oploopt. Schuld betekent hier: onvoorzichtig of onoplettend, opzet is niet nodig.",
       "bron": "WVW art. 6",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_01_schemer_buiten.jpg",
+        "snelheid": 60
+      }
     },
     {
       "id": "gevaar-001",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 50 km/u door een woonwijk met aan beide kanten geparkeerde auto's. Op 20 meter voor je rolt plotseling een bal tussen twee geparkeerde auto's door de straat op. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt 40 km/u door een woonstraat met geparkeerde auto’s. Vlak voor je rolt een bal de weg op. Wat is de veiligste actie?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Met dezelfde snelheid links langs de bal heen sturen",
+        "Direct remmen om te stoppen, omdat er een kind achteraan kan rennen",
+        "Kort claxonneren en daarna rustig doorrijden"
       ],
-      "antwoord": 0,
-      "uitleg": "Waar een bal de straat op rolt, kan direct een kind achteraan rennen. Op 20 meter moet je nu je snelheid flink verminderen om op tijd te kunnen stoppen.",
+      "antwoord": 1,
+      "uitleg": "Waar een bal de straat op rolt, volgt vaak een kind dat niet op het verkeer let. Rem direct zodat je op tijd stilstaat.",
       "bron": "RVV art. 19; WVW art. 5",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/gevaar.jpg",
+        "snelheid": 40
+      }
     },
     {
       "id": "gevaar-002",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. Op ruim 200 meter voor je rijdt een tractor met ongeveer 25 km/u in dezelfde richting. Er komt een lange rij tegenliggers aan, zodat je voorlopig niet kunt inhalen. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. Voor je rijdt een langzame trekker en er komen tegenliggers aan. Wat doe je?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Snel inhalen voordat de eerste tegenligger dichtbij is",
+        "Op tijd gas loslaten, afstand houden en wachten tot de weg vrij is",
+        "Dicht achter de trekker blijven rijden zodat je daarna snel kunt inhalen"
       ],
       "antwoord": 1,
-      "uitleg": "Je loopt snel in op de langzame tractor en kunt hem door de tegenliggers nog niet inhalen. Hij is nog ver weg, dus door nu gas los te laten pas je je snelheid tijdig aan zonder te hoeven remmen.",
+      "uitleg": "Bij tegemoetkomend verkeer mag je niet inhalen. Pas je snelheid ruim op tijd aan en houd voldoende afstand zodat je zicht houdt.",
       "bron": "RVV art. 19",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/inhalen.jpg",
+        "snelheid": 80
+      }
     },
     {
       "id": "gevaar-003",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 100 km/u op de rechterrijstrook van een rustige autosnelweg. Ver achter je rijdt een auto op de invoegstrook. Voor je is de weg vrij. Wat doe je?",
+      "type": "jn",
+      "vraag": "Je rijdt 100 km/u op de rechterrijstrook van een rustige autosnelweg. De weg voor je is vrij en de invoegstrook is leeg. Moet je hier naar links opschuiven?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Ja",
+        "Nee"
       ],
-      "antwoord": 2,
-      "uitleg": "De auto op de invoegstrook is ver achter je en hindert jou niet. Er is geen reden om je snelheid te veranderen.",
+      "antwoord": 1,
+      "uitleg": "Er is geen gevaar en geen invoegend verkeer. Je blijft gewoon met passende snelheid op de rechterrijstrook rijden.",
       "bron": "RVV art. 19; WVW art. 5",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_09_vluchtstrook_leeg.jpg",
+        "snelheid": 100
+      }
     },
     {
       "id": "gevaar-004",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Op 60 meter voor je staat een lijnbus bij de halte. De buschauffeur zet zijn richtingaanwijzer aan om weg te rijden. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Verderop bij de halte zet een lijnbus zijn linker richtingaanwijzer aan. Wat doe je?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Snel langs de bus rijden voordat hij van de halte wegrijdt",
+        "Gas loslaten en de bus de gelegenheid geven weg te rijden",
+        "Alleen naar links uitwijken zonder je snelheid te verlagen"
       ],
       "antwoord": 1,
-      "uitleg": "Binnen de bebouwde kom moet je een bus die richting aangeeft de gelegenheid geven weg te rijden. Op 60 meter is gas loslaten genoeg om hem ruimte te geven.",
+      "uitleg": "Binnen de bebouwde kom moet je een bus die van een halte wegrijdt voor laten gaan (RVV art. 56). Laat op tijd gas los en geef de bus ruimte.",
       "bron": "RVV art. 56 lid 1",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h2_11_bus_halte.jpg",
+        "snelheid": 50
+      }
     },
     {
       "id": "gevaar-005",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 50 km/u. Op 30 meter voor je staat een voetganger aan de rand van een zebrapad en kijkt naar de overkant. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt 40 km/u en nadert dit zebrapad. Aan de rand staat een voetganger die duidelijk wil oversteken. Wat doe je?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Afremmen en stoppen vóór het zebrapad om de voetganger voor te laten gaan",
+        "Doorrijden zolang de voetganger nog niet met beide voeten op het zebrapad staat",
+        "Even met je koplampen knipperen om aan te geven dat jij eerst gaat"
       ],
       "antwoord": 0,
-      "uitleg": "Een voetganger die kennelijk wil oversteken bij een zebra moet je laten voorgaan. Op 30 meter moet je nu remmen om voor de zebra te kunnen stoppen.",
+      "uitleg": "Een voetganger die op het punt staat over te steken bij een zebrapad moet je voor laten gaan (RVV art. 49 lid 2).",
       "bron": "RVV art. 49 lid 2",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h2_10_zebra_wachten.jpg",
+        "snelheid": 40
+      }
     },
     {
       "id": "gevaar-006",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 50 km/u in een straat binnen de bebouwde kom. Op 25 meter stapt een kind tussen twee geparkeerde auto's vandaan de rijbaan op, zonder te kijken. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt 40 km/u in een woonstraat. Plotseling stapt een voetganger vlak voor je auto de rijbaan op. Wat doe je?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Alleen gas loslaten en hopen dat de voetganger terugstapt",
+        "Claxonneren en naar de andere weghelft uitwijken",
+        "Direct krachtig remmen om op tijd tot stilstand te komen"
       ],
-      "antwoord": 0,
-      "uitleg": "Het kind staat al op de rijbaan en is dichtbij. Alleen door direct te remmen kun je een aanrijding voorkomen.",
+      "antwoord": 2,
+      "uitleg": "Dit is acuut gevaar: rem direct stevig om een aanrijding te voorkomen.",
       "bron": "RVV art. 19; WVW art. 5",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_03_voetganger_vlakvoor.jpg",
+        "snelheid": 40
+      }
     },
     {
       "id": "gevaar-007",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 80 km/u buiten de bebouwde kom, op ongeveer 50 meter achter een personenauto. Plotseling gaan bij die auto de remlichten aan en hij remt krachtig af. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt achter deze blauwe auto. Plotseling gaan al zijn remlichten aan en hij remt krachtig af. Wat doe je?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Eerst even afwachten waarom de auto remt voordat je zelf remt",
+        "Direct zelf remmen en voldoende volgafstand bewaren",
+        "Snel naar de linkerweghelft sturen om hem in te halen"
       ],
-      "antwoord": 0,
-      "uitleg": "Je voorligger mindert snel vaart, waardoor de afstand bij 80 km/u in enkele seconden sterk afneemt. Je moet direct remmen om niet achterop te botsen.",
+      "antwoord": 1,
+      "uitleg": "Als een voorligger plotseling remt, reageer je direct door zelf te remmen. Wachten of blind uitwijken vergroot de kans op een botsing.",
       "bron": "RVV art. 19",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_14_remlichten_vlakvoor.jpg",
+        "snelheid": 40
+      }
     },
     {
       "id": "gevaar-008",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 100 km/u op de autosnelweg. Op ongeveer 150 meter voor je staat het verkeer op jouw rijstrook stil; de laatste auto heeft de alarmlichten aan. Wat doe je?",
+      "type": "multi",
+      "vraag": "Je rijdt 100 km/u op de autosnelweg en ziet verderop het verkeer stilstaan. Welke twee dingen doe je direct?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Op tijd afremmen en voldoende afstand houden tot de laatste auto",
+        "Alarmlichten aanzetten om het verkeer achter je te waarschuwen",
+        "De vluchtstrook op rijden om tot de volgende afrit door te rijden",
+        "Zoveel mogelijk rechts op de blokmarkering gaan rijden"
       ],
-      "antwoord": 0,
-      "uitleg": "Stilstaand verkeer op 150 meter is bij 100 km/u heel dichtbij: je legt bijna 28 meter per seconde af. Je moet nu remmen om veilig achter de file te stoppen.",
+      "antwoord": [
+        0,
+        1
+      ],
+      "uitleg": "Rem tijdig af, houd ruimte en waarschuw achteropkomend verkeer met je alarmlichten.",
       "bron": "RVV art. 19; WVW art. 5",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_10_file_stil.jpg",
+        "snelheid": 100
+      }
     },
     {
       "id": "gevaar-009",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 50 km/u. Op 20 meter voor je rijdt een fietser die zonder om te kijken naar links uitwijkt om een geparkeerde bestelauto heen, recht voor jouw auto. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt 50 km/u. Vlak voor je steekt een fietser zonder te kijken van rechts de rijbaan over. Wat doe je?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Direct krachtig remmen om een botsing te voorkomen",
+        "Alleen gas loslaten, want de fietser is snel aan de overkant",
+        "Kort claxonneren en op dezelfde snelheid links langssturen"
       ],
       "antwoord": 0,
-      "uitleg": "De fietser komt plotseling dichtbij voor je rijden. Je moet direct remmen om hem de ruimte te geven en een aanrijding te voorkomen.",
+      "uitleg": "Bij acuut gevaar vlak voor je rem je direct krachtig. Uitwijken zonder te remmen is gevaarlijk voor tegenliggers en de fietser.",
       "bron": "RVV art. 19; WVW art. 5",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_09_fietser_oversteken.jpg",
+        "snelheid": 50
+      }
     },
     {
       "id": "gevaar-010",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Op ongeveer 80 meter voor je spelen kinderen met een bal op de stoep, nog niet bij de rijbaan. Wat doe je?",
+      "type": "multi",
+      "vraag": "Je rijdt door een woonstraat. Verderop spelen kinderen op de stoep naast geparkeerde auto’s. Welke twee acties zijn hier juist?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Je snelheid verlagen en je voet remklaar houden",
+        "Extra goed kijken tussen de geparkeerde auto’s en in je binnenspiegel",
+        "50 km/u blijven rijden zolang de kinderen nog op de stoep zijn",
+        "Langdurig claxonneren zodat de kinderen naar binnen gaan"
       ],
-      "antwoord": 1,
-      "uitleg": "Er is nog geen direct gevaar, maar kinderen kunnen onverwacht de straat op komen. Door gas los te laten ben je voorbereid en kun je zo nodig snel stoppen.",
+      "antwoord": [
+        0,
+        1
+      ],
+      "uitleg": "Spelende kinderen kunnen onverwacht de weg op rennen. Verminder snelheid, houd je voet remklaar en kijk in je binnenspiegel voordat je afremt.",
       "bron": "RVV art. 19; WVW art. 5",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_01_spiegel_kinderen.jpg",
+        "snelheid": 40
+      }
     },
     {
       "id": "gevaar-011",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 80 km/u op een weg buiten de bebouwde kom. Op 150 meter voor je begint een scherpe bocht waar je niet omheen kunt kijken. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt 80 km/u buiten de bebouwde kom en rijdt een dichte mistbank in met nog maar 50 meter zicht. Wat doe je?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Groot licht aanzetten en 80 km/u blijven rijden",
+        "Je snelheid flink verlagen en dimlicht voeren",
+        "Dicht achter een voorligger gaan rijden om zijn achterlichten te zien"
       ],
       "antwoord": 1,
-      "uitleg": "In de bocht kun je minder ver vooruit kijken, dus moet je daar langzamer rijden om binnen je zicht te kunnen stoppen. Op 150 meter is gas loslaten voldoende.",
+      "uitleg": "Bij mist pas je je snelheid aan zodat je binnen je zicht kunt stoppen (RVV art. 19) en voer je dimlicht (geen groot licht, dat verblindt jezelf).",
       "bron": "RVV art. 19",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
+        "snelheid": 80
+      }
     },
     {
       "id": "gevaar-012",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 50 km/u. Op ongeveer 70 meter voor je fietst een oudere fietser die flink slingert op de rijbaan. Er komt een tegenligger aan, zodat je niet direct kunt inhalen. Wat doe je?",
+      "type": "multi",
+      "vraag": "Je rijdt 50 km/u achter een fietser die op een geparkeerde witte auto afrijdt, terwijl er een tegenligger nadert. Welke twee gevaren herken je hier?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "De fietser kan plotseling naar links uitwijken om de auto heen",
+        "Er is door de tegenligger te weinig ruimte om veilig in te halen",
+        "De fietser moet hier stoppen omdat auto’s op de rijbaan voorrang hebben",
+        "Je mag hier toeteren zodat de tegenligger aan de kant gaat"
       ],
-      "antwoord": 1,
-      "uitleg": "De fietser is nog niet dichtbij, maar je kunt hem nu niet met genoeg ruimte voorbij. Door gas los te laten blijf je op veilige afstand tot de weg vrij is.",
+      "antwoord": [
+        0,
+        1
+      ],
+      "uitleg": "De fietser zal om de geparkeerde auto heen sturen, en door de tegenligger kun je niet veilig inhalen. Verminder snelheid en blijf achter de fietser.",
       "bron": "RVV art. 19; WVW art. 5",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_10_fietser_hindernis.jpg",
+        "snelheid": 50
+      }
     },
     {
       "id": "gevaar-013",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 100 km/u op de autosnelweg. Op ongeveer 300 meter voor je gaan bij meerdere auto's de remlichten aan en het verkeer gaat geleidelijk langzamer rijden. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt 50 km/u. Verderop staat een geparkeerde rode auto met zijn linker richtingaanwijzer aan. Wat is het verstandigst?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "50 km/u blijven rijden, want de ander moet bij wegrijden voorrang verlenen",
+        "Gas loslaten, remklaar zijn en kijken of de bestuurder jou ziet",
+        "Direct vol op de rem trappen tot je helemaal stilstaat"
       ],
       "antwoord": 1,
-      "uitleg": "Het verkeer verderop vertraagt, maar staat niet stil en is nog ver weg. Door nu gas los te laten sluit je rustig aan en voorkom je dat je later hard moet remmen.",
+      "uitleg": "Een wegrijdende bestuurder moet jou weliswaar voor laten gaan (RVV art. 54), maar ziet je soms over het hoofd. Anticipeer door gas los te laten en remklaar te zijn.",
       "bron": "RVV art. 19",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_12_geparkeerd_knipper.jpg",
+        "snelheid": 50
+      }
     },
     {
       "id": "gevaar-014",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 50 km/u in een rustige straat binnen de bebouwde kom. Op de stoep loopt een voetganger in dezelfde richting als jij, met zijn rug naar de weg. Er is geen oversteekplaats. Wat doe je?",
+      "type": "jn",
+      "vraag": "Je rijdt 50 km/u in een overzichtelijke straat met aan beide kanten een vrijliggend fietspad. De rijbaan is vrij. Moet je hier afremmen?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Ja",
+        "Nee"
       ],
-      "antwoord": 2,
-      "uitleg": "De voetganger loopt gewoon over de stoep en maakt geen aanstalten om over te steken. Er is geen aanleiding om je snelheid te veranderen.",
+      "antwoord": 1,
+      "uitleg": "De fietsers rijden op vrijliggende fietspaden en er is geen gevaar op de rijbaan. Blijf alert, maar je hoeft niet onnodig te remmen.",
       "bron": "RVV art. 19; WVW art. 5",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_11_fietspaden_beide.jpg",
+        "snelheid": 50
+      }
     },
     {
       "id": "gevaar-015",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 80 km/u op een rechte weg buiten de bebouwde kom. Op ongeveer 200 meter komt een tegenligger aan die netjes op zijn eigen weghelft rijdt. Wat doe je?",
+      "type": "jn",
+      "vraag": "Je rijdt 80 km/u op een rechte weg buiten de bebouwde kom. De tegenligger blijft op zijn eigen helft en de fietser rijdt op het vrijliggende fietspad. Is er hier een reden om te remmen?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Ja",
+        "Nee"
       ],
-      "antwoord": 2,
-      "uitleg": "Een tegenligger op zijn eigen weghelft is een normale situatie. Er is ruimte genoeg; remmen of gas loslaten is niet nodig.",
+      "antwoord": 1,
+      "uitleg": "De situatie is rustig en overzichtelijk en je snelheid past bij de weg. Blijf alert en houd je snelheid aan.",
       "bron": "RVV art. 3 lid 1; RVV art. 19",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_06_buiten_rustig.jpg",
+        "snelheid": 80
+      }
     },
     {
       "id": "gevaar-016",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 30 km/u in een woonwijk. Op 40 meter voor je heeft een fietser van rechts de straat overgestoken. Hij is al helemaal aan de overkant en fietst daar een zijstraat in, van jouw weg af. Wat doe je?",
+      "type": "mk",
+      "vraag": "Je rijdt 40 km/u langs een stilstaande bus bij een halte. Plotseling stapt een voetganger achter de bus vandaan de weg op. Wat doe je?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Direct krachtig remmen om een aanrijding te voorkomen",
+        "Snel naar de linkerweghelft sturen zonder te remmen",
+        "Claxonneren zodat de voetganger direct stil blijft staan"
       ],
-      "antwoord": 2,
-      "uitleg": "De fietser is al overgestoken en rijdt van jouw weg af. De weg voor je is vrij, dus je hoeft niets te doen.",
+      "antwoord": 0,
+      "uitleg": "Passagiers stappen vaak onverwacht achter of voor een stilstaande bus de weg op. Rem direct stevig om te stoppen.",
       "bron": "RVV art. 19",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_16_bus_voetganger.jpg",
+        "snelheid": 40
+      }
     },
     {
       "id": "gevaar-017",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 100 km/u op de linkerrijstrook van een autosnelweg en bent bijna langs een vrachtauto die rustig op de rechterrijstrook rijdt. De vrachtauto geeft geen richting aan en voor jou is de weg vrij. Wat doe je?",
+      "type": "jn",
+      "vraag": "Je rijdt 80 km/u op een rustige weg buiten de bebouwde kom op ruime afstand achter een auto die even hard rijdt, zonder remlichten. Moet je hier afremmen?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Ja",
+        "Nee"
       ],
-      "antwoord": 2,
-      "uitleg": "De vrachtauto blijft op zijn rijstrook en jouw rijstrook is vrij. Je kunt de inhaalactie gewoon afmaken zonder je snelheid aan te passen.",
+      "antwoord": 1,
+      "uitleg": "Je houdt voldoende afstand en het verkeer rijdt gelijkmatig door. Blijf alert zonder onnodig te remmen.",
       "bron": "RVV art. 11 lid 1; RVV art. 19",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_15_buiten_voorligger_ruim.jpg",
+        "snelheid": 80
+      }
     },
     {
       "id": "gevaar-018",
       "module": "gevaar",
-      "type": "gevaar",
-      "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. Naast je weg ligt een parallelweg, gescheiden door een brede grasstrook met een sloot. Op die parallelweg rijdt een tractor in dezelfde richting. Wat doe je?",
+      "type": "mk",
+      "vraag": "Het is donker en je rijdt 50 km/u binnen de bebouwde kom. Vlak voor je steekt een voetganger in donkere kleding de weg over. Wat doe je?",
       "opties": [
-        "Remmen",
-        "Gas loslaten",
-        "Niets doen"
+        "Kort met groot licht seinen zodat de voetganger sneller doorloopt",
+        "Direct krachtig remmen om op tijd tot stilstand te komen",
+        "Alleen gas loslaten en om de voetganger heen sturen"
       ],
-      "antwoord": 2,
-      "uitleg": "De tractor rijdt op een andere, duidelijk gescheiden weg en kan niet zomaar op jouw weg komen. Er is geen reden om je snelheid aan te passen.",
+      "antwoord": 1,
+      "uitleg": "In het donker zijn voetgangers in donkere kleding pas laat zichtbaar. Bij acuut gevaar vlak voor je rem je direct krachtig.",
       "bron": "RVV art. 19",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_18_nacht_voetganger.jpg",
+        "snelheid": 50
+      }
     },
     {
       "id": "milieu-001",
@@ -647,7 +837,12 @@
       "antwoord": 1,
       "uitleg": "Door vroeg gas los te laten en in de versnelling uit te rollen, verbruik je weinig of geen brandstof en hoef je minder te remmen. Doorrijden en dan hard remmen verspilt energie.",
       "bron": "Algemene rijkennis",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h8_01_rood_stopstreep.jpg",
+        "snelheid": 50
+      }
     },
     {
       "id": "milieu-002",
@@ -655,14 +850,19 @@
       "type": "mk",
       "vraag": "Welke schakelstijl is het zuinigst?",
       "opties": [
-        "Elke versnelling uittrekken tot hoge toeren",
+        "Elke versnelling doortrekken tot hoge toeren",
         "Zo lang mogelijk in de tweede versnelling blijven",
-        "Vroeg opschakelen en in een zo hoog mogelijke versnelling rijden"
+        "Vroeg opschakelen naar een hogere versnelling"
       ],
       "antwoord": 2,
       "uitleg": "Rijden in een hoge versnelling bij een laag toerental kost minder brandstof. Lang in een lage versnelling met hoge toeren rijden verhoogt het verbruik.",
       "bron": "Algemene rijkennis",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h12_02_buiten_rustig.jpg",
+        "snelheid": 80
+      }
     },
     {
       "id": "milieu-003",
@@ -676,7 +876,12 @@
       "antwoord": 0,
       "uitleg": "Een stationair draaiende motor verbruikt brandstof en stoot uitlaatgassen uit zonder dat je vooruitkomt. Bij langer stilstaan is motor uit zuiniger en schoner.",
       "bron": "Algemene rijkennis",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h4_09_kruispunt_vol.jpg",
+        "snelheid": 0
+      }
     },
     {
       "id": "milieu-004",
@@ -684,14 +889,18 @@
       "type": "mk",
       "vraag": "Wat is een gevolg van een te lage bandenspanning?",
       "opties": [
-        "Hoger brandstofverbruik en slechtere wegligging",
-        "Lager brandstofverbruik",
-        "Betere grip en kortere remweg"
+        "Hoger verbruik en slechtere wegligging",
+        "Lager brandstofverbruik en minder slijtage",
+        "Betere grip op nat wegdek en kortere remweg"
       ],
       "antwoord": 0,
       "uitleg": "Zachte banden hebben meer rolweerstand, waardoor je meer brandstof verbruikt. Ook worden de wegligging en het remgedrag slechter. Houd daarom de door de fabrikant voorgeschreven spanning aan.",
       "bron": "Algemene rijkennis; Regeling voertuigen art. 5.2.27 lid 9",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/voertuig.jpg"
+      }
     },
     {
       "id": "milieu-005",
@@ -706,7 +915,12 @@
       "antwoord": 1,
       "uitleg": "Een dakkoffer vergroot de luchtweerstand, vooral bij hogere snelheden, en dat kost extra brandstof. Haal hem eraf als je hem niet gebruikt.",
       "bron": "Algemene rijkennis",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/autosnelweg.jpg",
+        "snelheid": 120
+      }
     },
     {
       "id": "milieu-006",
@@ -720,7 +934,12 @@
       "antwoord": 0,
       "uitleg": "Hoe zwaarder de auto, hoe meer energie nodig is om op te trekken. Onnodige ballast eruit halen bespaart dus brandstof.",
       "bron": "Algemene rijkennis",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h12_02_buiten_rustig.jpg",
+        "snelheid": 80
+      }
     },
     {
       "id": "milieu-007",
@@ -731,7 +950,12 @@
       "eenheid": "seconden",
       "uitleg": "Kies een vast punt dat je voorligger passeert en tel 'eenentwintig, tweeëntwintig'. Ben je eerder bij dat punt, dan zit je te dicht op je voorligger. Meer afstand geeft ook een rustiger en zuiniger rijstijl.",
       "bron": "Algemene rijkennis; RVV art. 19",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/autosnelweg.jpg",
+        "snelheid": 100
+      }
     },
     {
       "id": "milieu-008",
@@ -742,7 +966,12 @@
       "eenheid": "keer",
       "uitleg": "De remweg groeit met het kwadraat van de snelheid. Twee keer zo hard rijden geeft dus 2 x 2 = 4 keer zo'n lange remweg.",
       "bron": "Algemene rijkennis",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/gevaar.jpg",
+        "snelheid": 50
+      }
     },
     {
       "id": "milieu-009",
@@ -757,7 +986,12 @@
       "antwoord": 2,
       "uitleg": "100 km/u is ongeveer 28 meter per seconde. In 2 seconden leg je dus zo'n 55 meter af.",
       "bron": "Algemene rijkennis",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h8_01_rood_stopstreep.jpg",
+        "snelheid": 0
+      }
     },
     {
       "id": "milieu-010",
@@ -771,7 +1005,12 @@
       "antwoord": 0,
       "uitleg": "Bestuurders van een motorvoertuig mogen met hun voertuig geen onnodig geluid veroorzaken. Motor laten brullen zonder reden is onnodig geluid.",
       "bron": "RVV art. 57",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h12_06_milieuzone_bord.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "milieu-011",
@@ -779,14 +1018,19 @@
       "type": "mk",
       "vraag": "Je nadert een milieuzone met een bord dat de zone sluit voor personenauto's vanwege emissie-eisen. Voor welke personenauto's geldt deze milieuzone?",
       "opties": [
-        "Voor alle personenauto's",
-        "Alleen voor elektrische personenauto's",
-        "Voor personenauto's met een dieselmotor"
+        "Voor alle benzine- en dieselpersonenauto’s",
+        "Alleen voor elektrische personenauto’s",
+        "Voor personenauto’s met een dieselmotor"
       ],
       "antwoord": 2,
       "uitleg": "Een milieuzone krachtens bord C22e geldt voor personenauto's, bedrijfsauto's, vrachtauto's en autobussen met een dieselmotor. Het onderbord geeft aan welke emissieklassen nog toegang hebben.",
       "bron": "RVV art. 86d lid 1; Bijlage 1 RVV, bord C22e",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h12_06_milieuzone_bord.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "milieu-012",
@@ -800,7 +1044,11 @@
       "antwoord": 1,
       "uitleg": "Voertuigen met een datum van eerste toelating van veertig jaar of ouder zijn uitgezonderd van de milieuzone. Deze oldtimer mag er dus in.",
       "bron": "RVV art. 86d lid 3b",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/milieu.jpg"
+      }
     },
     {
       "id": "voertuig-001",
@@ -811,7 +1059,11 @@
       "eenheid": "personen",
       "uitleg": "Categorie B is voor motorrijtuigen voor ten hoogste acht personen naast de bestuurder. Een voertuig voor meer dan acht passagiers is een autobus.",
       "bron": "Reglement rijbewijzen art. 15 lid 1e; RVV art. 1 (autobus)",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/voertuig.jpg"
+      }
     },
     {
       "id": "voertuig-002",
@@ -822,7 +1074,11 @@
       "eenheid": "mm",
       "uitleg": "De profilering van de hoofdgroeven moet over de hele omtrek van het loopvlak ten minste 1,6 mm zijn. Met minder profiel voert de band water slecht af en neemt de grip sterk af.",
       "bron": "Regeling voertuigen art. 5.2.27 lid 4",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/voertuig.jpg"
+      }
     },
     {
       "id": "voertuig-003",
@@ -837,7 +1093,15 @@
       "antwoord": 2,
       "uitleg": "Rijbewijs B geldt voor motorrijtuigen op vier of meer wielen met een toegestane maximum massa van niet meer dan 3500 kg. Alleen voor auto's op alternatieve brandstoffen (bijvoorbeeld elektrisch) geldt een uitzondering tot 4250 kg, en dan pas als je je rijbewijs B minstens twee jaar hebt.",
       "bron": "Reglement rijbewijzen art. 15 lid 1e; art. 15 lid 8",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "rem",
+          "olie",
+          "temperatuur"
+        ]
+      }
     },
     {
       "id": "voertuig-004",
@@ -848,7 +1112,12 @@
       "eenheid": "kg",
       "uitleg": "Aanhangwagens tot 750 kg toegestane maximum massa vallen altijd onder rijbewijs B. Is de aanhangwagen zwaarder, dan mag het samenstel niet boven de 3500 kg komen.",
       "bron": "Reglement rijbewijzen art. 15 lid 1e",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "voertuig-005",
@@ -863,7 +1132,12 @@
       "antwoord": 0,
       "uitleg": "De aanhangwagen is zwaarder dan 750 kg, dus kijk je naar het samenstel: 2300 + 1000 = 3300 kg. Dat is niet meer dan 3500 kg, dus het mag met rijbewijs B.",
       "bron": "Reglement rijbewijzen art. 15 lid 1e",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_10_snelweg_130.jpg",
+        "snelheid": 85
+      }
     },
     {
       "id": "voertuig-006",
@@ -871,14 +1145,19 @@
       "type": "mk",
       "vraag": "Je auto heeft een toegestane maximum massa van 2000 kg, je aanhangwagen 1800 kg. Samen is dat 3800 kg. Wat geldt voor iemand met rijbewijs B?",
       "opties": [
-        "Dat mag altijd met rijbewijs B",
-        "Dat mag alleen als de aanhangwagen geremd is",
-        "Dat mag alleen na een extra rijproef, met een aantekening op je rijbewijs"
+        "Dat mag altijd met een gewoon rijbewijs B",
+        "Dat mag alleen als de aanhanger geremd is",
+        "Alleen na een extra rijproef (code 96 of BE)"
       ],
       "antwoord": 2,
       "uitleg": "Een samenstel tussen 3500 en 4250 kg valt alleen onder rijbewijs B als je een extra rijproef hebt gedaan en dat met een code op je rijbewijs staat. Zonder die code mag het niet met B.",
       "bron": "Reglement rijbewijzen art. 15 lid 5; art. 72 lid 2",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_10_snelweg_130.jpg",
+        "snelheid": 85
+      }
     },
     {
       "id": "voertuig-007",
@@ -889,7 +1168,12 @@
       "eenheid": "kg",
       "uitleg": "De extra rijproef geeft de bevoegdheid voor een samenstel boven 3500 kg maar niet meer dan 4250 kg, met een aanhangwagen zwaarder dan 750 kg.",
       "bron": "Reglement rijbewijzen art. 72 lid 2; art. 15 lid 5",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "voertuig-008",
@@ -900,7 +1184,12 @@
       "eenheid": "jaar",
       "uitleg": "Het theorie-examen voor categorie B kan worden afgelegd door personen die zestien jaar zijn geworden.",
       "bron": "Reglement rijbewijzen art. 56 lid 3",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "voertuig-009",
@@ -915,7 +1204,12 @@
       "antwoord": 0,
       "uitleg": "Voor toelating tot het praktijkexamen B moet je niet langer dan een jaar en zes maanden vóór de dag van het praktijkexamen geslaagd zijn voor theorie.",
       "bron": "Reglement rijbewijzen art. 67d lid 1a",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "voertuig-010",
@@ -926,7 +1220,12 @@
       "eenheid": "jaar",
       "uitleg": "De normale minimumleeftijd voor categorie B is 18 jaar. Met een rijbewijs B en een begeleiderspas mag je vanaf 17 jaar rijden, maar alleen samen met een begeleider.",
       "bron": "Reglement rijbewijzen art. 5 lid 8",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h4_12_onderbroken_tegen.jpg",
+        "snelheid": 60
+      }
     },
     {
       "id": "voertuig-011",
@@ -941,7 +1240,12 @@
       "antwoord": 0,
       "uitleg": "Een begeleider is minstens 27 jaar en heeft al minstens vijf jaar een geldig rijbewijs B. Daarnaast gelden nog andere voorwaarden, bijvoorbeeld dat hij de afgelopen jaren geen rijontzegging heeft gehad.",
       "bron": "Reglement rijbewijzen art. 49b lid 1b",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "voertuig-012",
@@ -956,7 +1260,12 @@
       "antwoord": 1,
       "uitleg": "Voor rijonderricht voor categorie B geldt een minimumleeftijd van zestien jaar en zes maanden.",
       "bron": "Reglement rijbewijzen art. 6 lid 5",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "voertuig-013",
@@ -971,7 +1280,12 @@
       "antwoord": 1,
       "uitleg": "Wie zijn eerste rijbewijs op 18 jaar of ouder krijgt, is vijf jaar lang beginnend bestuurder. In die periode geldt de grens van 0,2 promille.",
       "bron": "WVW art. 8 lid 3 onder 2°",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_04_nacht_voorligger.jpg",
+        "snelheid": 40
+      }
     },
     {
       "id": "voertuig-014",
@@ -982,7 +1296,12 @@
       "eenheid": "jaar",
       "uitleg": "Wie rijbewijs B krijgt voordat hij 18 is, valt vijf jaar vanaf de afgifte van dat rijbewijs onder de beginnersgrens van 0,2 promille.",
       "bron": "WVW art. 8 lid 3 onder 3°",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_05_zware_regen.jpg",
+        "snelheid": 70
+      }
     },
     {
       "id": "voertuig-015",
@@ -990,14 +1309,18 @@
       "type": "mk",
       "vraag": "Welke bandenspanning moeten de banden van je auto hebben?",
       "opties": [
-        "Zo hoog mogelijk, dat is zuiniger",
-        "Voor alle auto's 2,0 bar",
-        "De spanning die de fabrikant voor jouw auto voorschrijft"
+        "Zo hoog mogelijk, dat rijdt altijd zuiniger",
+        "Voor alle personenauto’s standaard 2,0 bar",
+        "De spanning die de fabrikant voorschrijft"
       ],
       "antwoord": 2,
       "uitleg": "De banden moeten de spanning hebben die de voertuigfabrikant voor jouw auto voorschrijft. Die staat in de bandenspanningstabel in of op de auto of in het instructieboekje.",
       "bron": "Regeling voertuigen art. 5.2.27 lid 9",
-      "niveau": 1
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/voertuig.jpg"
+      }
     },
     {
       "id": "voertuig-016",
@@ -1011,7 +1334,12 @@
       "antwoord": 0,
       "uitleg": "Banden op één as moeten dezelfde maataanduiding hebben. Alleen bij gebruik van een nood- of reservewiel mag daarvan worden afgeweken.",
       "bron": "Regeling voertuigen art. 5.2.27 lid 8",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/verlichting.jpg",
+        "snelheid": 30
+      }
     },
     {
       "id": "voertuig-017",
@@ -1019,14 +1347,18 @@
       "type": "mk",
       "vraag": "Je ziet een bult (uitstulping) aan de zijkant van een van je banden. Het profiel is nog 4 mm. Wat geldt?",
       "opties": [
-        "De band voldoet niet aan de eisen en moet worden vervangen",
-        "Geen probleem, het profiel is meer dan 1,6 mm",
-        "Alleen een probleem als de bult op het loopvlak zit"
+        "De band is afgekeurd en moet vervangen worden",
+        "Geen probleem zolang het profiel boven 1,6 mm is",
+        "Alleen afkeur als de bult op het loopvlak zit"
       ],
       "antwoord": 0,
       "uitleg": "Banden mogen geen uitstulpingen vertonen, ongeacht hoeveel profiel er nog is. Een bult wijst op inwendige schade en de band kan klappen; laat hem vervangen.",
       "bron": "Regeling voertuigen art. 5.2.27 lid 3",
-      "niveau": 2
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/voertuig.jpg"
+      }
     },
     {
       "id": "voertuig-018",
@@ -1037,7 +1369,63 @@
       "eenheid": "%",
       "uitleg": "Door de voorruit en de zijruiten naast de bestuurder moet minstens 55% van het licht doorkomen. Sterk getinte folie op die ruiten belemmert je zicht en is daarom niet toegestaan.",
       "bron": "Regeling voertuigen art. 5.2.42 lid 3",
-      "niveau": 3
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_04_links_vrij_rechts.jpg",
+        "snelheid": 50
+      }
+    },
+    {
+      "id": "mens-021",
+      "module": "mens",
+      "type": "multi",
+      "niveau": 2,
+      "vraag": "Welke twee uitspraken over het vervoeren van kinderen in een personenauto zijn juist?",
+      "opties": [
+        "Kinderen kleiner dan 1,35 m moeten in een goedgekeurd kinderzitje",
+        "Een kind onder 1,35 m mag op de bijrijdersstoel met een gewone gordel",
+        "Bij een achterwaarts kinderzitje voorin moet de voorairbag uit staan",
+        "Op de achterbank is een gordel voor kinderen pas verplicht vanaf 12 jaar"
+      ],
+      "antwoord": [
+        0,
+        2
+      ],
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/mens.jpg"
+      },
+      "uitleg": "Kinderen onder 1,35 m gebruiken een goedgekeurd kinderbeveiligingssysteem (RVV art. 59) en bij een achterwaarts zitje op de passagiersstoel moet de frontairbag uitgeschakeld zijn.",
+      "bron": "RVV art. 59"
+    },
+    {
+      "id": "voertuig-019",
+      "module": "voertuig",
+      "type": "multi",
+      "niveau": 2,
+      "vraag": "Welke twee rode waarschuwingslampjes op het dashboard betekenen dat je direct veilig moet stoppen?",
+      "opties": [
+        "Oliedruk te laag",
+        "Koelvloeistoftemperatuur te hoog",
+        "Dimlicht ingeschakeld",
+        "Cruise control geactiveerd"
+      ],
+      "antwoord": [
+        0,
+        1
+      ],
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "olie",
+          "temperatuur",
+          "dimlicht",
+          "acc"
+        ]
+      },
+      "uitleg": "Rode lampjes voor oliedruk of oververhitte koelvloeistof wijzen op ernstige motorschade als je doorrijdt. Zet de auto zo snel mogelijk veilig aan de kant.",
+      "bron": "Algemene voertuigkennis"
     }
   ]
 }

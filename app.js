@@ -28,7 +28,7 @@
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const naam = () => ((RR.huidige() || {}).naam || '').trim();
   const fmtTijd = (sec) => `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
-  const TYPE_LABEL = { mk: 'Meerkeuze', jn: 'Ja / nee', getal: 'Vul het getal in', gevaar: 'Gevaarherkenning', hotspot: 'Klik op de weggebruiker' };
+  const TYPE_LABEL = { mk: 'Meerkeuze', jn: 'Ja / nee', multi: 'Kies alle juiste antwoorden', getal: 'Vul het getal in', gevaar: 'Gevaarherkenning', hotspot: 'Klik op de weggebruiker' };
   const GEVAAR_ICO = ['🛑', '🦶', '✅'];
   function scrollTop() { window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' }); }
   function setNav(r) { document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('active', a.dataset.nav === r)); }
@@ -155,7 +155,7 @@
     renderVraag();
   }
 
-  const EXAMEN_VERDELING = { rangorde: 3, voorrang: 8, snelheid: 4, inhalen: 4, autosnelweg: 3, parkeren: 4, borden: 6, lichten: 3, verlichting: 2, mens: 4, gevaar: 6, milieu: 1, voertuig: 2 };
+  const EXAMEN_VERDELING = { rangorde: 3, voorrang: 7, snelheid: 4, inhalen: 4, autosnelweg: 3, parkeren: 4, borden: 5, lichten: 3, verlichting: 2, mens: 4, gevaar: 5, milieu: 1, voertuig: 2, rijhulpsystemen: 3 };
   function bouwExamen() {
     const gekozen = [];
     const used = new Set();
@@ -199,16 +199,48 @@
     if (rest <= 0) { clearInterval(timerId); leverIn(true); }
   }
 
+  function isBeantwoord(v) { return Array.isArray(v) ? v.length > 0 : (v !== undefined && v !== null && v !== ''); }
   function isGoed(q, a) {
-    if (a === undefined || a === null || a === '') return false;
+    if (!isBeantwoord(a)) return false;
+    if (q.type === 'multi') {
+      const sel = (Array.isArray(a) ? a : []).map(Number).sort((x, y) => x - y);
+      const ans = (Array.isArray(q.antwoord) ? q.antwoord : []).map(Number).sort((x, y) => x - y);
+      return sel.length === ans.length && sel.every((v, i) => v === ans[i]);
+    }
     if (q.type === 'getal') { const x = parseFloat(String(a).replace(',', '.')); return !isNaN(x) && Math.abs(x - Number(q.antwoord)) < 1e-9; }
     return String(a) === String(q.antwoord);
   }
   function antwoordTekst(q, a) {
-    if (a === undefined || a === null || a === '') return '— (niet beantwoord)';
+    if (!isBeantwoord(a)) return '— (niet beantwoord)';
+    if (q.type === 'multi') return (Array.isArray(a) ? a : []).map(i => q.opties[i]).filter(Boolean).join(' · ');
     if (q.type === 'getal') return `${a}${q.eenheid ? ' ' + q.eenheid : ''}`;
     if (q.type === 'hotspot') { const v = q.scene.arms[a]; return v ? v.label : a; }
     return q.opties[a];
+  }
+  function toggleMulti(cur, k) {
+    const arr = Array.isArray(cur) ? cur.slice() : [];
+    const n = Number(k), idx = arr.indexOf(n);
+    if (idx >= 0) arr.splice(idx, 1); else arr.push(n);
+    return arr.sort((x, y) => x - y);
+  }
+  function renderOpties(q, a, klaar, action, extraAttr = '') {
+    const isMulti = q.type === 'multi';
+    const selSet = new Set(isMulti ? (Array.isArray(a) ? a.map(Number) : []) : (a !== undefined && a !== '' ? [Number(a)] : []));
+    const ansSet = new Set(isMulti ? (Array.isArray(q.antwoord) ? q.antwoord.map(Number) : []) : [Number(q.antwoord)]);
+    const cls = q.type === 'gevaar' ? 'opts gevaar' : 'opts';
+    const hint = isMulti && !klaar ? `<div class="multi-hint">Meerdere antwoorden zijn goed. Vink alle juiste antwoorden aan.</div>` : '';
+    return hint + `<div class="${cls}">${q.opties.map((o, k) => {
+      let c = 'opt' + (isMulti ? ' opt-multi' : '');
+      if (klaar) {
+        if (ansSet.has(k) && selSet.has(k)) c += ' good';
+        else if (ansSet.has(k)) c += (isMulti ? ' missed' : ' good');
+        else if (selSet.has(k)) c += ' bad';
+      } else if (selSet.has(k)) c += ' sel';
+      const key = isMulti
+        ? `<span class="key check">${selSet.has(k) ? '✓' : ''}</span>`
+        : (q.type === 'gevaar' ? `<span class="ico">${GEVAAR_ICO[k] || ''}</span>` : `<span class="key">${q.type === 'jn' ? (k ? 'N' : 'J') : 'ABCD'[k]}</span>`);
+      return `<button class="${c}" data-action="${action}" ${extraAttr} data-k="${k}" ${klaar ? 'disabled' : ''}>${key}<span>${esc(o)}</span></button>`;
+    }).join('')}</div>`;
   }
 
   function renderVraag() {
@@ -216,19 +248,12 @@
     const n = Q.vragen.length;
     const a = Q.antwoorden[q.id];
     const klaar = Q.modus === 'oefen' && Q.bevestigd[q.id];
-    const visual = q.type === 'hotspot' ? sceneSVG(q.scene) : (q.bord ? bordSVG(q.bord, q.bordWaarde) : '');
+    const visual = q.type === 'hotspot' ? sceneSVG(q.scene) : (q.beeld && window.beeldSVG ? beeldSVG(q.beeld) : (q.bord ? bordSVG(q.bord, q.bordWaarde) : ''));
     let opts = '';
     if (q.type === 'getal') {
       opts = `<div class="numin"><input id="numin" inputmode="decimal" autocomplete="off" placeholder="Jouw antwoord" value="${a !== undefined ? esc(a) : ''}" ${klaar ? 'disabled' : ''}>${q.eenheid ? `<span style="font-weight:700">${esc(q.eenheid)}</span>` : ''}</div>`;
     } else if (q.type !== 'hotspot') {
-      const cls = q.type === 'gevaar' ? 'opts gevaar' : 'opts';
-      opts = `<div class="${cls}">${q.opties.map((o, k) => {
-        let c = 'opt';
-        if (klaar) { if (k === Number(q.antwoord)) c += ' good'; else if (String(a) === String(k)) c += ' bad'; }
-        else if (String(a) === String(k)) c += ' sel';
-        const key = q.type === 'gevaar' ? `<span class="ico">${GEVAAR_ICO[k] || ''}</span>` : `<span class="key">${q.type === 'jn' ? (k ? 'N' : 'J') : 'ABCD'[k]}</span>`;
-        return `<button class="${c}" data-action="kies" data-k="${k}" ${klaar ? 'disabled' : ''}>${key}<span>${esc(o)}</span></button>`;
-      }).join('')}</div>`;
+      opts = renderOpties(q, a, klaar, 'kies');
     }
     let fb = '';
     if (klaar) {
@@ -243,14 +268,14 @@
     if (Q.modus === 'oefen') {
       nav = klaar
         ? `<span></span><button class="btn btn-dark" data-action="volgende">${isLaatste ? 'Bekijk resultaat' : 'Volgende vraag →'}</button>`
-        : `<a class="btn btn-light" href="#/oefenen">Stoppen</a><button class="btn btn-dark" data-action="controleer" ${q.type === 'getal' ? '' : (a === undefined ? 'disabled' : '')}>Controleer</button>`;
+        : `<a class="btn btn-light" href="#/oefenen">Stoppen</a><button class="btn btn-dark" data-action="controleer" ${q.type === 'getal' ? '' : (!isBeantwoord(a) ? 'disabled' : '')}>Controleer</button>`;
     } else {
       nav = `<button class="btn btn-light" data-action="vorige" ${Q.i === 0 ? 'disabled' : ''}>← Vorige</button>
         ${isLaatste ? `<button class="btn btn-primary" data-action="inleveren">Inleveren</button>` : `<button class="btn btn-dark" data-action="volgende">Volgende →</button>`}`;
     }
     const overview = Q.modus === 'examen'
-      ? `<div class="overview">${Q.vragen.map((x, k) => `<button class="${Q.antwoorden[x.id] !== undefined && Q.antwoorden[x.id] !== '' ? 'done' : ''} ${k === Q.i ? 'cur' : ''}" data-action="ga" data-k="${k}">${k + 1}</button>`).join('')}</div>
-         <div class="qnav"><span class="muted">${Object.values(Q.antwoorden).filter(v => v !== '' && v !== undefined).length} van 50 beantwoord</span><button class="btn btn-light" data-action="inleveren">Examen inleveren</button></div>`
+      ? `<div class="overview">${Q.vragen.map((x, k) => `<button class="${isBeantwoord(Q.antwoorden[x.id]) ? 'done' : ''} ${k === Q.i ? 'cur' : ''}" data-action="ga" data-k="${k}">${k + 1}</button>`).join('')}</div>
+         <div class="qnav"><span class="muted">${Q.vragen.filter(x => isBeantwoord(Q.antwoorden[x.id])).length} van 50 beantwoord</span><button class="btn btn-light" data-action="inleveren">Examen inleveren</button></div>`
       : '';
     app.innerHTML = `<div class="quiz">
       <div class="qmeta"><span>${Q.modus === 'examen' ? 'Proefexamen' : 'Oefenen'} · vraag ${Q.i + 1} van ${n}</span>
@@ -291,10 +316,10 @@
   function act(action, el) {
     if (!Q) return;
     const q = Q.vragen[Q.i];
-    if (action === 'kies') { Q.antwoorden[q.id] = el.dataset.k; renderVraag(); return; }
+    if (action === 'kies') { Q.antwoorden[q.id] = q.type === 'multi' ? toggleMulti(Q.antwoorden[q.id], el.dataset.k) : el.dataset.k; renderVraag(); return; }
     if (action === 'controleer') {
       const a = Q.antwoorden[q.id];
-      if (a === undefined || a === '') return;
+      if (!isBeantwoord(a)) return;
       Q.bevestigd[q.id] = true; registreer(q.id, isGoed(q, a)); renderVraag(); return;
     }
     if (action === 'volgende') {
@@ -305,7 +330,7 @@
     if (action === 'vorige') { if (Q.i > 0) { Q.i--; renderVraag(); } return; }
     if (action === 'ga') { Q.i = Number(el.dataset.k); renderVraag(); return; }
     if (action === 'inleveren') {
-      const open = Q.vragen.filter(x => Q.antwoorden[x.id] === undefined || Q.antwoorden[x.id] === '').length;
+      const open = Q.vragen.filter(x => !isBeantwoord(Q.antwoorden[x.id])).length;
       if (open && !confirm(`Je hebt nog ${open} vraag/vragen niet beantwoord. Toch inleveren?`)) return;
       leverIn(false);
     }
@@ -411,7 +436,7 @@
       ['10:15', 'Pauze', '8 minuten'],
       ['10:23', 'Blok 4 · Mens, voertuig & verlichting', 'Licht, gordel en kinderzitje, telefoon, alcohol, banden, rijbewijs'],
       ['11:05', 'Pauze', '8 minuten'],
-      ['11:13', 'Blok 5 · Gevaarherkenning', 'Remmen, gas loslaten of niets doen'],
+      ['11:13', 'Blok 5 · Gevaarherkenning & rijhulpsystemen', 'Gevaren herkennen, anticiperen en moderne rijhulpsystemen (ADAS)'],
       ['11:50', 'Proefexamen', '50 vragen in 30 minuten'],
       ['12:25', 'Bespreking', 'Foutenanalyse en laatste tips'],
       ['13:00', 'Naar het CBR', 'Vervoer naar het examencentrum'],
@@ -470,13 +495,7 @@
     if (q.type === 'getal') {
       opts = `<div class="numin"><input data-th-num="${q.id}" inputmode="decimal" autocomplete="off" placeholder="Jouw antwoord" value="${a !== undefined ? esc(a) : ''}" ${klaar ? 'disabled' : ''}>${q.eenheid ? `<span style="font-weight:700">${esc(q.eenheid)}</span>` : ''}</div>`;
     } else {
-      opts = `<div class="opts ${q.type === 'gevaar' ? 'gevaar' : ''}">${q.opties.map((o, k) => {
-        let c = 'opt';
-        if (klaar) { if (k === Number(q.antwoord)) c += ' good'; else if (String(a) === String(k)) c += ' bad'; }
-        else if (String(a) === String(k)) c += ' sel';
-        const key = q.type === 'gevaar' ? `<span class="ico">${GEVAAR_ICO[k] || ''}</span>` : `<span class="key">${q.type === 'jn' ? (k ? 'N' : 'J') : 'ABCD'[k]}</span>`;
-        return `<button class="${c}" data-action="th-kies" data-q="${q.id}" data-k="${k}" ${klaar ? 'disabled' : ''}>${key}<span>${esc(o)}</span></button>`;
-      }).join('')}</div>`;
+      opts = renderOpties(q, a, klaar, 'th-kies', `data-q="${q.id}"`);
     }
     let fb = '';
     if (klaar) {
@@ -488,7 +507,7 @@
       <div class="ev-kop"><span>📝 Test jezelf · ${TYPE_LABEL[q.type] || 'Vraag'}</span>${eerder}</div>
       <div class="ev-body ${visual ? '' : 'zonder'}">${visual ? `<div class="ev-beeld">${visual}</div>` : ''}
         <div class="ev-vraag"><p class="qtext">${esc(q.vraag)}</p>${opts}${fb}
-          <div class="qnav">${klaar ? `<button class="btn btn-light" data-action="th-opnieuw" data-q="${q.id}">↻ Opnieuw</button>` : `<span></span><button class="btn btn-dark" data-action="th-check" data-q="${q.id}" ${q.type !== 'getal' && a === undefined ? 'disabled' : ''}>Controleer</button>`}</div>
+          <div class="qnav">${klaar ? `<button class="btn btn-light" data-action="th-opnieuw" data-q="${q.id}">↻ Opnieuw</button>` : `<span></span><button class="btn btn-dark" data-action="th-check" data-q="${q.id}" ${q.type !== 'getal' && !isBeantwoord(a) ? 'disabled' : ''}>Controleer</button>`}</div>
         </div></div></div>`;
   }
   function thHerteken(qid) {
@@ -501,10 +520,10 @@
   function thVoortgangHTML(v) { return `<div class="bar"><i style="width:${v.pct}%"></i></div><div class="muted" style="font-size:13px;margin-top:4px">${v.goed} van ${v.totaal} toetsvragen goed</div>`; }
   function thActie(a, qid, k) {
     const q = THVRAGEN[qid]; if (!q) return;
-    if (a === 'th-kies') { thAntw[qid] = { a: String(k) }; thHerteken(qid); return; }
+    if (a === 'th-kies') { thAntw[qid] = { a: q.type === 'multi' ? toggleMulti(thAntw[qid] && thAntw[qid].a, k) : String(k) }; thHerteken(qid); return; }
     if (a === 'th-opnieuw') { delete thAntw[qid]; thHerteken(qid); return; }
     if (a === 'th-check') {
-      const cur = thAntw[qid]; if (!cur || cur.a === undefined || cur.a === '') return;
+      const cur = thAntw[qid]; if (!cur || !isBeantwoord(cur.a)) return;
       cur.klaar = true;
       const goed = isGoed(q, cur.a);
       const s = S(); const r = s.stats[qid] || { g: 0, f: 0 };
@@ -700,7 +719,7 @@
     if (!Q || e.target.tagName === 'INPUT') return;
     const q = Q.vragen[Q.i];
     const k = { a: 0, b: 1, c: 2, d: 3, j: 0, n: 1, '1': 0, '2': 1, '3': 2, '4': 3 }[e.key.toLowerCase()];
-    if (k !== undefined && q.opties && k < q.opties.length && !(Q.modus === 'oefen' && Q.bevestigd[q.id])) { Q.antwoorden[q.id] = String(k); renderVraag(); }
+    if (k !== undefined && q.opties && k < q.opties.length && !(Q.modus === 'oefen' && Q.bevestigd[q.id])) { Q.antwoorden[q.id] = q.type === 'multi' ? toggleMulti(Q.antwoorden[q.id], k) : String(k); renderVraag(); }
     if (e.key === 'Enter') act(Q.modus === 'oefen' ? (Q.bevestigd[q.id] ? 'volgende' : 'controleer') : 'volgende');
   });
   window.addEventListener('hashchange', route);

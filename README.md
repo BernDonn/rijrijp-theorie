@@ -3,9 +3,9 @@
 Interactieve oefensite voor het CBR theorie-examen auto (rijbewijs B). Alle inhoud is eigen materiaal (clean-room), geschreven op basis van de officiële wetteksten. Er zijn geen vragen of teksten van theorie-opleiders of van het CBR gebruikt.
 
 **Functies**
-- **Theorie:** 13 hoofdstukken (één per onderwerp) met uitgebreide uitleg, sfeerfoto's, eigen SVG-situatietekeningen vanuit de bestuurdersstoel, verkeersborden en 189 CBR-achtige "Test jezelf"-vragen met directe uitleg.
-- **Leren:** 13 onderwerpen met kernregels (inclusief wetsartikel) en eigen ezelsbruggetjes.
-- **Oefenen:** 200 vragen plus 7 kruispuntscènes. Na elk antwoord zie je direct de uitleg en de bron. Er is een modus voor "foute vragen herhalen".
+- **Theorie:** 14 hoofdstukken (één per onderwerp, inclusief Rijhulpsystemen/ADAS vanaf 1 april 2026) met uitgebreide uitleg, 97 fotorealistische CBR-situaties, verkeersborden en 196 "Test jezelf"-vragen met directe uitleg.
+- **Leren:** 14 onderwerpen met kernregels (inclusief wetsartikel) en eigen ezelsbruggetjes.
+- **Oefenen:** 224 vragen (allemaal met beeld/foto) plus 7 interactieve kruispuntscènes, inclusief meerkeuzevragen met meerdere goede antwoorden en vernieuwde gevaarherkenning. Na elk antwoord zie je direct de uitleg en de bron. Er is een modus voor "foute vragen herhalen".
 - **Proefexamen:** 50 vragen in 30 minuten (verlengd 45 minuten), geslaagd bij ≥ 44 goed. Daarna volgt een analyse per onderwerp.
 - **Voortgang:** deelnemers vullen alleen hun voornaam in (geen wachtwoord). Voortgang wordt lokaal bewaard én centraal in Supabase (`config.js` + `sync.js`, publishable key, beveiliging via RLS). Student-id is de voornaam in kleine letters, weergave met hoofdletter.
 - **Overzicht deelnemers:** scores en proefexamens van alle deelnemers.

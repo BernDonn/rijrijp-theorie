@@ -58,12 +58,12 @@
       ],
       "vragen": [
         {
-          "type": "gevaar",
-          "vraag": "Je nadert dit kruispunt. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je nadert dit kruispunt terwijl het verkeerslicht op rood staat. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Stoppen vóór de stopstreep en wachten tot het licht groen is",
+            "Langzaam doorrollen als er geen verkeer van links of rechts komt",
+            "Doorrijden als je alleen rechtsaf wilt slaan"
           ],
           "antwoord": 0,
           "beeld": {

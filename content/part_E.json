@@ -1,0 +1,364 @@
+{
+  "modules": [
+    {
+      "id": "rijhulpsystemen",
+      "titel": "Rijhulpsystemen (ADAS)",
+      "samenvatting": [
+        "Rijhulpsystemen (ADAS) zijn hulpmiddelen; jij blijft als bestuurder altijd zelf verantwoordelijk voor het veilig besturen van de auto (WVW art. 5; CBR-examenstof vanaf 1 april 2026).",
+        "Adaptive Cruise Control (ACC) houdt zowel de ingestelde snelheid als een veilige volgafstand aan, maar herkent stilstaande obstakels of zijverkeer niet altijd.",
+        "Lane Departure Warning (LDW) waarschuwt bij het onbedoeld verlaten van de rijstrook; Lane Keep Assist (LKA) stuurt ook licht bij om je binnen de lijnen te houden.",
+        "Dodehoekdetectie (BSM/BSW) waarschuwt via een lampje in de spiegel voor voertuigen naast je, maar vervangt nooit het zelf kijken in de spiegels en over je schouder.",
+        "Een automatisch noodremsysteem (AEB) waarschuwt bij een dreigende botsing en kan zelf remmen, maar kan niet altijd een botsing voorkomen (bijvoorbeeld bij gladheid of slecht zicht).",
+        "Parkeersensoren en een achteruitrijcamera helpen bij het parkeren, maar hebben dode hoeken en reageren soms te laat op lage obstakels of snel naderende fietsers.",
+        "Camera's en radarsensoren werken minder goed bij modder, sneeuw, zware regen of onduidelijke wegmarkeringen (zoals gele en witte strepen bij wegwerkzaamheden)."
+      ],
+      "ezelsbruggetjes": [
+        "ADAS helpt, maar jij blijft de baas: een hulpsysteem neemt jouw verantwoordelijkheid nooit over.",
+        "LDW = waarschuwen, LKA = actief bijsturen tussen de lijnen.",
+        "Lampje uit in de spiegel? Toch over je schouder kijken: dodehoekdetectie ziet niet alles.",
+        "Vieze sensoren of gele wegwerkstrepen? Reken er niet op dat je hulpsystemen goed werken."
+      ]
+    }
+  ],
+  "vragen": [
+    {
+      "id": "adas-001",
+      "module": "rijhulpsystemen",
+      "type": "mk",
+      "vraag": "Je rijdt op de autosnelweg met Adaptive Cruise Control (ACC) ingeschakeld. Wie is verantwoordelijk als de auto niet op tijd afremt voor een plotselinge file?",
+      "opties": [
+        "De fabrikant van het rijhulpsysteem",
+        "Jij als bestuurder van de auto",
+        "De wegbeheerder, omdat de file te laat werd gemeld"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_10_file_stil.jpg",
+        "snelheid": 100
+      },
+      "uitleg": "Rijhulpsystemen zijn alleen ondersteuning. Jij blijft als bestuurder altijd volledig verantwoordelijk en moet zelf kunnen ingrijpen.",
+      "bron": "WVW art. 5; CBR-examenstof rijhulpsystemen",
+      "niveau": 1
+    },
+    {
+      "id": "adas-002",
+      "module": "rijhulpsystemen",
+      "type": "mk",
+      "vraag": "Wat is het verschil tussen gewone cruise control en Adaptive Cruise Control (ACC)?",
+      "opties": [
+        "ACC stuurt ook automatisch mee in scherpe bochten en op rotondes",
+        "ACC past je snelheid automatisch aan op een langzamere voorligger",
+        "ACC schakelt automatisch je dimlicht en groot licht in bij duisternis"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "acc"
+        ]
+      },
+      "uitleg": "Gewone cruise control houdt alleen een vaste snelheid aan. Adaptive Cruise Control (ACC) gebruikt een radar of camera om ook afstand te houden tot je voorligger.",
+      "bron": "CBR-examenstof rijhulpsystemen (ACC)",
+      "niveau": 1
+    },
+    {
+      "id": "adas-003",
+      "module": "rijhulpsystemen",
+      "type": "jn",
+      "vraag": "Je rijdt met Adaptive Cruise Control (ACC) en Lane Keep Assist (LKA) op een rustige autosnelweg. Mag je even een bericht typen op je telefoon omdat de auto zelf snelheid en koers houdt?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/rijhulpsystemen.jpg",
+        "snelheid": 100
+      },
+      "uitleg": "Een mobiele telefoon vasthouden tijdens het rijden blijft verboden (RVV art. 61a), ook als ACC en LKA aanstaan. Jij blijft bestuurder en moet alert blijven.",
+      "bron": "RVV art. 61a; CBR-examenstof rijhulpsystemen",
+      "niveau": 1
+    },
+    {
+      "id": "adas-004",
+      "module": "rijhulpsystemen",
+      "type": "multi",
+      "vraag": "In welke twee situaties werkt Lane Keep Assist (LKA) mogelijk niet goed of kan het systeem in de war raken?",
+      "opties": [
+        "Bij wegwerkzaamheden met gele tijdelijke strepen naast oude witte strepen",
+        "Op een droge, overzichtelijke autosnelweg met duidelijke witte strepen",
+        "Bij sneeuwval of zware regen waardoor de wegmarkering slecht zichtbaar is",
+        "Wanneer je met 100 km/u op de rechterrijstrook rijdt bij daglicht"
+      ],
+      "antwoord": [
+        0,
+        2
+      ],
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h1_09_werk_strepen.jpg",
+        "snelheid": 50
+      },
+      "uitleg": "Lane Keep Assist gebruikt een camera om wegmarkeringen te lezen. Bij dubbele strepen (wegwerkzaamheden) of slecht zicht (sneeuw, zware regen) kan de camera de verkeerde lijn volgen of uitvallen.",
+      "bron": "CBR-examenstof rijhulpsystemen (LKA)",
+      "niveau": 2
+    },
+    {
+      "id": "adas-005",
+      "module": "rijhulpsystemen",
+      "type": "mk",
+      "vraag": "Wat doet Lane Departure Warning (LDW) als je zonder richting aan te geven over de rijstrooklijn dreigt te rijden?",
+      "opties": [
+        "Het waarschuwt je met een geluid, trilling in het stuur of lampje",
+        "Het remt de auto direct af tot stilstand op de eigen rijstrook",
+        "Het zet automatisch je richtingaanwijzer aan naar de andere strook"
+      ],
+      "antwoord": 0,
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "lka"
+        ]
+      },
+      "uitleg": "Lane Departure Warning (LDW) geeft alleen een waarschuwing. Pas Lane Keep Assist (LKA) geeft daarnaast ook een lichte stuurcorrectie.",
+      "bron": "CBR-examenstof rijhulpsystemen (LDW/LKA)",
+      "niveau": 1
+    },
+    {
+      "id": "adas-006",
+      "module": "rijhulpsystemen",
+      "type": "jn",
+      "vraag": "Je wilt op de autosnelweg van rijstrook wisselen. Het lampje van je dodehoekdetectie in de buitenspiegel brandt niet. Mag je daarom direct opzij zonder over je schouder te kijken?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "bsm"
+        ]
+      },
+      "uitleg": "Dodehoekdetectie is een hulpmiddel en kan bijvoorbeeld een snel naderende motorrijder of fietser missen. Je moet altijd zelf in je spiegels én over je schouder kijken.",
+      "bron": "RVV art. 54; CBR-examenstof rijhulpsystemen (BSM)",
+      "niveau": 1
+    },
+    {
+      "id": "adas-007",
+      "module": "rijhulpsystemen",
+      "type": "mk",
+      "vraag": "Wat betekent het als het oranje symbool van de dodehoekdetectie in je linker buitenspiegel oplicht?",
+      "opties": [
+        "De linker buitenspiegel is niet goed afgesteld en moet bijgesteld worden",
+        "Er bevindt zich een voertuig naast of schuin achter je in de dode hoek",
+        "Je rijdt te dicht op de linker doorgetrokken streep van de rijbaan"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "bsm"
+        ]
+      },
+      "uitleg": "Het lampje waarschuwt dat er een voertuig in je dode hoek rijdt. Zet je toch je richtingaanwijzer aan, dan gaat het lampje vaak knipperen of klinkt een pieptoon.",
+      "bron": "CBR-examenstof rijhulpsystemen (BSM)",
+      "niveau": 1
+    },
+    {
+      "id": "adas-008",
+      "module": "rijhulpsystemen",
+      "type": "mk",
+      "vraag": "Je rijdt in een auto met een automatisch noodremsysteem (AEB). Wat kun je van dit systeem verwachten als een voorligger plotseling hard remt?",
+      "opties": [
+        "Het waarschuwt en remt zonodig mee, maar je moet altijd zelf opletten",
+        "Het voorkomt onder alle weersomstandigheden volledig elke kop-staartbotsing",
+        "Het stuurt automatisch om de voorligger heen naar de vrije rijstrook"
+      ],
+      "antwoord": 0,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h11_14_remlichten_vlakvoor.jpg",
+        "snelheid": 40
+      },
+      "uitleg": "AEB (Autonomous Emergency Braking) kan helpen een botsing te voorkomen of de impact te verkleinen, maar is geen garantie — zeker niet bij gladheid of hoge snelheid.",
+      "bron": "CBR-examenstof rijhulpsystemen (AEB)",
+      "niveau": 2
+    },
+    {
+      "id": "adas-009",
+      "module": "rijhulpsystemen",
+      "type": "multi",
+      "vraag": "Je parkeert achteruit in met parkeersensoren en een achteruitrijcamera. Waar moet je toch zelf goed op letten? Kies de twee juiste antwoorden.",
+      "opties": [
+        "Op fietsers en voetgangers die snel van opzij naderen buiten het camerabeeld",
+        "Op de juiste bandenspanning tijdens het achteruitrijden",
+        "Op lage obstakels of paaltjes die de sensoren niet altijd op tijd oppikken",
+        "Op het uitschakelen van je dimlicht tijdens het inparkeren"
+      ],
+      "antwoord": [
+        0,
+        2
+      ],
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "parkeersensor"
+        ]
+      },
+      "uitleg": "Achteruitrijden is een bijzondere manoeuvre (RVV art. 54). Camera en sensoren hebben beperkingen bij zijverkeer en kleine of lage obstakels: blijf zelf rondom kijken.",
+      "bron": "RVV art. 54; CBR-examenstof rijhulpsystemen",
+      "niveau": 2
+    },
+    {
+      "id": "adas-010",
+      "module": "rijhulpsystemen",
+      "type": "jn",
+      "vraag": "Je auto heeft een achteruitrijcamera. Hoef je bij het achteruit inparkeren niet meer in je spiegels en door de achterruit te kijken?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "parkeersensor"
+        ]
+      },
+      "uitleg": "Een achteruitrijcamera geeft maar een beperkt gezichtsveld en kan afstanden vervormen. Je blijft verplicht om zelf goed rondom en in je spiegels te kijken.",
+      "bron": "RVV art. 54; CBR-examenstof rijhulpsystemen",
+      "niveau": 1
+    },
+    {
+      "id": "adas-011",
+      "module": "rijhulpsystemen",
+      "type": "mk",
+      "vraag": "Na een sneeuwbui zit er een laagje ijs en vuil op de bumper en voorruit bij de camera's en radarsensoren. Wat is het gevolg voor je rijhulpsystemen?",
+      "opties": [
+        "De systemen schakelen automatisch over op hogere gevoeligheid",
+        "De systemen kunnen minder goed werken of zichzelf uitschakelen",
+        "Alleen de parkeersensoren vallen uit, ACC werkt zonder hinder door"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_05_zware_regen.jpg",
+        "snelheid": 50
+      },
+      "uitleg": "Sensoren en camera's hebben vrij zicht nodig. Sneeuw, ijs of modder kan ervoor zorgen dat ACC, LKA of AEB verkeerd meten of tijdelijk uitschakelen. Houd ze schoon.",
+      "bron": "CBR-examenstof rijhulpsystemen",
+      "niveau": 2
+    },
+    {
+      "id": "adas-012",
+      "module": "rijhulpsystemen",
+      "type": "mk",
+      "vraag": "Je nadert een scherpe bocht op een weg met glad wegdek. Wat is het verstandigst als je met Adaptive Cruise Control (ACC) rijdt?",
+      "opties": [
+        "ACC aan laten staan, want het systeem meet de gladheid van het asfalt",
+        "Zelf snelheid verminderen en ACC tijdelijk uitschakelen",
+        "De ingestelde snelheid verhogen zodat de banden meer grip houden"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_05_zware_regen.jpg",
+        "snelheid": 70
+      },
+      "uitleg": "ACC ziet geen gladheid en kan bij slecht weer of scherpe bochten onverwacht gas geven of te laat remmen. Schakel het systeem uit en houd zelf de controle.",
+      "bron": "RVV art. 19; CBR-examenstof rijhulpsystemen (ACC)",
+      "niveau": 2
+    },
+    {
+      "id": "adas-013",
+      "module": "rijhulpsystemen",
+      "type": "mk",
+      "vraag": "Je auto heeft snelheidsassistentie met verkeersbordherkenning (ISA). Op het dashboard staat 80, maar langs de weg staat een tijdelijk bord 50 bij wegwerkzaamheden. Welke snelheid geldt?",
+      "opties": [
+        "80 km/u, want de kaart in de auto is leidend",
+        "50 km/u, het bord langs de weg gaat voor",
+        "65 km/u, als gemiddelde tussen beide waarden"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h1_09_werk_strepen.jpg",
+        "snelheid": 50
+      },
+      "uitleg": "Verkeersbordherkenning kan een bord missen of een verouderde kaartwaarde tonen. De echte borden langs en boven de weg zijn altijd wettelijk bindend.",
+      "bron": "RVV art. 62; CBR-examenstof rijhulpsystemen (ISA)",
+      "niveau": 2
+    },
+    {
+      "id": "adas-014",
+      "module": "rijhulpsystemen",
+      "type": "jn",
+      "vraag": "Je geeft richting aan om op de autosnelweg naar links te gaan en een vrachtauto in te halen. Grijpt Lane Keep Assist (LKA) dan in om je terug naar rechts te sturen?",
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_03_inhalen_midden.jpg",
+        "snelheid": 100
+      },
+      "uitleg": "Als je op tijd richting aangeeft, weet Lane Keep Assist dat je bewust van rijstrook wisselt en stuurt het systeem niet tegen.",
+      "bron": "RVV art. 55; CBR-examenstof rijhulpsystemen (LKA)",
+      "niveau": 2
+    },
+    {
+      "id": "adas-015",
+      "module": "rijhulpsystemen",
+      "type": "multi",
+      "vraag": "Welke twee uitspraken over rijhulpsystemen (ADAS) zijn juist?",
+      "opties": [
+        "Een waarschuwingslampje op het dashboard kan betekenen dat een systeem tijdelijk niet werkt",
+        "Met ACC en LKA samen mag je je handen van het stuur halen op de snelweg",
+        "Je moet weten welke systemen in je auto zitten en wat hun beperkingen zijn",
+        "Met een automatisch noodremsysteem hoef je minder dan 2 seconden afstand te houden"
+      ],
+      "antwoord": [
+        0,
+        2
+      ],
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "acc",
+          "lka",
+          "bsm",
+          "aeb"
+        ]
+      },
+      "uitleg": "Ken de mogelijkheden én grenzen van je hulpsystemen, houd je handen aan het stuur en houd altijd voldoende volgafstand. Een storingslampje geeft aan dat een systeem mogelijk niet werkt.",
+      "bron": "WVW art. 5; CBR-examenstof rijhulpsystemen",
+      "niveau": 2
+    },
+    {
+      "id": "adas-016",
+      "module": "rijhulpsystemen",
+      "type": "mk",
+      "vraag": "Op het dashboard licht plotseling het symbool van het noodremsysteem (AEB) continu oranje op. Wat betekent dit meestal?",
+      "opties": [
+        "Het noodremsysteem is op dit moment aan het remmen",
+        "Het systeem is uitgeschakeld of heeft een storing",
+        "De remblokken zijn nieuw en moeten nog inslijten"
+      ],
+      "antwoord": 1,
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "aeb"
+        ]
+      },
+      "uitleg": "Een continu brandend storingslampje betekent dat het systeem (tijdelijk) niet beschikbaar is, bijvoorbeeld door een vervuilde sensor of een storing. Blijf extra alert en controleer de sensor of laat het nakijken.",
+      "bron": "CBR-examenstof rijhulpsystemen (AEB)",
+      "niveau": 2
+    }
+  ]
+}

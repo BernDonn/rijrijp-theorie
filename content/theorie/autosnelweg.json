@@ -725,12 +725,12 @@
           "bron": "RVV art. 43 lid 3; art. 76 lid 2 onder a"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt op de linker rijstrook van een autosnelweg. Voor je staat het verkeer op alle rijstroken stil. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt op de linkerrijstrook van een autosnelweg. Voor je staat het verkeer op alle rijstroken stil. Wat is hier de veiligste actie?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Direct krachtig afremmen, ruimte houden en alarmlichten aanzetten",
+            "Uitwijken naar de vluchtstrook om de stilstaande auto’s voorbij te rijden",
+            "Kort met groot licht seinen zodat je voorliggers weer optrekken"
           ],
           "antwoord": 0,
           "beeld": {

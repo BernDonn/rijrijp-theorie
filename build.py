@@ -4,7 +4,7 @@ import json, glob, os, re, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 ORDER = ["rangorde", "voorrang", "snelheid", "inhalen", "autosnelweg", "parkeren",
-         "borden", "lichten", "verlichting", "mens", "gevaar", "milieu", "voertuig"]
+         "borden", "lichten", "verlichting", "mens", "gevaar", "milieu", "voertuig", "rijhulpsystemen"]
 BORDEN = set(re.findall(r"^\s{4}([A-Z][0-9A-Za-z]*): \(", open(os.path.join(ROOT, "borden.js"), encoding="utf-8").read(), re.M))
 
 modules, vragen, fouten = {}, [], []
@@ -29,6 +29,12 @@ for q in vragen:
         if not isinstance(a, int) or not (0 <= a < len(o)): fouten.append(f"{qid}: antwoord-index ongeldig")
         if t == "jn" and o != ["Ja", "Nee"]: fouten.append(f"{qid}: jn-opties")
         if t == "gevaar" and o != ["Remmen", "Gas loslaten", "Niets doen"]: fouten.append(f"{qid}: gevaar-opties")
+    elif t == "multi":
+        o = q.get("opties") or []
+        a = q.get("antwoord")
+        if not (2 <= len(o) <= 4): fouten.append(f"{qid}: multi moet 2-4 opties hebben")
+        if not isinstance(a, list) or len(a) < 2 or len(set(a)) != len(a) or not all(isinstance(i, int) and 0 <= i < len(o) for i in a):
+            fouten.append(f"{qid}: multi antwoord moet lijst van >=2 geldige unieke indices zijn")
     elif t == "getal":
         if not isinstance(q.get("antwoord"), (int, float)): fouten.append(f"{qid}: getal-antwoord")
     else:
@@ -140,11 +146,20 @@ def check_vraag(q, waar, fout):
         if t == "mk" and not (2 <= len(o) <= 4): fout.append(f"{waar}: mk moet 2-4 opties hebben")
         if t == "jn" and o != ["Ja", "Nee"]: fout.append(f"{waar}: jn-opties moeten ['Ja','Nee'] zijn")
         if t == "gevaar" and o != ["Remmen", "Gas loslaten", "Niets doen"]: fout.append(f"{waar}: gevaar-opties")
+    elif t == "multi":
+        o = q.get("opties") or []
+        a = q.get("antwoord")
+        if not (2 <= len(o) <= 4): fout.append(f"{waar}: multi moet 2-4 opties hebben")
+        if not isinstance(a, list) or len(a) < 2 or len(set(a)) != len(a) or not all(isinstance(i, int) and 0 <= i < len(o) for i in a):
+            fout.append(f"{waar}: multi antwoord ongeldig")
     elif t == "getal":
         if not isinstance(q.get("antwoord"), (int, float)): fout.append(f"{waar}: getal-antwoord")
     else:
         fout.append(f"{waar}: onbekend vraagtype {t}")
     if q.get("beeld"): check_beeld(q["beeld"], waar + " (beeld)", fout)
+
+for q in vragen:
+    if q.get("beeld"): check_beeld(q["beeld"], f"vraag {q.get('id')}", fouten)
 
 hoofdstukken = {}
 for f in sorted(glob.glob(os.path.join(ROOT, "content", "theorie", "*.json"))):

@@ -66,336 +66,816 @@
   ],
   "vragen": [
     {
-      "id": "borden-001", "module": "borden", "type": "mk",
+      "id": "borden-001",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Wat betekent dit bord?",
-      "opties": ["Eenrichtingsweg: je mag er alleen vanaf de andere kant in", "Gesloten in beide richtingen voor alle voertuigen, ook voor fietsen", "Alleen gesloten voor vrachtauto's"],
+      "opties": [
+        "Eenrichtingsweg: inrijden van deze kant verboden",
+        "Gesloten in beide richtingen voor voertuigen",
+        "Alleen gesloten voor motorvoertuigen op 4 wielen"
+      ],
       "antwoord": 1,
       "uitleg": "Bord C1 sluit de weg in beide richtingen af voor voertuigen, ruiters en geleiders van dieren of vee. Fietsen zijn ook voertuigen, dus dit geldt ook voor fietsers.",
-      "bron": "Bijlage 1 RVV, bord C1; RVV art. 1 (voertuigen)", "niveau": 1, "bord": "C1"
+      "bron": "Bijlage 1 RVV, bord C1; RVV art. 1 (voertuigen)",
+      "niveau": 1,
+      "bord": "C1"
     },
     {
-      "id": "borden-002", "module": "borden", "type": "jn",
+      "id": "borden-002",
+      "module": "borden",
+      "type": "jn",
       "vraag": "Dit bord staat aan het begin van een straat. Mag je de straat vanaf hier met je auto inrijden?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "Bord C2 betekent: eenrichtingsweg, in deze richting gesloten. Vanaf de kant waar het bord staat mag je de straat dus niet in.",
-      "bron": "Bijlage 1 RVV, bord C2; RVV art. 62", "niveau": 1, "bord": "C2"
+      "bron": "Bijlage 1 RVV, bord C2; RVV art. 62",
+      "niveau": 1,
+      "bord": "C2"
     },
     {
-      "id": "borden-003", "module": "borden", "type": "jn",
+      "id": "borden-003",
+      "module": "borden",
+      "type": "jn",
       "vraag": "Aan jouw kant van de straat staat dit bord. Je stopt even om een passagier direct te laten uitstappen en rijdt daarna meteen weer door. Mag dat?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 0,
       "uitleg": "E1 is een parkeerverbod. Stoppen om iemand direct te laten in- of uitstappen telt niet als parkeren, dus dat mag wel. Ga je bijvoorbeeld 10 minuten boodschappen doen, dan parkeer je en dat mag niet.",
-      "bron": "Bijlage 1 RVV, bord E1; RVV art. 1 (parkeren)", "niveau": 2, "bord": "E1"
+      "bron": "Bijlage 1 RVV, bord E1; RVV art. 1 (parkeren)",
+      "niveau": 2,
+      "bord": "E1"
     },
     {
-      "id": "borden-004", "module": "borden", "type": "mk",
+      "id": "borden-004",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Je wilt bij dit bord heel even stoppen om een passagier direct te laten uitstappen. Mag dat?",
-      "opties": ["Ja, dat is geen parkeren maar stilstaan", "Alleen als je de alarmlichten aanzet", "Nee, bij dit bord mag je zelfs niet stilstaan"],
+      "opties": [
+        "Ja, even uitstappen telt als stilstaan",
+        "Alleen als je de alarmlichten aanzet",
+        "Nee, stilstaan is hier verboden"
+      ],
       "antwoord": 2,
       "uitleg": "Bord E2 betekent: verbod stil te staan. Dat is strenger dan een parkeerverbod, dus ook kort stoppen om iemand te laten uitstappen mag hier niet.",
-      "bron": "Bijlage 1 RVV, bord E2", "niveau": 2, "bord": "E2"
+      "bron": "Bijlage 1 RVV, bord E2",
+      "niveau": 2,
+      "bord": "E2"
     },
     {
-      "id": "borden-005", "module": "borden", "type": "mk",
+      "id": "borden-005",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Dit bord staat aan de rechterkant van de straat, zonder onderbord. Waar geldt het?",
-      "opties": ["Alleen aan de kant van de weg waar het bord staat", "Aan beide kanten van de straat", "Aan beide kanten, maar alleen tot het eerstvolgende kruispunt"],
+      "opties": [
+        "Alleen aan de kant van de weg waar het bord staat",
+        "Aan beide kanten van de straat",
+        "Aan beide kanten, maar alleen tot het eerstvolgende kruispunt"
+      ],
       "antwoord": 0,
       "uitleg": "De borden E1, E2 en E3 gelden alleen voor de kant van de weg waar ze staan. Aan de overkant geldt dit parkeerverbod dus niet.",
-      "bron": "RVV art. 65 lid 2; Bijlage 1 RVV, bord E1", "niveau": 3, "bord": "E1"
+      "bron": "RVV art. 65 lid 2; Bijlage 1 RVV, bord E1",
+      "niveau": 3,
+      "bord": "E1"
     },
     {
-      "id": "borden-006", "module": "borden", "type": "mk",
+      "id": "borden-006",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Wat betekent dit bord?",
-      "opties": ["Adviessnelheid 60 km/u", "Maximumsnelheid 60 km/u", "Minimumsnelheid 60 km/u"],
+      "opties": [
+        "Adviessnelheid 60 km/u",
+        "Maximumsnelheid 60 km/u",
+        "Minimumsnelheid 60 km/u"
+      ],
       "antwoord": 1,
       "uitleg": "Bord A1 geeft een maximumsnelheid aan. Sneller rijden dan het getal op het bord mag niet.",
-      "bron": "Bijlage 1 RVV, bord A1; RVV art. 62", "niveau": 1, "bord": "A1", "bordWaarde": 60
+      "bron": "Bijlage 1 RVV, bord A1; RVV art. 62",
+      "niveau": 1,
+      "bord": "A1",
+      "bordWaarde": 60
     },
     {
-      "id": "borden-007", "module": "borden", "type": "mk",
+      "id": "borden-007",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Wat betekent dit bord?",
-      "opties": ["Maximumsnelheid 70 km/u", "Einde maximumsnelheid 70 km/u", "Adviessnelheid 70 km/u"],
+      "opties": [
+        "Maximumsnelheid 70 km/u",
+        "Einde maximumsnelheid 70 km/u",
+        "Adviessnelheid 70 km/u"
+      ],
       "antwoord": 2,
       "uitleg": "Bord A4 geeft een adviessnelheid aan: een aanbevolen snelheid, geen maximum. De wettelijke of met A1 aangegeven maximumsnelheid blijft gewoon gelden.",
-      "bron": "Bijlage 1 RVV, bord A4", "niveau": 1, "bord": "A4", "bordWaarde": 70
+      "bron": "Bijlage 1 RVV, bord A4",
+      "niveau": 1,
+      "bord": "A4",
+      "bordWaarde": 70
     },
     {
-      "id": "borden-008", "module": "borden", "type": "getal",
+      "id": "borden-008",
+      "module": "borden",
+      "type": "getal",
       "vraag": "Je rijdt met je auto buiten de bebouwde kom, op een gewone weg (geen autoweg of autosnelweg), en je passeert dit bord. Er staan verder geen borden. Hoe hard mag je nu maximaal?",
-      "antwoord": 80, "eenheid": "km/u",
+      "antwoord": 80,
+      "eenheid": "km/u",
       "uitleg": "A2 betekent einde maximumsnelheid. Daarna geldt weer de algemene limiet: buiten de bebouwde kom is dat voor motorvoertuigen op andere wegen 80 km/u.",
-      "bron": "Bijlage 1 RVV, bord A2; RVV art. 21 onder a", "niveau": 3, "bord": "A2", "bordWaarde": 60
+      "bron": "Bijlage 1 RVV, bord A2; RVV art. 21 onder a",
+      "niveau": 3,
+      "bord": "A2",
+      "bordWaarde": 60
     },
     {
-      "id": "borden-009", "module": "borden", "type": "getal",
+      "id": "borden-009",
+      "module": "borden",
+      "type": "getal",
       "vraag": "Je rijdt een gebied in waar dit bord staat. Hoe hard mag je daar maximaal rijden?",
-      "antwoord": 15, "eenheid": "km/u",
+      "antwoord": 15,
+      "eenheid": "km/u",
       "uitleg": "G5 geeft een erf aan. In een erf mogen voetgangers de hele breedte van de weg gebruiken, en bestuurders mogen niet sneller rijden dan 15 km/u.",
-      "bron": "Bijlage 1 RVV, bord G5; RVV art. 45 en 44", "niveau": 1, "bord": "G5"
+      "bron": "Bijlage 1 RVV, bord G5; RVV art. 45 en 44",
+      "niveau": 1,
+      "bord": "G5"
     },
     {
-      "id": "borden-010", "module": "borden", "type": "jn",
+      "id": "borden-010",
+      "module": "borden",
+      "type": "jn",
       "vraag": "Je bestuurt een motorvoertuig dat niet harder kan dan 50 km/u. Mag je de weg op die met dit bord begint?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "G1 geeft een autosnelweg aan. Daar mag je alleen rijden met een motorvoertuig dat minstens 60 km/u mag en kan rijden.",
-      "bron": "Bijlage 1 RVV, bord G1; RVV art. 42 lid 1", "niveau": 2, "bord": "G1"
+      "bron": "Bijlage 1 RVV, bord G1; RVV art. 42 lid 1",
+      "niveau": 2,
+      "bord": "G1"
     },
     {
-      "id": "borden-011", "module": "borden", "type": "mk",
+      "id": "borden-011",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Je nadert een kruispunt en ziet dit bord. Wat moet je doen?",
-      "opties": ["Voorrang verlenen aan bestuurders op de kruisende weg, van links én van rechts", "Alleen voorrang verlenen aan verkeer van rechts", "Altijd helemaal stoppen, ook als er niemand aankomt"],
+      "opties": [
+        "Voorrang verlenen aan de kruisende weg",
+        "Alleen voorrang verlenen aan verkeer van rechts",
+        "Altijd volledig stoppen vóór het kruispunt"
+      ],
       "antwoord": 0,
       "uitleg": "B6 betekent: verleen voorrang aan bestuurders op de kruisende weg. Dat geldt voor verkeer van beide kanten. Stoppen hoeft alleen als dat nodig is om voorrang te verlenen.",
-      "bron": "Bijlage 1 RVV, bord B6", "niveau": 1, "bord": "B6"
+      "bron": "Bijlage 1 RVV, bord B6",
+      "niveau": 1,
+      "bord": "B6"
     },
     {
-      "id": "borden-012", "module": "borden", "type": "mk",
+      "id": "borden-012",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Bij dit bord ligt een stopstreep op de weg. Waar moet je stoppen?",
-      "opties": ["Op het kruispunt, waar je het beste zicht hebt", "Met je voorwielen op de stopstreep", "Vóór de stopstreep"],
+      "opties": [
+        "Op het kruispunt, waar je het beste zicht hebt",
+        "Met je voorwielen op de stopstreep",
+        "Vóór de stopstreep"
+      ],
       "antwoord": 2,
       "uitleg": "Bij B7 moet je stoppen. Ligt er een stopstreep, dan moet je vóór die streep stoppen. Daarna verleen je voorrang aan bestuurders op de kruisende weg.",
-      "bron": "Bijlage 1 RVV, bord B7; RVV art. 79", "niveau": 2, "bord": "B7"
+      "bron": "Bijlage 1 RVV, bord B7; RVV art. 79",
+      "niveau": 2,
+      "bord": "B7"
     },
     {
-      "id": "borden-013", "module": "borden", "type": "mk",
+      "id": "borden-013",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Wat betekent dit bord?",
-      "opties": ["Voorrangskruispunt", "Voorrangsweg", "Einde voorrangsweg"],
+      "opties": [
+        "Voorrangskruispunt",
+        "Voorrangsweg",
+        "Einde voorrangsweg"
+      ],
       "antwoord": 1,
       "uitleg": "Bord B1 geeft een voorrangsweg aan. B3 is het bord voor een voorrangskruispunt, B2 geeft het einde van de voorrangsweg aan.",
-      "bron": "Bijlage 1 RVV, bord B1 (vgl. B2 en B3)", "niveau": 1, "bord": "B1"
+      "bron": "Bijlage 1 RVV, bord B1 (vgl. B2 en B3)",
+      "niveau": 1,
+      "bord": "B1"
     },
     {
-      "id": "borden-014", "module": "borden", "type": "jn",
+      "id": "borden-014",
+      "module": "borden",
+      "type": "jn",
       "vraag": "Mag je met je auto rijden over een pad waar dit bord staat?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "G11 geeft een verplicht fietspad aan. Als bestuurder van een auto gebruik je de rijbaan, en een fietspad mag je ook niet gebruiken om te parkeren.",
-      "bron": "Bijlage 1 RVV, bord G11; RVV art. 10 lid 1", "niveau": 1, "bord": "G11"
+      "bron": "Bijlage 1 RVV, bord G11; RVV art. 10 lid 1",
+      "niveau": 1,
+      "bord": "G11"
     },
     {
-      "id": "borden-015", "module": "borden", "type": "jn",
+      "id": "borden-015",
+      "module": "borden",
+      "type": "jn",
       "vraag": "Op een parkeerterrein met dit bord zijn parkeervakken. Alle vakken zijn bezet. Mag je je auto naast de vakken neerzetten?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "Heeft een parkeergelegenheid met bord E4 parkeervakken, dan mag je alleen in die vakken parkeren.",
-      "bron": "RVV art. 24 lid 4; Bijlage 1 RVV, bord E4", "niveau": 2, "bord": "E4"
+      "bron": "RVV art. 24 lid 4; Bijlage 1 RVV, bord E4",
+      "niveau": 2,
+      "bord": "E4"
     },
     {
-      "id": "borden-016", "module": "borden", "type": "mk",
+      "id": "borden-016",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Aan het begin van een straat staat bord C12 ('gesloten voor alle motorvoertuigen'). Eronder hangt een onderbord met het woord 'uitgezonderd' en het symbool van een lijnbus. Mag jij de straat in met je personenauto?",
-      "opties": ["Ja, het verbod geldt alleen voor lijnbussen", "Ja, door het onderbord geldt het bord helemaal niet meer", "Nee, het verbod geldt voor alle motorvoertuigen behalve lijnbussen"],
+      "opties": [
+        "Ja, het inrijverbod geldt alleen voor lijnbussen",
+        "Ja, door het onderbord geldt het bord niet meer",
+        "Nee, alleen lijnbussen zijn uitgezonderd"
+      ],
       "antwoord": 2,
       "uitleg": "Staat 'uitgezonderd' met een symbool op het onderbord, dan geldt het bord niet voor die weggebruikers. Voor alle anderen blijft het gelden. Staat er alleen een symbool zonder 'uitgezonderd', dan geldt het bord juist alleen voor die weggebruikers.",
-      "bron": "RVV art. 67 lid 1c (vgl. lid 1b); Bijlage 1 RVV, bord C12", "niveau": 2
+      "bron": "RVV art. 67 lid 1c (vgl. lid 1b); Bijlage 1 RVV, bord C12",
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h7_05_bord_c12_bus.jpg",
+        "snelheid": 25
+      }
     },
     {
-      "id": "borden-017", "module": "borden", "type": "mk",
+      "id": "borden-017",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Boven een parkeerverbodsbord staat het woord 'zone', zonder verdere aanduiding van het gebied. Waar geldt het parkeerverbod?",
-      "opties": ["Alleen aan de kant van de straat waar het bord staat", "In het hele gebied vanaf dit bord tot aan een bord dat het einde van de zone aangeeft", "Alleen tot het eerstvolgende kruispunt"],
+      "opties": [
+        "Alleen aan de kant waar het bord staat",
+        "In het hele gebied tot het bord einde zone",
+        "Alleen tot aan het eerstvolgende kruispunt"
+      ],
       "antwoord": 1,
       "uitleg": "Met 'zone' boven het bord geldt het bord in een heel gebied. Staat het gebied er niet bij, dan loopt de zone vanaf dit bord tot de borden die het einde van de zone aangeven.",
-      "bron": "RVV art. 66 lid 2", "niveau": 3
+      "bron": "RVV art. 66 lid 2",
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h7_04_bord_e1_rechts.jpg",
+        "snelheid": 30
+      }
     },
     {
-      "id": "borden-018", "module": "borden", "type": "jn",
+      "id": "borden-018",
+      "module": "borden",
+      "type": "jn",
       "vraag": "Midden op de weg liggen twee strepen naast elkaar: aan jouw kant een onderbroken streep, aan de andere kant een doorgetrokken streep. Mag je over deze markering om een langzame trekker in te halen, als dat verder veilig kan?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 0,
       "uitleg": "Over een doorgetrokken streep mag je normaal niet. Dat verbod geldt niet als er aan de kant vanwaar jij de streep overschrijdt een onderbroken streep ligt. Voor het verkeer aan de andere kant geldt de doorgetrokken streep wel.",
-      "bron": "RVV art. 76 lid 1 en lid 2b", "niveau": 3
+      "bron": "RVV art. 76 lid 1 en lid 2b",
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h4_11_doorgetrokken_vracht.jpg",
+        "snelheid": 60
+      }
     },
     {
-      "id": "borden-019", "module": "borden", "type": "mk",
+      "id": "borden-019",
+      "module": "borden",
+      "type": "mk",
       "vraag": "Je staat voor een kruispunt op een voorsorteerstrook met een pijl naar links. Nu pas zie je dat je rechtdoor moet. Wat doe je?",
-      "opties": ["Je slaat linksaf, zoals de pijl aangeeft, en zoekt daarna een andere route", "Je rijdt toch rechtdoor als er niemand naast je staat", "Je wisselt op het kruispunt snel van rijstrook"],
+      "opties": [
+        "Linksaf slaan en daarna omrijden",
+        "Toch rechtdoor rijden als de strook vrij is",
+        "Op het kruispunt snel naar rechts opschuiven"
+      ],
       "antwoord": 0,
       "uitleg": "Op een kruispunt moet je de richting volgen die de voorsorteerstrook aangeeft waarop je staat. Kies je de verkeerde strook, dan rijd je dus toch die richting op.",
-      "bron": "RVV art. 78 lid 1", "niveau": 2
+      "bron": "RVV art. 78 lid 1",
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h4_10_voorsorteer_pijl.jpg",
+        "snelheid": 10
+      }
     },
     {
-      "id": "borden-020", "module": "borden", "type": "jn",
+      "id": "borden-020",
+      "module": "borden",
+      "type": "jn",
       "vraag": "Mag je met je personenauto rijden op een busstrook waar het woord 'BUS' op staat?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "Een busbaan of busstrook met 'BUS' is alleen voor lijnbussen, autobussen en trams. Staat er 'LIJNBUS', dan mogen alleen lijnbussen en trams erop.",
-      "bron": "RVV art. 81", "niveau": 1
+      "bron": "RVV art. 81",
+      "niveau": 1,
+      "beeld": {
+        "type": "borden",
+        "items": [
+          {
+            "code": "F13",
+            "tekst": ""
+          }
+        ]
+      }
     },
     {
-      "id": "borden-021", "module": "borden", "type": "jn",
+      "id": "borden-021",
+      "module": "borden",
+      "type": "jn",
       "vraag": "Je rijdt op een weg met bord F1 (verbod voor motorvoertuigen om elkaar onderling in te halen). Mag je een fietser inhalen, als dat verder veilig kan?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 0,
       "uitleg": "F1 verbiedt alleen dat motorvoertuigen elkaar inhalen. Fietsen en bromfietsen zijn volgens het RVV geen motorvoertuigen, dus die mag je wel inhalen.",
-      "bron": "Bijlage 1 RVV, bord F1; RVV art. 1 (motorvoertuigen)", "niveau": 3
+      "bron": "Bijlage 1 RVV, bord F1; RVV art. 1 (motorvoertuigen)",
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h7_02_f1_fietser.jpg",
+        "snelheid": 50
+      }
     },
     {
-      "id": "lichten-001", "module": "lichten", "type": "jn",
+      "id": "lichten-001",
+      "module": "lichten",
+      "type": "jn",
       "vraag": "Je ziet een bekende op de stoep staan. Mag je even toeteren om te groeten?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "Geluidssignalen (toeteren) en knippersignalen met je lichten mag je alleen geven om dreigend gevaar af te wenden. Groeten valt daar niet onder.",
-      "bron": "RVV art. 28", "niveau": 1
+      "bron": "RVV art. 28",
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h8_01_rood_stopstreep.jpg",
+        "snelheid": 30
+      }
     },
     {
-      "id": "lichten-002", "module": "lichten", "type": "jn",
+      "id": "lichten-002",
+      "module": "lichten",
+      "type": "jn",
       "vraag": "Een kind loopt vlak voor je auto zonder te kijken van de stoep naar de rijbaan. Mag je toeteren?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 0,
       "uitleg": "Toeteren mag om dreigend gevaar af te wenden, en dat is hier het geval. Daarnaast pas je natuurlijk je snelheid aan.",
-      "bron": "RVV art. 28", "niveau": 2
+      "bron": "RVV art. 28",
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h8_02_rood_b1.jpg",
+        "snelheid": 40
+      }
     },
     {
-      "id": "lichten-003", "module": "lichten", "type": "mk",
+      "id": "lichten-003",
+      "module": "lichten",
+      "type": "mk",
       "vraag": "Bij een overweg knippert een wit licht. Wat betekent dat?",
-      "opties": ["Er nadert geen trein", "Stop, er komt een trein aan", "De overweg is buiten werking; je mag er alleen stapvoets over"],
+      "opties": [
+        "Er nadert geen trein",
+        "Stop, er komt een trein aan",
+        "De overweg is buiten werking; je mag er alleen stapvoets over"
+      ],
       "antwoord": 0,
       "uitleg": "Wit knipperlicht bij een overweg betekent dat er geen trein nadert. Rood knipperlicht betekent: stop.",
-      "bron": "RVV art. 71 onder a en b", "niveau": 1
+      "bron": "RVV art. 71 onder a en b",
+      "niveau": 1,
+      "beeld": {
+        "type": "lichten",
+        "items": [
+          {
+            "soort": "pijl",
+            "pijl": "links",
+            "kleur": "groen",
+            "tekst": ""
+          }
+        ]
+      }
     },
     {
-      "id": "lichten-004", "module": "lichten", "type": "gevaar",
-      "vraag": "Je rijdt 60 km/u buiten de bebouwde kom. Op 80 meter voor je ligt een overweg. De rode lichten bij de overweg beginnen te knipperen en de slagbomen zijn nog omhoog. Wat doe je?",
-      "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+      "id": "lichten-004",
+      "module": "lichten",
+      "type": "mk",
+      "vraag": "Je rijdt 60 km/u en nadert een overweg. De rode lichten beginnen te knipperen, maar de slagbomen staan nog omhoog. Wat doe je?",
+      "opties": [
+        "Direct afremmen en stoppen vóór de overweg",
+        "Snel doorrijden zolang de slagbomen nog open staan",
+        "Langzaam de overweg op rijden en kijken of er een trein aankomt"
+      ],
       "antwoord": 0,
-      "uitleg": "Rood knipperlicht bij een overweg betekent stop, ook als de slagbomen nog open zijn. Op 80 meter afstand moet je actief remmen om op tijd vóór de overweg te stoppen.",
-      "bron": "RVV art. 71 onder b; RVV art. 15a lid 2", "niveau": 2
+      "uitleg": "Zodra het rode knipperlicht bij een overweg aangaat, ben je verplicht te stoppen — ook als de slagbomen nog omhoog staan.",
+      "bron": "RVV art. 71 onder b; RVV art. 15a lid 2",
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h8_03_overweg_file.jpg",
+        "snelheid": 60
+      }
     },
     {
-      "id": "lichten-005", "module": "lichten", "type": "mk",
+      "id": "lichten-005",
+      "module": "lichten",
+      "type": "mk",
       "vraag": "Je rijdt 50 km/u. Het verkeerslicht springt van groen op geel op het moment dat je nog maar een paar meter van de stopstreep bent. Wat doe je?",
-      "opties": ["Vol in de remmen, want geel betekent altijd stoppen", "Gas geven om nog vóór rood over het kruispunt te zijn", "Doorrijden, want veilig stoppen kan redelijkerwijs niet meer"],
+      "opties": [
+        "Vol remmen, want bij geel moet je altijd stoppen",
+        "Extra gas geven om vóór rood over te zijn",
+        "Doorrijden, veilig stoppen kan niet meer"
+      ],
       "antwoord": 2,
       "uitleg": "Geel betekent stop. Ben je zo dichtbij dat stoppen redelijkerwijs niet meer kan, dan mag je doorrijden. Extra gas geven hoort daar niet bij.",
-      "bron": "RVV art. 68 lid 1b", "niveau": 3
+      "bron": "RVV art. 68 lid 1b",
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h1_05_geel_rechts.jpg",
+        "snelheid": 50
+      }
     },
     {
-      "id": "lichten-006", "module": "lichten", "type": "gevaar",
-      "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Het verkeerslicht op 70 meter voor je springt van groen op geel. Er rijdt niemand vlak achter je. Wat doe je?",
-      "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+      "id": "lichten-006",
+      "module": "lichten",
+      "type": "mk",
+      "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Op 70 meter voor je springt het verkeerslicht op geel en er rijdt niemand dicht achter je. Wat doe je?",
+      "opties": [
+        "Rustig afremmen en stoppen vóór de stopstreep",
+        "Gas bijgeven zodat je het kruispunt nog vóór rood haalt",
+        "Met dezelfde snelheid doorrijden, want geel is alleen een advies"
+      ],
       "antwoord": 0,
-      "uitleg": "Geel betekent stop. Met 70 meter tussen jou en het licht kun je bij 50 km/u gewoon op tijd stoppen, dus je remt.",
-      "bron": "RVV art. 68 lid 1b", "niveau": 2
+      "uitleg": "Geel licht betekent: stoppen, tenzij je zo dichtbij bent dat veilig stoppen redelijkerwijs niet meer kan. Op 70 meter bij 50 km/u kun je ruim en veilig stoppen.",
+      "bron": "RVV art. 68 lid 1b",
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h1_05_geel_rechts.jpg",
+        "snelheid": 50
+      }
     },
     {
-      "id": "lichten-007", "module": "lichten", "type": "jn",
+      "id": "lichten-007",
+      "module": "lichten",
+      "type": "jn",
       "vraag": "Het verkeerslicht voor jouw rijstrook staat op rood. Ernaast brandt een groene pijl naar rechts. Jij wilt rechtdoor. Mag je rijden?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "Een licht met een verlichte pijl geldt alleen voor de richting van die pijl. Voor rechtdoor geldt het rode licht, dus je wacht.",
-      "bron": "RVV art. 68 lid 2", "niveau": 2
+      "bron": "RVV art. 68 lid 2",
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h1_02_regelaar_rood.jpg",
+        "snelheid": 15
+      }
     },
     {
-      "id": "lichten-008", "module": "lichten", "type": "mk",
+      "id": "lichten-008",
+      "module": "lichten",
+      "type": "mk",
       "vraag": "Je rijdt met je auto op de gewone rijstrook. Op de busbaan ernaast geeft een tram/buslicht wit licht. Jouw eigen verkeerslicht is rood. Wat doe je?",
-      "opties": ["Rijden, want wit betekent doorgaan", "Stoppen: het tram/buslicht geldt alleen voor trams, lijnbussen en voertuigen op de busbaan", "Rijden, zolang je de bus voor laat gaan"],
+      "opties": [
+        "Doorrijden, want wit betekent vrije doorgang",
+        "Stoppen, het witte licht geldt niet voor jou",
+        "Doorrijden zodra de lijnbus gepasseerd is"
+      ],
       "antwoord": 1,
       "uitleg": "Tram/buslichten gelden voor trams en lijnbussen, en voor andere voertuigen die de busbaan gebruiken. Jij rijdt op de gewone rijstrook, dus voor jou geldt het rode licht.",
-      "bron": "RVV art. 70 lid 1a, lid 3 en lid 4", "niveau": 2
+      "bron": "RVV art. 70 lid 1a, lid 3 en lid 4",
+      "niveau": 2,
+      "beeld": {
+        "type": "lichten",
+        "items": [
+          {
+            "soort": "tram",
+            "stand": 1,
+            "tekst": ""
+          }
+        ]
+      }
     },
     {
-      "id": "lichten-009", "module": "lichten", "type": "mk",
+      "id": "lichten-009",
+      "module": "lichten",
+      "type": "mk",
       "vraag": "Boven jouw rijstrook op de autosnelweg verschijnt een rood kruis. Wat betekent dat?",
-      "opties": ["Langzamer rijden, er wordt aan de weg gewerkt", "Inhalen is verboden", "Je mag deze rijstrook niet gebruiken"],
+      "opties": [
+        "Langzamer rijden, er wordt aan de weg gewerkt",
+        "Inhalen is verboden",
+        "Je mag deze rijstrook niet gebruiken"
+      ],
       "antwoord": 2,
       "uitleg": "Een rood kruis boven een rijstrook betekent dat je die strook niet mag gebruiken. Je gaat dus naar een andere strook. De vluchtstrook mag je alleen in noodgevallen gebruiken.",
-      "bron": "RVV art. 73 onder b", "niveau": 1
+      "bron": "RVV art. 73 onder b",
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h1_11_snelweg_kruis.jpg",
+        "snelheid": 90
+      }
     },
     {
-      "id": "lichten-010", "module": "lichten", "type": "mk",
+      "id": "lichten-010",
+      "module": "lichten",
+      "type": "mk",
       "vraag": "Boven jouw rijstrook op de autosnelweg zie je een witte pijl. Wat betekent dat?",
-      "opties": ["Je mag deze strook alleen gebruiken om in te halen", "Verderop wordt deze rijstrook afgesloten met een rood kruis, dus je gaat op tijd naar een andere strook", "Er is een extra rijstrook geopend"],
+      "opties": [
+        "Deze strook is alleen bedoeld om in te halen",
+        "Verderop is deze strook dicht: op tijd opzij",
+        "Verderop wordt een extra rijstrook geopend"
+      ],
       "antwoord": 1,
       "uitleg": "Een witte pijl boven je rijstrook waarschuwt dat er een rood kruis aankomt. Wissel dus op tijd en veilig van strook.",
-      "bron": "RVV art. 73 onder b en c", "niveau": 2
+      "bron": "RVV art. 73 onder b en c",
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h5_06_matrix_pijl.jpg",
+        "snelheid": 90
+      }
     },
     {
-      "id": "lichten-011", "module": "lichten", "type": "jn",
+      "id": "lichten-011",
+      "module": "lichten",
+      "type": "jn",
       "vraag": "Een ambulance rijdt met blauw zwaailicht maar zonder geluidssignaal. Is dat een voorrangsvoertuig zoals bedoeld in het RVV?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "Een voorrangsvoertuig voert zowel de lichtsignalen als de geluidssignalen (blauw licht én tweetonige hoorn). Met alleen blauw licht is het formeel geen voorrangsvoertuig. Let wel extra op en geef ruimte als dat kan.",
-      "bron": "RVV art. 1 (voorrangsvoertuig); RVV art. 29 lid 1; RVV art. 50", "niveau": 3
+      "bron": "RVV art. 1 (voorrangsvoertuig); RVV art. 29 lid 1; RVV art. 50",
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h8_04_geel_zwaailicht.jpg",
+        "snelheid": 50
+      }
     },
     {
-      "id": "lichten-012", "module": "lichten", "type": "mk",
+      "id": "lichten-012",
+      "module": "lichten",
+      "type": "mk",
       "vraag": "Het verkeerslicht bij een kruispunt knippert geel. Voor jouw weg staat ook dit bord. Wat geldt er?",
-      "opties": ["Geel knipperlicht betekent 'gevaarlijk punt, wees voorzichtig'. Je verleent voorrang zoals het bord aangeeft", "Je hebt voorrang, want het licht staat niet op rood", "Je moet altijd stoppen, net als bij rood"],
+      "opties": [
+        "Voorzichtig zijn en voorrang verlenen (bord B6)",
+        "Je hebt voorrang omdat het licht niet rood is",
+        "Altijd volledig stoppen, net als bij rood licht"
+      ],
       "antwoord": 0,
       "uitleg": "Geel knipperlicht regelt de voorrang niet. Het betekent alleen dat je bij een gevaarlijk punt bent. De voorrang volgt dus uit het bord B6: je verleent voorrang aan bestuurders op de kruisende weg.",
-      "bron": "RVV art. 75; Bijlage 1 RVV, bord B6", "niveau": 3, "bord": "B6"
+      "bron": "RVV art. 75; Bijlage 1 RVV, bord B6",
+      "niveau": 3,
+      "bord": "B6"
     },
     {
-      "id": "verlichting-001", "module": "verlichting", "type": "mk",
+      "id": "verlichting-001",
+      "module": "verlichting",
+      "type": "mk",
       "vraag": "Wanneer mag je 's nachts géén groot licht voeren?",
-      "opties": ["Alleen binnen de bebouwde kom", "Als je een andere weggebruiker tegenkomt of kort achter een ander voertuig rijdt", "Nooit: 's nachts mag groot licht altijd"],
+      "opties": [
+        "Alleen binnen de bebouwde kom bij straatverlichting",
+        "Bij tegenliggers of kort achter een voorligger",
+        "Nooit, ’s nachts mag groot licht altijd branden"
+      ],
       "antwoord": 1,
       "uitleg": "Groot licht mag in plaats van dimlicht, behalve als je een andere weggebruiker tegenkomt of kort achter een ander voertuig rijdt. Overdag mag groot licht helemaal niet.",
-      "bron": "RVV art. 32 lid 2", "niveau": 1
+      "bron": "RVV art. 32 lid 2",
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_03_nacht_tegenligger.jpg",
+        "snelheid": 70
+      }
     },
     {
-      "id": "verlichting-002", "module": "verlichting", "type": "jn",
+      "id": "verlichting-002",
+      "module": "verlichting",
+      "type": "jn",
       "vraag": "Het regent zo hard dat je maar 40 meter ver kunt zien. Mag je je mistachterlicht aanzetten?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "Mistachterlicht mag alleen bij mist of sneeuwval waardoor je minder dan 50 meter ver kunt zien. Bij regen mag het niet, hoe slecht het zicht ook is.",
-      "bron": "RVV art. 34 lid 2", "niveau": 2
+      "bron": "RVV art. 34 lid 2",
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_01_schemer_buiten.jpg",
+        "snelheid": 70
+      }
     },
     {
-      "id": "verlichting-003", "module": "verlichting", "type": "getal",
+      "id": "verlichting-003",
+      "module": "verlichting",
+      "type": "getal",
       "vraag": "Je auto staat stil op een plek waar aankomende bestuurders hem niet op tijd kunnen zien, en je alarmlichten werken niet. Op ongeveer hoeveel meter van je auto zet je de gevarendriehoek?",
-      "antwoord": 30, "eenheid": "meter",
+      "antwoord": 30,
+      "eenheid": "meter",
       "uitleg": "De gevarendriehoek zet je goed zichtbaar op ongeveer 30 meter van je auto, aan de kant van het verkeer voor wie je auto een gevaar is. Werken je alarmlichten wel en staan ze aan, dan is de driehoek niet verplicht.",
-      "bron": "RVV art. 58 lid 1, lid 2 en lid 3", "niveau": 1
+      "bron": "RVV art. 58 lid 1, lid 2 en lid 3",
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
+        "snelheid": 40
+      }
     },
     {
-      "id": "verlichting-004", "module": "verlichting", "type": "getal",
+      "id": "verlichting-004",
+      "module": "verlichting",
+      "type": "getal",
       "vraag": "Bij mist mag je je mistachterlicht alleen aanzetten als je minder ver kunt zien dan ... meter.",
-      "antwoord": 50, "eenheid": "meter",
+      "antwoord": 50,
+      "eenheid": "meter",
       "uitleg": "Mistachterlicht is alleen toegestaan bij mist of sneeuwval waardoor je minder dan 50 meter ver kunt zien. Kun je 50 meter of verder zien, dan mag het niet aan.",
-      "bron": "RVV art. 34 lid 2", "niveau": 1
+      "bron": "RVV art. 34 lid 2",
+      "niveau": 1,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_05_zware_regen.jpg",
+        "snelheid": 50
+      }
     },
     {
-      "id": "verlichting-005", "module": "verlichting", "type": "mk",
+      "id": "verlichting-005",
+      "module": "verlichting",
+      "type": "mk",
       "vraag": "Het is overdag, maar door dichte mist kun je ernstig slecht zien. Welke verlichting voer je aan de voorkant van je auto?",
-      "opties": ["Groot licht, dan zie je het meest", "Alleen dagrijlicht, want het is dag", "Dimlicht, of in plaats daarvan mistlicht vóór"],
+      "opties": [
+        "Groot licht, dan zie je de weg het verst",
+        "Alleen dagrijlicht, want het is overdag",
+        "Dimlicht (of in plaats daarvan mistlicht vóór)"
+      ],
       "antwoord": 2,
       "uitleg": "Is het zicht overdag ernstig belemmerd, dan moet je dimlicht voeren. Bij mist mag je in plaats daarvan mistlicht vóór gebruiken. Groot licht mag overdag niet.",
-      "bron": "RVV art. 32 lid 1 en lid 2a; RVV art. 34 lid 1", "niveau": 2
+      "bron": "RVV art. 32 lid 1 en lid 2a; RVV art. 34 lid 1",
+      "niveau": 2,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_05_zware_regen.jpg",
+        "snelheid": 50
+      }
     },
     {
-      "id": "verlichting-006", "module": "verlichting", "type": "jn",
+      "id": "verlichting-006",
+      "module": "verlichting",
+      "type": "jn",
       "vraag": "Door zware regen kun je ernstig slecht zien. Mag je je mistlichten aan de voorkant aanzetten?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 0,
       "uitleg": "Mistlicht vóór mag bij mist, sneeuwval of regen die het zicht ernstig belemmert. Je dimlicht hoeft dan niet aan. Voor het mistachterlicht gelden strengere regels: regen telt daar niet.",
-      "bron": "RVV art. 34 lid 1 (vgl. lid 2)", "niveau": 2
+      "bron": "RVV art. 34 lid 1 (vgl. lid 2)",
+      "niveau": 2,
+      "beeld": {
+        "type": "symbolen",
+        "items": [
+          "dimlicht",
+          "stadslicht"
+        ]
+      }
     },
     {
-      "id": "verlichting-007", "module": "verlichting", "type": "jn",
+      "id": "verlichting-007",
+      "module": "verlichting",
+      "type": "jn",
       "vraag": "Het is een kwartier na zonsondergang en buiten is het nog redelijk licht. Moet je nu dimlicht voeren?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 0,
       "uitleg": "Volgens het RVV is het nacht vanaf zonsondergang tot zonsopgang, en 's nachts moet je dimlicht voeren. Of het buiten nog licht lijkt, maakt daarvoor niet uit.",
-      "bron": "RVV art. 1 (nacht); RVV art. 32 lid 1", "niveau": 3
+      "bron": "RVV art. 1 (nacht); RVV art. 32 lid 1",
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_06_nacht_pech_snelweg.jpg",
+        "snelheid": 90
+      }
     },
     {
-      "id": "verlichting-008", "module": "verlichting", "type": "jn",
+      "id": "verlichting-008",
+      "module": "verlichting",
+      "type": "jn",
       "vraag": "Mag je dagrijlicht tegelijk met je dimlicht laten branden?",
-      "opties": ["Ja", "Nee"],
+      "opties": [
+        "Ja",
+        "Nee"
+      ],
       "antwoord": 1,
       "uitleg": "Dagrijlicht mag alleen bij dag en nooit tegelijk met ander licht aan de voorkant van je voertuig. Gaat je dimlicht aan, dan moet het dagrijlicht dus uit.",
-      "bron": "RVV art. 41 lid 1", "niveau": 3
+      "bron": "RVV art. 41 lid 1",
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_07_nacht_fietser.jpg",
+        "snelheid": 40
+      }
     },
     {
-      "id": "verlichting-009", "module": "verlichting", "type": "mk",
+      "id": "verlichting-009",
+      "module": "verlichting",
+      "type": "mk",
       "vraag": "Je staat 's nachts met pech stil met je auto op de rijbaan, buiten de bebouwde kom. Welke verlichting moet je in elk geval voeren?",
-      "opties": ["Stadslicht en achterlicht", "Alleen de alarmlichten", "Niets, want de auto rijdt niet"],
+      "opties": [
+        "Stadslicht en achterlicht",
+        "Alleen de alarmlichten",
+        "Niets, want de auto rijdt niet"
+      ],
       "antwoord": 0,
       "uitleg": "Sta je buiten de bebouwde kom stil op de rijbaan of op een vluchtstrook, dan moet je 's nachts en bij slecht zicht stadslicht en achterlicht voeren. Alarmlichten maken alleen de gevarendriehoek overbodig, niet deze verlichting.",
-      "bron": "RVV art. 38; RVV art. 58 lid 3", "niveau": 3
+      "bron": "RVV art. 38; RVV art. 58 lid 3",
+      "niveau": 3,
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_02_nacht_grootlicht.jpg",
+        "snelheid": 80
+      }
+    },
+    {
+      "id": "verlichting-010",
+      "module": "verlichting",
+      "type": "multi",
+      "niveau": 2,
+      "vraag": "Wanneer moet je overdag met je personenauto dimlicht (of mistlicht vóór) voeren? Kies de twee juiste antwoorden.",
+      "opties": [
+        "Bij dichte mist waardoor het zicht ernstig wordt belemmerd",
+        "Bij zware regenval met sterk verminderd zicht",
+        "Altijd op elke autosnelweg bij zonnig weer",
+        "Alleen als je met een aanhangwagen rijdt"
+      ],
+      "antwoord": [
+        0,
+        1
+      ],
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h9_05_zware_regen.jpg",
+        "snelheid": 50
+      },
+      "uitleg": "Overdag voer je dimlicht (of mistlicht vóór) zodra het zicht ernstig wordt belemmerd, zoals bij dichte mist, zware regen of sneeuwval.",
+      "bron": "RVV art. 32 lid 1, art. 34 lid 1"
+    },
+    {
+      "id": "borden-022",
+      "module": "borden",
+      "type": "multi",
+      "niveau": 2,
+      "vraag": "Welke twee regels gelden zodra je een erf (bord G5) binnenrijdt?",
+      "opties": [
+        "Je mag maximaal 15 km/u rijden",
+        "Voetgangers mogen de hele breedte van de weg gebruiken",
+        "Je mag overal langs de stoeprand parkeren",
+        "Rechts heeft op een erf geen voorrang meer"
+      ],
+      "antwoord": [
+        0,
+        1
+      ],
+      "beeld": {
+        "type": "foto",
+        "src": "img/theorie/sc/h3_11_erf_g5.jpg",
+        "snelheid": 15
+      },
+      "uitleg": "In een erf geldt maximaal 15 km/u (RVV art. 45), voetgangers mogen de hele weg gebruiken (RVV art. 44) en parkeren mag alleen in aangegeven vakken (RVV art. 46).",
+      "bron": "RVV art. 44, 45 en 46"
     }
   ]
 }

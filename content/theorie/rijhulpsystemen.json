@@ -1,0 +1,151 @@
+{
+  "module": "rijhulpsystemen",
+  "intro": "Moderne auto's zitten vol slimme rijhulpsystemen (ADAS), zoals Adaptive Cruise Control, Lane Keep Assist en dodehoekdetectie. Sinds 1 april 2026 zijn deze systemen officieel onderdeel van het CBR theorie-examen. In dit hoofdstuk leer je wat elk systeem doet, waar de grenzen liggen en waarom jij altijd zelf de baas blijft.",
+  "paragrafen": [
+    {
+      "titel": "Wat zijn rijhulpsystemen (ADAS)?",
+      "blokken": [
+        { "tekst": "**Rijhulpsystemen** — vaak afgekort als **ADAS** (Advanced Driver Assistance Systems) — ondersteunen je tijdens het rijden. Ze waarschuwen voor gevaar of nemen tijdelijk een kleine taak over, zoals afstand houden of licht bijsturen.\n\nHet belangrijkste uitgangspunt voor het CBR-examen is simpel: een rijhulpsysteem is een **hulpmiddel**, geen automatische piloot. Jij blijft altijd zelf de bestuurder en altijd wettelijk verantwoordelijk voor veilig rijden." },
+        { "beeld": { "type": "symbolen", "items": ["acc", "lka", "bsm", "aeb", "parkeersensor"] }, "onderschrift": "De vijf belangrijkste rijhulpsystemen die je op het dashboard en op het CBR-examen tegenkomt." },
+        { "regel": "Geen enkel rijhulpsysteem in een gewone personenauto neemt jouw verantwoordelijkheid over. Je moet altijd opletten, je handen aan het stuur houden en direct zelf kunnen ingrijpen.", "bron": "WVW art. 5; CBR-examenstof rijhulpsystemen" },
+        { "letop": "Ook als meerdere systemen tegelijk aanstaan (zoals ACC én Lane Keep Assist), blijft het verboden om je telefoon vast te houden (RVV art. 61a) of afgeleid te zijn." }
+      ],
+      "vragen": [
+        {
+          "type": "multi",
+          "vraag": "Welke twee uitspraken over rijhulpsystemen (ADAS) kloppen?",
+          "opties": [
+            "Jij blijft als bestuurder altijd zelf verantwoordelijk voor het veilig rijden",
+            "Met ACC en Lane Keep Assist aan mag je kort een appje lezen op de snelweg",
+            "Je moet de grenzen en beperkingen van de systemen in je auto kennen",
+            "Als een hulpsysteem een fout maakt, is de autofabrikant verkeersrechtelijk aansprakelijk"
+          ],
+          "antwoord": [0, 2],
+          "uitleg": "Rijhulpsystemen ondersteunen je alleen. Jij blijft verantwoordelijk, moet alert blijven en moet weten wanneer een systeem niet goed werkt.",
+          "bron": "WVW art. 5; RVV art. 61a"
+        }
+      ]
+    },
+    {
+      "titel": "Adaptive Cruise Control (ACC) en snelheidsassistentie (ISA)",
+      "blokken": [
+        { "tekst": "Gewone cruise control houdt alleen één vaste snelheid aan. **Adaptive Cruise Control (ACC)** gaat een stap verder: via een radar of camera meet het systeem de afstand tot je voorligger. Rijdt de auto voor je langzamer, dan remt jouw auto automatisch af. Is de baan weer vrij, dan versnelt de auto terug naar de ingestelde snelheid.\n\n**Intelligente snelheidsassistentie (ISA)** leest verkeersborden en kaartgegevens en waarschuwt je als je te hard rijdt (of begrenst het gas). Let op: een camera kan een bord missen of een verouderde snelheid tonen. De echte borden langs en boven de weg gelden altijd." },
+        { "beeld": { "type": "foto", "src": "img/theorie/rijhulpsystemen.jpg", "snelheid": 100, "alt": "Rijden op de autosnelweg met rijhulpsystemen ingeschakeld" }, "onderschrift": "Op een rustige snelweg helpt ACC om een gelijkmatige afstand te houden, maar jij blijft scherp op het overige verkeer." },
+        { "regel": "ACC herkent stilstaande obstakels, plotseling invoegend verkeer, gladheid en scherpe bochten niet altijd goed. Schakel ACC uit bij slecht weer, druk stadsverkeer of glad wegdek.", "bron": "RVV art. 19; CBR-examenstof rijhulpsystemen" },
+        { "tip": "Staat er op je dashboard een andere maximumsnelheid dan op het bord langs de weg? Het echte bord wint altijd." }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Je rijdt met ACC op de snelweg. Plotseling staat verderop een file stil op jouw rijstrook. Wat doe je?",
+          "opties": [
+            "Afwachten tot ACC de auto vanzelf tot stilstand remt",
+            "Zelf op tijd gas loslaten en remmen, en zo nodig alarmlichten aanzetten",
+            "De ingestelde snelheid van de ACC verlagen met het knopje op het stuur"
+          ],
+          "antwoord": 1,
+          "beeld": { "type": "foto", "src": "img/theorie/sc/h5_10_file_stil.jpg", "snelheid": 100 },
+          "uitleg": "ACC reageert niet altijd op tijd op stilstaande voertuigen. Neem zelf direct de controle over, rem op tijd en waarschuw achteropkomend verkeer.",
+          "bron": "RVV art. 19; CBR-examenstof rijhulpsystemen (ACC)"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je verkeersbordherkenning toont 100 km/u op je dashboard, maar op het matrixbord boven je rijstrook staat 80. Mag je 100 km/u blijven rijden?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "beeld": { "type": "foto", "src": "img/theorie/sc/h1_10_snelweg_80.jpg", "snelheid": 100 },
+          "uitleg": "Het matrixbord boven de weg is een officieel verkeersteken (RVV art. 63b). Een hulpsysteem op het dashboard gaat nooit boven echte verkeersborden.",
+          "bron": "RVV art. 63b; CBR-examenstof rijhulpsystemen"
+        }
+      ]
+    },
+    {
+      "titel": "Lane Departure Warning (LDW) en Lane Keep Assist (LKA)",
+      "blokken": [
+        { "tekst": "Twee veelvoorkomende systemen helpen je om netjes binnen je eigen rijstrook te blijven:\n- **Lane Departure Warning (LDW):** geeft een waarschuwing (trilling in het stuur, pieptoon of lampje) zodra je zonder richting aan te geven over een rijstrooklijn dreigt te gaan.\n- **Lane Keep Assist (LKA):** gaat een stap verder en geeft zelf een **lichte stuurcorrectie** om de auto terug binnen de lijnen te sturen.\n\nGeef je op tijd **richting aan** voordat je van rijstrook wisselt, dan weet het systeem dat je bewust opzij gaat en stuurt het niet tegen." },
+        { "beeld": { "type": "foto", "src": "img/theorie/sc/h1_09_werk_strepen.jpg", "snelheid": 50, "alt": "Wegwerkzaamheden met gele en witte strepen door elkaar" }, "onderschrift": "Bij wegwerkzaamheden met gele én witte strepen kan Lane Keep Assist de verkeerde lijn volgen. Houd het stuur stevig vast of schakel LKA tijdelijk uit." },
+        { "regel": "LDW en LKA werken via een camera die de lijnen op het wegdek leest. Bij sneeuw, zware regen, versleten lijnen of tijdelijke gele wegwerkstrepen kan het systeem falen of verkeerd bijsturen.", "bron": "CBR-examenstof rijhulpsystemen (LDW/LKA)" },
+        { "tip": "LDW = waarschuwen, LKA = actief bijsturen. Richting aangeven voorkomt tegensturen." }
+      ],
+      "vragen": [
+        {
+          "type": "multi",
+          "vraag": "Wanneer kan Lane Keep Assist (LKA) minder betrouwbaar zijn? Kies de twee juiste antwoorden.",
+          "opties": [
+            "Als er tijdelijke gele lijnen over vaste witte lijnen heen liggen",
+            "Als je met een constante snelheid op een droge snelweg rijdt",
+            "Als de weg onder een laagje sneeuw ligt waardoor lijnen onzichtbaar zijn",
+            "Als je richting aangeeft voordat je van rijstrook wisselt"
+          ],
+          "antwoord": [0, 2],
+          "uitleg": "De camera van LKA heeft duidelijke, eenduidige wegmarkeringen nodig. Dubbele strepen bij wegwerkzaamheden of sneeuw op het wegdek verstoren de herkenning.",
+          "bron": "CBR-examenstof rijhulpsystemen (LKA)"
+        }
+      ]
+    },
+    {
+      "titel": "Dodehoekdetectie (BSM / BSW)",
+      "blokken": [
+        { "tekst": "Naast en schuin achter je auto zit een gebied dat je in je spiegels niet ziet: de **dode hoek**. **Dodehoekdetectie** (Blind Spot Monitoring / Warning) gebruikt radarsensoren in de achterbumper om dit gebied in de gaten te houden.\n\nRijdt er een voertuig in je dode hoek, dan licht er een lampje op in je buitenspiegel (of op de A-stijl). Zet je toch je richtingaanwijzer aan, dan gaat het lampje vaak knipperen en klinkt er een waarschuwingstoon." },
+        { "beeld": { "type": "symbolen", "items": ["bsm"] }, "onderschrift": "Lampje van dodehoekdetectie: er zit een weggebruiker naast of schuin achter je." },
+        { "regel": "Dodehoekdetectie vervangt nooit het zelf kijken. Kijk vóór elke rijstrookwisseling en bij het afslaan altijd in je spiegels én over je schouder.", "bron": "RVV art. 54; CBR-examenstof rijhulpsystemen (BSM)" },
+        { "letop": "Sensoren herkennen een snel naderende motorrijder, een fietser of een kleine bromfiets niet altijd op tijd. Blind vertrouwen op een gedoofd lampje is een klassieke examenvraag-valkuil." }
+      ],
+      "vragen": [
+        {
+          "type": "jn",
+          "vraag": "Je wilt op de autosnelweg naar links om in te halen. Het lampje van de dodehoekdetectie brandt niet. Mag je het kijken over je schouder overslaan?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "beeld": { "type": "foto", "src": "img/theorie/sc/h5_03_inhalen_midden.jpg", "snelheid": 100 },
+          "uitleg": "Nee, dodehoekdetectie is alleen een extra controle. Je moet altijd zelf in de binnenspiegel, buitenspiegel én over je schouder kijken.",
+          "bron": "RVV art. 54; CBR-examenstof rijhulpsystemen (BSM)"
+        }
+      ]
+    },
+    {
+      "titel": "Automatisch noodremsysteem (AEB)",
+      "blokken": [
+        { "tekst": "Een **automatisch noodremsysteem** (AEB, Autonomous Emergency Braking) meet met radar en camera of je te snel op een voertuig, fietser of voetganger afrijdt. Dreigt er een botsing, dan geeft het systeem eerst een waarschuwing. Reageer je niet op tijd, dan remt de auto zelf krachtig af.\n\nAEB kan een aanrijding soms voorkomen of de klap kleiner maken, maar het is **geen wondermiddel**. Bij glad wegdek, een te korte volgafstand of plotseling overstekend verkeer kan de remweg toch te lang zijn." },
+        { "beeld": { "type": "foto", "src": "img/theorie/sc/h11_14_remlichten_vlakvoor.jpg", "snelheid": 40, "alt": "Voorligger remt plotseling voor je" }, "onderschrift": "Houd zelf voldoende afstand en rem zelf op tijd — reken nooit op het noodremsysteem." },
+        { "regel": "Je moet je voertuig altijd zelf tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is, ook als je auto AEB heeft.", "bron": "RVV art. 19; CBR-examenstof rijhulpsystemen (AEB)" }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Wat is de juiste houding als je auto een automatisch noodremsysteem (AEB) heeft?",
+          "opties": [
+            "Je kunt dichter op je voorligger rijden, want het systeem reageert sneller dan een mens",
+            "Je houdt gewoon minstens 2 seconden afstand en remt altijd zelf op tijd",
+            "Je hoeft bij mist minder snelheid te minderen omdat de radar door de mist kijkt"
+          ],
+          "antwoord": 1,
+          "uitleg": "AEB is een laatste vangnet, geen vervanging voor veilig rijgedrag. Houd altijd voldoende volgafstand en pas je snelheid aan op het zicht.",
+          "bron": "RVV art. 19; CBR-examenstof rijhulpsystemen (AEB)"
+        }
+      ]
+    },
+    {
+      "titel": "Parkeersensoren, camera en sensoren schoonhouden",
+      "blokken": [
+        { "tekst": "**Parkeersensoren** piepen sneller naarmate je dichter bij een obstakel komt. Een **achteruitrijcamera** laat zien wat er direct achter de auto is. Handig bij het inparkeren, maar allebei hebben ze beperkingen:\n- De camera heeft een beperkt blikveld: fietsers of voetgangers die snel van opzij komen zie je er te laat op.\n- Lage paaltjes, stoepranden of een trekhaak worden door sensoren soms gemist.\n- Een camera vertekent afstanden; kijk dus altijd ook zelf in je spiegels en door de ramen.\n\nTot slot: alle rijhulpsystemen werken via **camera's en radarsensoren** achter de voorruit en in de bumpers. Maak die schoon als er sneeuw, ijs, modder of pekel op zit. Brandt er een storingslampje op het dashboard, ga er dan vanuit dat het systeem tijdelijk niet werkt." },
+        { "beeld": { "type": "symbolen", "items": ["parkeersensor", "aeb"] }, "onderschrift": "Parkeersensoren helpen bij manoeuvreren; een brandend storingslampje betekent dat een systeem mogelijk niet beschikbaar is." },
+        { "regel": "Achteruitrijden en inparkeren zijn bijzondere manoeuvres: je laat al het overige verkeer voorgaan en blijft zelf rondom kijken, ook met sensoren en een camera.", "bron": "RVV art. 54; CBR-examenstof rijhulpsystemen" }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Je wilt in de winter wegrijden, maar op de bumper zit een dikke laag aangevroren sneeuw. Waarom is het belangrijk om die weg te halen?",
+          "opties": [
+            "Alleen om te voorkomen dat de bumper beschadigt door het gewicht",
+            "Omdat radarsensoren en parkeersensoren achter de bumper anders niet goed werken",
+            "Omdat sneeuw op de bumper de bandenspanning verlaagt"
+          ],
+          "antwoord": 1,
+          "uitleg": "Achter de bumper zitten vaak de radarsensoren voor ACC, AEB, dodehoekdetectie en parkeersensoren. Sneeuw of modder blokkeert deze sensoren.",
+          "bron": "CBR-examenstof rijhulpsystemen"
+        }
+      ]
+    }
+  ]
+}

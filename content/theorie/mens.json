@@ -34,12 +34,12 @@
       ],
       "vragen": [
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 30 km/u. Er rolt een bal de weg op. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 30 km/u en ziet een bal tussen geparkeerde auto’s door de weg op rollen. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Direct remmen en stoppen, omdat er een kind achter de bal aan kan rennen",
+            "Claxonneren en met dezelfde snelheid langs de bal heen sturen",
+            "Alleen iets naar links uitwijken zonder je snelheid te verlagen"
           ],
           "antwoord": 0,
           "beeld": {

@@ -91,6 +91,13 @@ main{min-height:70vh;outline:none}
 .timer.low{background:var(--bad-bg);color:var(--bad);border-color:#f5c2c2}
 .qcard{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:26px}
 .qvisual{display:flex;justify-content:center;margin:4px 0 18px}
+.qvisual .foto-wrap{width:100%;max-width:640px}
+.qvisual svg.beeld{width:100%;max-width:640px;height:auto;border-radius:14px}
+.qvisual .dash-tray{width:100%;max-width:640px}
+.multi-hint{font-size:13.5px;color:var(--brand);font-weight:600;background:#eef6f6;border:1px solid #cfe3e3;border-radius:10px;padding:7px 12px;margin:0 0 10px}
+.opt-multi .key.check{border-radius:7px;font-size:16px}
+.opt.missed{border-color:#2f9e44;border-style:dashed;background:#f3fbf5}
+.opt.missed .key{background:#2f9e44;color:#fff}
 .qvisual svg.bord{width:150px;height:150px}
 .qvisual svg.scene{width:100%;max-width:440px;height:auto;border-radius:16px}
 .qtext{font-size:20px;font-weight:650;margin:0 0 18px;line-height:1.4}

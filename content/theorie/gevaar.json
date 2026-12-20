@@ -1,6 +1,6 @@
 {
   "module": "gevaar",
-  "intro": "Op het CBR-examen zie je foto's van verkeerssituaties, gezien vanuit de bestuurdersstoel. Je kiest dan steeds: remmen, gas loslaten of niets doen. In dit hoofdstuk leer je hoe je goed rondkijkt en hoe je snel het juiste antwoord kiest.",
+  "intro": "Op het vernieuwde CBR-examen zit gevaarherkenning door het hele examen verweven, met realistische verkeerssituaties vanuit de bestuurdersstoel. Je laat zien dat je gevaren op tijd herkent, goed anticipeert en de juiste actie kiest.",
   "paragrafen": [
     {
       "titel": "Zo kijk je: ver vooruit, opzij en in je spiegels",
@@ -36,11 +36,11 @@
           "type": "mk",
           "vraag": "Je ziet verderop kinderen spelen en je wilt rustig afremmen. Waarom kijk je eerst even in je binnenspiegel?",
           "opties": [
-            "Om te zien of je remlichten werken",
             "Om te weten of er iemand dicht achter je rijdt",
+            "Om te zien of je remlichten werken",
             "Dat is niet nodig, wat achter je gebeurt is niet jouw zorg"
           ],
-          "antwoord": 1,
+          "antwoord": 0,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_01_spiegel_kinderen.jpg",
@@ -51,14 +51,14 @@
           "bron": "WVW art. 5; RVV art. 19"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 100 km/u op de rechterrijstrook van een autosnelweg. Links haalt een auto je rustig in. Ver voor je rijdt een auto ongeveer even hard als jij. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 100 km/u op de rechterrijstrook. Links haalt een auto je rustig in en voor je is de weg vrij. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Direct afremmen zodat de auto links sneller voorbij is",
+            "Op dezelfde snelheid blijven rijden en je lijn houden",
+            "Gas bijgeven zodat je vóór de andere auto blijft rijden"
           ],
-          "antwoord": 2,
+          "antwoord": 1,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h3_06_snelweg_g1.jpg",
@@ -71,14 +71,14 @@
       ]
     },
     {
-      "titel": "Remmen, gas loslaten of niets doen?",
+      "titel": "Acuut gevaar, mogelijk gevaar of rustige situatie",
       "blokken": [
         {
-          "tekst": "Bij een vraag over gevaarherkenning kies je uit drie antwoorden. Stel jezelf twee vragen: **Is er gevaar?** En: **hoe dichtbij is het?**\n\n- **Remmen**: het gevaar is dichtbij en acuut. Iemand staat al op jouw weg of komt er nu op, of je voorligger remt vlak voor je. Gas loslaten is dan te weinig. Je moet nu remmen om een botsing te voorkomen of om te stoppen.\n- **Gas loslaten**: er is een mogelijk gevaar verderop, of je rijdt te hard voor de situatie. Je hoeft nog niet te remmen. Maar als je snelheid alvast zakt, win je tijd en ruimte.\n- **Niets doen**: er is geen gevaar en je rijdt al met een passende snelheid. Je rijdt gewoon door."
+          "tekst": "Op het vernieuwde CBR-examen kies je niet meer uit een vast rijtje met drie knoppen, maar beoordeel je elke situatie op wat er gebeurt en **wat de veiligste actie is**. Daarbij maak je onderscheid tussen drie soorten situaties:\n\n- **Acuut gevaar:** er dreigt direct een botsing of je moet meteen stoppen (een kind dat oversteekt, een loslopende hond, plotselinge remlichten). Je remt direct.\n- **Mogelijk gevaar:** er kan over enkele seconden iets onverwachts gebeuren (spelende kinderen op de stoep, een bus die wil wegrijden, wegwerkzaamheden, slecht zicht). Je laat op tijd je gas los, vermindert snelheid en bent remklaar.\n- **Rustige situatie:** de weg is vrij, iedereen blijft op zijn eigen plek en je snelheid past bij de situatie. Je blijft alert en houdt je snelheid aan."
         },
         {
-          "regel": "Het is verboden je zo te gedragen dat er gevaar op de weg ontstaat of kan ontstaan, of dat het verkeer wordt gehinderd. Onnodig remmen kan ook gevaar of hinder geven voor wie achter je rijdt.",
-          "bron": "WVW art. 5"
+          "regel": "Pas je snelheid en rijgedrag altijd aan op het overzicht, het weer en het gedrag van andere weggebruikers, zodat je tijdig tot stilstand kunt komen.",
+          "bron": "RVV art. 19; WVW art. 5"
         },
         {
           "beeld": {
@@ -99,7 +99,7 @@
           "onderschrift": "Gas loslaten: verderop staat een voetganger aan de rand van de stoep. Misschien wil hij oversteken."
         },
         {
-          "tip": "Dichtbij en nu? Remmen. Verderop en misschien? Gas los. Niks aan de hand? Rijden zo."
+          "letop": "Kijk altijd naar je **eigen snelheid** in de situatie. Bij 50 km/u is een voetganger vlak voor je veel gevaarlijker dan bij 20 km/u. En let op eventuele **meerdere gevaren** tegelijk."
         },
         {
           "letop": "Kies **remmen** alleen als je echt nú moet ingrijpen. Is het gevaar nog ver weg, dan is gas loslaten genoeg. Kijk ook naar de snelheid op het dashboard: rijd je te hard voor wat je ziet, dan laat je gas los, ook als er nog niemand de weg op komt."
@@ -107,14 +107,14 @@
       ],
       "vragen": [
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 50 km/u door een straat binnen de bebouwde kom. Plotseling loopt er vlak voor je een hond de weg op. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 50 km/u door een straat. Plotseling loopt er vlak voor je een hond de weg op. Wat is de veiligste reactie?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Claxonneren en met dezelfde snelheid doorrijden",
+            "Snel naar de linkerweghelft uitwijken zonder te remmen",
+            "Direct krachtig remmen en binnen je eigen rijstrook blijven"
           ],
-          "antwoord": 0,
+          "antwoord": 2,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_05_hond_vlakvoor.jpg",
@@ -125,14 +125,14 @@
           "bron": "RVV art. 19; WVW art. 5"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. Je ziet dit bord en verderop staan pionnen aan de rand van jouw rijstrook. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 80 km/u buiten de bebouwde kom en nadert wegwerkzaamheden met pionnen langs de weg. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Op tijd snelheid verminderen en extra opletten op werklui en versmalling",
+            "80 km/u blijven rijden zolang er geen lager snelheidsbord staat",
+            "Meteen vol op de rem trappen vóór het waarschuwingsbord"
           ],
-          "antwoord": 1,
+          "antwoord": 0,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h1_09_werk_strepen.jpg",
@@ -143,14 +143,13 @@
           "bron": "Bijlage 1 RVV, bord J16; RVV art. 19"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 80 km/u op een rechte weg buiten de bebouwde kom. Er komt een tegenligger aan op zijn eigen weghelft. Op het fietspad rijdt een fietser in jouw richting. Wat doe je?",
+          "type": "jn",
+          "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. De tegenligger blijft op zijn eigen helft en de fietser rijdt op een vrijliggend fietspad. Moet je hier direct afremmen?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Ja",
+            "Nee"
           ],
-          "antwoord": 2,
+          "antwoord": 1,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_06_buiten_rustig.jpg",
@@ -223,14 +222,14 @@
       ],
       "vragen": [
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 40 km/u door een woonstraat. Vlak voor je rolt een bal de weg op en een kind komt tussen de geparkeerde auto's vandaan. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 40 km/u in een woonstraat. Vlak voor je rolt een bal de weg op en stapt een kind tussen geparkeerde auto’s vandaan. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Alleen gas loslaten en langzaam langs de bal sturen",
+            "Direct stevig remmen om op tijd stil te staan",
+            "Claxonneren zodat het kind terug naar de stoep stapt"
           ],
-          "antwoord": 0,
+          "antwoord": 1,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/gevaar.jpg",
@@ -241,14 +240,18 @@
           "bron": "RVV art. 19; WVW art. 5"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Verderop spelen kinderen met een bal op de stoep. Ze zijn nog niet bij de rijbaan. Wat doe je?",
+          "type": "multi",
+          "vraag": "Je rijdt 50 km/u. Verderop spelen kinderen met een bal op de stoep. Welke twee dingen doe je hier?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Snelheid minderen en remklaar zijn",
+            "Extra naar de stoep en tussen geparkeerde auto’s kijken",
+            "50 km/u blijven rijden omdat de kinderen op de stoep zijn",
+            "Langdurig claxonneren om de kinderen te waarschuwen"
           ],
-          "antwoord": 1,
+          "antwoord": [
+            0,
+            1
+          ],
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h3_02_kinderen_stoep.jpg",
@@ -264,14 +267,14 @@
           "bron": "RVV art. 19; Bijlage 1 RVV, bord J21"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 40 km/u. Vlak voor je staat een voetganger aan de rand van het zebrapad. Hij kijkt naar de overkant. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 40 km/u en nadert dit zebrapad waar een voetganger aanstalten maakt om over te steken. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Alleen gas loslaten en kijken of de voetganger echt een stap zet",
+            "Snel doorrijden zodat de voetganger na jou kan oversteken",
+            "Op tijd afremmen en stoppen om de voetganger voor te laten gaan"
           ],
-          "antwoord": 0,
+          "antwoord": 2,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h2_10_zebra_wachten.jpg",
@@ -324,12 +327,12 @@
       ],
       "vragen": [
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Vlak voor je steekt een fietser van rechts de weg over. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 50 km/u. Vlak voor je steekt een fietser van rechts de weg over. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Direct krachtig remmen om een aanrijding te voorkomen",
+            "Alleen gas loslaten, want de fietser is zo weer voorbij",
+            "Claxonneren en links langs de fietser heen rijden"
           ],
           "antwoord": 0,
           "beeld": {
@@ -342,14 +345,18 @@
           "bron": "RVV art. 19; WVW art. 5"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 50 km/u. Verderop fietst een fietser aan de rechterkant van de weg. Voor hem staat een auto stil aan de kant. Er komt een tegenligger aan. Wat doe je?",
+          "type": "multi",
+          "vraag": "Je rijdt 50 km/u achter een fietser. Voor de fietser staat een witte auto geparkeerd en er komt een tegenligger aan. Welke twee acties zijn juist?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Op tijd snelheid verminderen en achter de fietser blijven",
+            "Rekening houden met de kans dat de fietser plotseling naar links uitwijkt",
+            "De fietser nog snel inhalen vóór de geparkeerde auto",
+            "Kort claxonneren zodat de fietser achter de geparkeerde auto stopt"
           ],
-          "antwoord": 1,
+          "antwoord": [
+            0,
+            1
+          ],
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_10_fietser_hindernis.jpg",
@@ -360,14 +367,13 @@
           "bron": "RVV art. 19; WVW art. 5"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Aan beide kanten van de weg ligt een fietspad. Op het linker fietspad komt een fietser je tegemoet. Wat doe je?",
+          "type": "jn",
+          "vraag": "Je rijdt 50 km/u. Aan beide kanten ligt een vrijliggend fietspad en de rijbaan voor je is vrij. Is er hier een directe reden om te remmen?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Ja",
+            "Nee"
           ],
-          "antwoord": 2,
+          "antwoord": 1,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_11_fietspaden_beide.jpg",
@@ -421,14 +427,14 @@
       ],
       "vragen": [
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 40 km/u achter een auto. Plotseling gaan zijn remlichten aan. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 40 km/u achter deze blauwe auto. Plotseling gaan al zijn remlichten aan. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Eerst afwachten of de auto echt langzamer gaat rijden",
+            "Direct zelf remmen en voldoende afstand bewaren",
+            "Snel naar links uitwijken om hem in te halen"
           ],
-          "antwoord": 0,
+          "antwoord": 1,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_14_remlichten_vlakvoor.jpg",
@@ -439,14 +445,14 @@
           "bron": "RVV art. 19"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 50 km/u. Verderop heeft een geparkeerde auto zijn richtingaanwijzer naar links aan. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 50 km/u. Verderop heeft een geparkeerde auto zijn linker richtingaanwijzer aan. Wat is verstandig?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Direct vol remmen en helemaal tot stilstand komen",
+            "50 km/u blijven rijden, want een wegrijdende auto moet altijd wachten",
+            "Snelheid minderen en opletten of de bestuurder je wel heeft gezien"
           ],
-          "antwoord": 1,
+          "antwoord": 2,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_12_geparkeerd_knipper.jpg",
@@ -457,14 +463,13 @@
           "bron": "RVV art. 54; RVV art. 19"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. Je voorligger rijdt ongeveer even hard als jij, op ruime afstand. Zijn remlichten zijn uit. Wat doe je?",
+          "type": "jn",
+          "vraag": "Je rijdt 80 km/u buiten de bebouwde kom op ruime afstand achter een auto die even hard rijdt, zonder remlichten. Moet je hier je snelheid aanpassen?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Ja",
+            "Nee"
           ],
-          "antwoord": 2,
+          "antwoord": 1,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_15_buiten_voorligger_ruim.jpg",
@@ -520,14 +525,14 @@
       ],
       "vragen": [
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Verderop staat een lijnbus bij de halte. De buschauffeur zet zijn richtingaanwijzer naar links aan om weg te rijden. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Verderop zet een lijnbus bij de halte zijn richtingaanwijzer naar links aan. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Gas loslaten en afremmen om de bus de ruimte te geven weg te rijden",
+            "Nog snel langs de bus rijden voordat hij van de halte komt",
+            "Alleen naar links opschuiven terwijl je 50 km/u blijft rijden"
           ],
-          "antwoord": 1,
+          "antwoord": 0,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h2_11_bus_halte.jpg",
@@ -538,14 +543,14 @@
           "bron": "RVV art. 56 lid 1"
         },
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 40 km/u langs een bus die stilstaat bij de halte. Vlak voor je loopt een voetganger achter de bus vandaan de weg op. Wat doe je?",
+          "type": "mk",
+          "vraag": "Je rijdt 40 km/u langs een stilstaande bus bij de halte. Vlak voor je stapt een voetganger achter de bus vandaan de weg op. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Snel naar links uitwijken zonder je snelheid te verlagen",
+            "Direct stevig remmen om op tijd te stoppen",
+            "Claxonneren zodat de voetganger stil blijft staan"
           ],
-          "antwoord": 0,
+          "antwoord": 1,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_16_bus_voetganger.jpg",
@@ -609,14 +614,18 @@
       ],
       "vragen": [
         {
-          "type": "gevaar",
-          "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. Er hangt dichte mist en je kunt maar een klein stuk van de weg zien. Wat doe je?",
+          "type": "multi",
+          "vraag": "Je rijdt 80 km/u buiten de bebouwde kom en komt in dichte mist terecht. Welke twee dingen doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Je snelheid flink verlagen zodat je binnen je zicht kunt stoppen",
+            "Dimlicht (en bij zicht onder 50 m eventueel mistachterlicht) voeren",
+            "Groot licht aanzetten om verder door de mist te kunnen kijken",
+            "Dichter achter een voorligger gaan rijden om zijn achterlichten te volgen"
           ],
-          "antwoord": 1,
+          "antwoord": [
+            0,
+            1
+          ],
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
@@ -627,14 +636,14 @@
           "bron": "RVV art. 19"
         },
         {
-          "type": "gevaar",
-          "vraag": "Het is donker. Je rijdt 50 km/u binnen de bebouwde kom. Vlak voor je steekt een voetganger in donkere kleding de weg over. Wat doe je?",
+          "type": "mk",
+          "vraag": "Het is donker en je rijdt 50 km/u. Vlak voor je steekt een voetganger in donkere kleding de weg over. Wat doe je?",
           "opties": [
-            "Remmen",
-            "Gas loslaten",
-            "Niets doen"
+            "Alleen gas loslaten, want de voetganger loopt door",
+            "Even met groot licht knipperen en voorzichtig doorrijden",
+            "Direct krachtig remmen om een aanrijding te voorkomen"
           ],
-          "antwoord": 0,
+          "antwoord": 2,
           "beeld": {
             "type": "foto",
             "src": "img/theorie/sc/h11_18_nacht_voetganger.jpg",
