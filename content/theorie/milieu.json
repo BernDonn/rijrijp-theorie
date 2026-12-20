@@ -5,26 +5,55 @@
     {
       "titel": "Vooruitkijken en op tijd gas loslaten",
       "blokken": [
-        { "tekst": "De basis van zuinig rijden is **ver vooruitkijken**. Zie je dat je straks moet stoppen of langzamer moet rijden, bijvoorbeeld voor een rood verkeerslicht of een file, laat dan **op tijd het gas los**.\n\nJe laat de auto dan **in de versnelling uitrollen**. Zo verbruik je weinig of geen brandstof en hoef je minder te remmen. Rijd je juist door tot vlak voor het licht en rem je dan hard, dan verspil je de energie die je net hebt opgebouwd." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "lichten": [ { "kleur": "rood", "z": 32, "kant": "rechts" } ], "objecten": [ { "type": "auto", "x": "rijstrook", "z": 30, "remlicht": true, "kleur": "#457b9d" } ], "snelheid": 50, "alt": "Verderop een rood verkeerslicht met een wachtende auto" }, "onderschrift": "Verderop is het licht rood. Laat nu al het gas los en laat de auto uitrollen." },
-        { "tekst": "Uitrollen doe je **met de versnelling erin**. Ontkoppelen en in de vrijloop doorrollen is niet de zuinige manier: dan blijft de motor stationair brandstof gebruiken." },
-        { "regel": "Op het theorie-examen voor rijbewijs B moet je kennis en inzicht hebben in de invloed van je eigen rijgedrag op het milieu, en basiskennis van de voertuigonderdelen die belangrijk zijn voor veiligheid en milieu.", "bron": "Reglement rijbewijzen art. 62" },
-        { "tip": "Rollen is gratis: gas los en laat de auto het werk doen." }
+        {
+          "tekst": "De basis van zuinig rijden is **ver vooruitkijken**. Zie je dat je straks moet stoppen of langzamer moet rijden, bijvoorbeeld voor een rood verkeerslicht of een file, laat dan **op tijd het gas los**.\n\nJe laat de auto dan **in de versnelling uitrollen**. Zo verbruik je weinig of geen brandstof en hoef je minder te remmen. Rijd je juist door tot vlak voor het licht en rem je dan hard, dan verspil je de energie die je net hebt opgebouwd."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h8_01_rood_stopstreep.jpg",
+            "snelheid": 50,
+            "alt": "Verderop een rood verkeerslicht met een wachtende auto"
+          },
+          "onderschrift": "Verderop is het licht rood. Laat nu al het gas los en laat de auto uitrollen."
+        },
+        {
+          "tekst": "Uitrollen doe je **met de versnelling erin**. Ontkoppelen en in de vrijloop doorrollen is niet de zuinige manier: dan blijft de motor stationair brandstof gebruiken."
+        },
+        {
+          "regel": "Op het theorie-examen voor rijbewijs B moet je kennis en inzicht hebben in de invloed van je eigen rijgedrag op het milieu, en basiskennis van de voertuigonderdelen die belangrijk zijn voor veiligheid en milieu.",
+          "bron": "Reglement rijbewijzen art. 62"
+        },
+        {
+          "tip": "Rollen is gratis: gas los en laat de auto het werk doen."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je rijdt 50 km/u. Ver voor je springt het verkeerslicht op rood. Wat is het zuinigst?",
-          "opties": ["Ontkoppelen en in de vrijloop naar het licht rollen", "Doorrijden en vlak voor het licht flink remmen", "Nu gas loslaten en in de versnelling laten uitrollen"],
+          "opties": [
+            "Ontkoppelen en in de vrijloop naar het licht rollen",
+            "Doorrijden en vlak voor het licht flink remmen",
+            "Nu gas loslaten en in de versnelling laten uitrollen"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "binnen", "lichten": [ { "kleur": "rood", "z": 32, "kant": "rechts" } ], "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h8_01_rood_stopstreep.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt 50 km/u. Ver voor je springt het verkeerslicht op rood. Wat is het zuin"
+          },
           "uitleg": "Als je vroeg gas loslaat en in de versnelling uitrolt, verbruik je weinig of geen brandstof en hoef je minder te remmen. Laat en hard remmen verspilt energie.",
           "bron": "Algemene rijkennis"
         },
         {
           "type": "jn",
           "vraag": "Is laat en hard remmen voor een rood licht zuiniger dan vroeg gas loslaten?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
           "uitleg": "Wie laat remt, heeft eerst brandstof gebruikt om snelheid te maken en gooit die energie daarna weg met de remmen. Vroeg gas loslaten en uitrollen is zuiniger.",
           "bron": "Algemene rijkennis"
@@ -34,17 +63,43 @@
     {
       "titel": "Slim schakelen en de motor uit bij lang wachten",
       "blokken": [
-        { "tekst": "Een motor die hoge toeren maakt, gebruikt veel brandstof. **Schakel daarom vroeg op** en rijd in een **zo hoog mogelijke versnelling** bij een laag toerental. Lang in een lage versnelling blijven of elke versnelling 'uittrekken' tot hoge toeren kost juist extra brandstof." },
-        { "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "snelheid": 80, "alt": "Rustige weg buiten de bebouwde kom" }, "onderschrift": "Op een rustige weg rijd je in een hoge versnelling met een laag toerental." },
-        { "tekst": "Sta je **langere tijd stil**, bijvoorbeeld voor een open brug of in een file die helemaal stilstaat? **Zet dan de motor uit.** Een stationair draaiende motor verbruikt brandstof en stoot uitlaatgassen uit, terwijl je niet vooruitkomt." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "tegen": false, "objecten": [ { "type": "auto", "x": "rijstrook", "z": 9, "remlicht": true, "kleur": "#6d597a" }, { "type": "vrachtwagen", "x": "rijstrook", "z": 18 }, { "type": "auto", "x": "rijstrook", "z": 28, "kleur": "#2a9d8f" } ], "snelheid": 0, "alt": "Lange rij stilstaande auto's" }, "onderschrift": "Iedereen staat stil en het duurt minuten: zet de motor uit." },
-        { "tip": "Wachten met draaiende motor is rijden zonder te bewegen." }
+        {
+          "tekst": "Een motor die hoge toeren maakt, gebruikt veel brandstof. **Schakel daarom vroeg op** en rijd in een **zo hoog mogelijke versnelling** bij een laag toerental. Lang in een lage versnelling blijven of elke versnelling 'uittrekken' tot hoge toeren kost juist extra brandstof."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h12_02_buiten_rustig.jpg",
+            "snelheid": 80,
+            "alt": "Rustige weg buiten de bebouwde kom"
+          },
+          "onderschrift": "Op een rustige weg rijd je in een hoge versnelling met een laag toerental."
+        },
+        {
+          "tekst": "Sta je **langere tijd stil**, bijvoorbeeld voor een open brug of in een file die helemaal stilstaat? **Zet dan de motor uit.** Een stationair draaiende motor verbruikt brandstof en stoot uitlaatgassen uit, terwijl je niet vooruitkomt."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_09_kruispunt_vol.jpg",
+            "snelheid": 0,
+            "alt": "Lange rij stilstaande auto's"
+          },
+          "onderschrift": "Iedereen staat stil en het duurt minuten: zet de motor uit."
+        },
+        {
+          "tip": "Wachten met draaiende motor is rijden zonder te bewegen."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Welke manier van schakelen is het zuinigst?",
-          "opties": ["Vroeg opschakelen en in een zo hoog mogelijke versnelling rijden", "Elke versnelling doortrekken tot hoge toeren", "Zo lang mogelijk in de tweede versnelling blijven"],
+          "opties": [
+            "Vroeg opschakelen en in een zo hoog mogelijke versnelling rijden",
+            "Elke versnelling doortrekken tot hoge toeren",
+            "Zo lang mogelijk in de tweede versnelling blijven"
+          ],
           "antwoord": 0,
           "uitleg": "In een hoge versnelling bij een laag toerental verbruik je het minst. Hoge toeren in een lage versnelling kosten extra brandstof.",
           "bron": "Algemene rijkennis"
@@ -52,9 +107,17 @@
         {
           "type": "jn",
           "vraag": "Je staat in deze rij voor een open brug. Je verwacht een paar minuten te moeten wachten. Is het verstandig om de motor uit te zetten?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "tegen": false, "objecten": [ { "type": "auto", "x": "rijstrook", "z": 9, "remlicht": true, "kleur": "#e9c46a" }, { "type": "auto", "x": "rijstrook", "z": 17, "kleur": "#3a86ff" } ], "snelheid": 0 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_09_kruispunt_vol.jpg",
+            "snelheid": 0,
+            "alt": "Je staat in deze rij voor een open brug. Je verwacht een paar minuten te moeten "
+          },
           "uitleg": "Bij langer stilstaan is de motor uitzetten zuiniger en schoner. Een draaiende motor verbruikt brandstof zonder dat je vooruitkomt.",
           "bron": "Algemene rijkennis"
         }
@@ -63,18 +126,50 @@
     {
       "titel": "Banden, gewicht en luchtweerstand",
       "blokken": [
-        { "tekst": "Ook je auto zelf bepaalt hoeveel je verbruikt.\n\n- **Banden te zacht?** Dan rollen ze zwaarder. Je verbruikt meer brandstof en de wegligging en het remmen worden slechter. Houd de bandenspanning aan die de fabrikant van je auto voorschrijft. Die staat in een tabel in of op de auto.\n- **Onnodig gewicht?** Hoe zwaarder de auto, hoe meer energie het optrekken kost. Haal spullen die je niet nodig hebt uit de kofferbak.\n- **Dakkoffer of dakdrager?** Die vergroten de luchtweerstand, vooral bij hogere snelheid. Haal ze eraf als je ze niet gebruikt." },
-        { "regel": "De banden van een personenauto moeten de bandenspanning hebben die de voertuigfabrikant voorschrijft. De profieldiepte moet over de hele omtrek minstens **1,6 mm** zijn.", "bron": "Regeling voertuigen art. 5.2.27 lid 4 en 9" },
-        { "beeld": { "type": "symbolen", "items": [ { "code": "bandenspanning", "tekst": "Controlelampje bandenspanning: controleer je banden" } ] }, "onderschrift": "Brandt dit lampje, controleer dan zo snel mogelijk je bandenspanning." },
-        { "tekst": "Is je personenauto na 31 december 2017 in gebruik genomen? Dan mag het waarschuwingslampje van het controlesysteem voor de bandenspanning geen storing aangeven." },
-        { "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "snelheid": 120, "alt": "Snelweg met twee rijstroken" }, "onderschrift": "Hoe harder je rijdt, hoe meer een lege dakkoffer je kost aan luchtweerstand." },
-        { "tip": "Lege koffer op het dak = geld door het raam." }
+        {
+          "tekst": "Ook je auto zelf bepaalt hoeveel je verbruikt.\n\n- **Banden te zacht?** Dan rollen ze zwaarder. Je verbruikt meer brandstof en de wegligging en het remmen worden slechter. Houd de bandenspanning aan die de fabrikant van je auto voorschrijft. Die staat in een tabel in of op de auto.\n- **Onnodig gewicht?** Hoe zwaarder de auto, hoe meer energie het optrekken kost. Haal spullen die je niet nodig hebt uit de kofferbak.\n- **Dakkoffer of dakdrager?** Die vergroten de luchtweerstand, vooral bij hogere snelheid. Haal ze eraf als je ze niet gebruikt."
+        },
+        {
+          "regel": "De banden van een personenauto moeten de bandenspanning hebben die de voertuigfabrikant voorschrijft. De profieldiepte moet over de hele omtrek minstens **1,6 mm** zijn.",
+          "bron": "Regeling voertuigen art. 5.2.27 lid 4 en 9"
+        },
+        {
+          "beeld": {
+            "type": "symbolen",
+            "items": [
+              {
+                "code": "bandenspanning",
+                "tekst": "Controlelampje bandenspanning: controleer je banden"
+              }
+            ]
+          },
+          "onderschrift": "Brandt dit lampje, controleer dan zo snel mogelijk je bandenspanning."
+        },
+        {
+          "tekst": "Is je personenauto na 31 december 2017 in gebruik genomen? Dan mag het waarschuwingslampje van het controlesysteem voor de bandenspanning geen storing aangeven."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/autosnelweg.jpg",
+            "snelheid": 120,
+            "alt": "Snelweg met twee rijstroken"
+          },
+          "onderschrift": "Hoe harder je rijdt, hoe meer een lege dakkoffer je kost aan luchtweerstand."
+        },
+        {
+          "tip": "Lege koffer op het dak = geld door het raam."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Wat is een gevolg van een te lage bandenspanning?",
-          "opties": ["Je verbruikt minder brandstof", "Je verbruikt meer brandstof en de wegligging wordt slechter", "Je remweg wordt korter"],
+          "opties": [
+            "Je verbruikt minder brandstof",
+            "Je verbruikt meer brandstof en de wegligging wordt slechter",
+            "Je remweg wordt korter"
+          ],
           "antwoord": 1,
           "uitleg": "Zachte banden hebben meer rolweerstand. Daardoor verbruik je meer brandstof. Ook de wegligging en het remmen worden slechter. Houd de spanning aan die de fabrikant voorschrijft.",
           "bron": "Regeling voertuigen art. 5.2.27 lid 9"
@@ -82,7 +177,10 @@
         {
           "type": "jn",
           "vraag": "Je gaat de komende weken niet op vakantie. Je lege dakkoffer zit nog op de auto. Is het beter voor het milieu om hem eraf te halen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
           "uitleg": "Ook een lege dakkoffer vergroot de luchtweerstand, vooral bij hogere snelheden. Dat kost extra brandstof. Haal hem eraf als je hem niet gebruikt.",
           "bron": "Algemene rijkennis"
@@ -90,9 +188,21 @@
         {
           "type": "mk",
           "vraag": "Dit lampje gaat branden op je dashboard. Wat controleer je?",
-          "opties": ["Het oliepeil", "De bandenspanning", "De koelvloeistof"],
+          "opties": [
+            "Het oliepeil",
+            "De bandenspanning",
+            "De koelvloeistof"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "symbolen", "items": [ { "code": "bandenspanning", "tekst": "Welk lampje is dit?" } ] },
+          "beeld": {
+            "type": "symbolen",
+            "items": [
+              {
+                "code": "bandenspanning",
+                "tekst": "Welk lampje is dit?"
+              }
+            ]
+          },
           "uitleg": "Dit is het lampje van het controlesysteem voor de bandenspanning. Een of meer banden zijn te zacht. Breng ze op de spanning die de fabrikant voorschrijft.",
           "bron": "Regeling voertuigen art. 5.2.27 lid 9 en 10"
         }
@@ -101,13 +211,78 @@
     {
       "titel": "Afstand houden: de 2-secondenregel",
       "blokken": [
-        { "tekst": "Houd genoeg afstand tot je voorligger. Remt hij plotseling, dan heb je tijd om te reageren en te stoppen. Met meer afstand rijd je ook **rustiger en zuiniger**: je hoeft minder vaak te remmen en weer op te trekken.\n\nGebruik de **2-secondenregel**:\n1. Kies een vast punt langs de weg, zoals een lantaarnpaal.\n2. Je voorligger rijdt langs dat punt.\n3. Tel rustig: 'eenentwintig, tweeëntwintig'.\n4. Ben je bij het punt voordat je klaar bent met tellen? Dan zit je te dicht op je voorligger." },
-        { "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 30, "kleur": "#e76f51" } ], "snelheid": 80, "alt": "Auto voor je op een weg buiten de bebouwde kom" }, "onderschrift": "Tel vanaf het moment dat je voorligger een vast punt passeert." },
-        { "regel": "Je moet je auto altijd tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is.", "bron": "RVV art. 19" },
-        { "tekst": "In seconden tellen werkt bij elke snelheid. In meters wordt de afstand groter naarmate je harder rijdt. Reken je km/u om naar meter per seconde door te delen door 3,6. Bij **100 km/u** rijd je ongeveer 28 meter per seconde. In 2 seconden is dat zo'n **55 meter**." },
-        { "beeld": { "type": "plattegrond", "lengte": 80, "stroken": [ { "type": "berm" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "berm" } ], "lijnen": ["geen", "onderbroken", "geen"], "objecten": [ { "x": 10, "strook": 2, "label": "Jij", "kleur": "#e63946", "richting": "rechts" }, { "x": 65, "strook": 2, "richting": "rechts" } ], "maten": [ { "van": 10, "tot": 65, "tekst": "100 km/u: 2 seconden = ongeveer 55 m" } ] }, "onderschrift": "Bij 100 km/u is 2 seconden afstand ongeveer 55 meter." },
-        { "letop": "Zie je minder ver, bijvoorbeeld in mist of in het donker? Dan rijd je langzamer. Je moet altijd kunnen stoppen binnen de afstand die je kunt overzien." },
-        { "tip": "Eenentwintig, tweeëntwintig: pas dan ben je bij het punt van je voorligger." }
+        {
+          "tekst": "Houd genoeg afstand tot je voorligger. Remt hij plotseling, dan heb je tijd om te reageren en te stoppen. Met meer afstand rijd je ook **rustiger en zuiniger**: je hoeft minder vaak te remmen en weer op te trekken.\n\nGebruik de **2-secondenregel**:\n1. Kies een vast punt langs de weg, zoals een lantaarnpaal.\n2. Je voorligger rijdt langs dat punt.\n3. Tel rustig: 'eenentwintig, tweeëntwintig'.\n4. Ben je bij het punt voordat je klaar bent met tellen? Dan zit je te dicht op je voorligger."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h12_02_buiten_rustig.jpg",
+            "snelheid": 80,
+            "alt": "Auto voor je op een weg buiten de bebouwde kom"
+          },
+          "onderschrift": "Tel vanaf het moment dat je voorligger een vast punt passeert."
+        },
+        {
+          "regel": "Je moet je auto altijd tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is.",
+          "bron": "RVV art. 19"
+        },
+        {
+          "tekst": "In seconden tellen werkt bij elke snelheid. In meters wordt de afstand groter naarmate je harder rijdt. Reken je km/u om naar meter per seconde door te delen door 3,6. Bij **100 km/u** rijd je ongeveer 28 meter per seconde. In 2 seconden is dat zo'n **55 meter**."
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 80,
+            "stroken": [
+              {
+                "type": "berm"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "berm"
+              }
+            ],
+            "lijnen": [
+              "geen",
+              "onderbroken",
+              "geen"
+            ],
+            "objecten": [
+              {
+                "x": 10,
+                "strook": 2,
+                "label": "Jij",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              },
+              {
+                "x": 65,
+                "strook": 2,
+                "richting": "rechts"
+              }
+            ],
+            "maten": [
+              {
+                "van": 10,
+                "tot": 65,
+                "tekst": "100 km/u: 2 seconden = ongeveer 55 m"
+              }
+            ]
+          },
+          "onderschrift": "Bij 100 km/u is 2 seconden afstand ongeveer 55 meter."
+        },
+        {
+          "letop": "Zie je minder ver, bijvoorbeeld in mist of in het donker? Dan rijd je langzamer. Je moet altijd kunnen stoppen binnen de afstand die je kunt overzien."
+        },
+        {
+          "tip": "Eenentwintig, tweeëntwintig: pas dan ben je bij het punt van je voorligger."
+        }
       ],
       "vragen": [
         {
@@ -115,16 +290,30 @@
           "vraag": "Volgens de vuistregel houd je bij droog weer minstens ... seconden afstand tot je voorligger.",
           "antwoord": 2,
           "eenheid": "seconden",
-          "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 26, "kleur": "#264653" } ], "snelheid": 70 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_04_bord_f1.jpg",
+            "snelheid": 70,
+            "alt": "Volgens de vuistregel houd je bij droog weer minstens ... seconden afstand tot j"
+          },
           "uitleg": "Houd minstens 2 seconden afstand. Tel 'eenentwintig, tweeëntwintig' vanaf het moment dat je voorligger een vast punt passeert.",
           "bron": "Algemene rijkennis; RVV art. 19"
         },
         {
           "type": "mk",
           "vraag": "Je rijdt 100 km/u op de snelweg en houdt 2 seconden afstand. Hoeveel meter is dat ongeveer?",
-          "opties": ["Ongeveer 15 meter", "Ongeveer 55 meter", "Ongeveer 150 meter"],
+          "opties": [
+            "Ongeveer 15 meter",
+            "Ongeveer 55 meter",
+            "Ongeveer 150 meter"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "objecten": [ { "type": "auto", "x": "rijstrook", "z": 35, "kleur": "#8338ec" } ], "snelheid": 100 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/autosnelweg.jpg",
+            "snelheid": 100,
+            "alt": "Je rijdt 100 km/u op de snelweg en houdt 2 seconden afstand. Hoeveel meter is da"
+          },
           "uitleg": "100 km/u is ongeveer 28 meter per seconde (100 gedeeld door 3,6). In 2 seconden rijd je dus zo'n 55 meter.",
           "bron": "Algemene rijkennis"
         }
@@ -133,12 +322,84 @@
     {
       "titel": "Snelheid en remweg",
       "blokken": [
-        { "tekst": "De **remweg** is de afstand die je aflegt vanaf het moment dat je remt tot je stilstaat. Die afstand groeit veel sneller dan je snelheid: hij groeit met het **kwadraat** van de snelheid.\n\n- 2 keer zo snel = 2 × 2 = **4 keer** zo lange remweg\n- 3 keer zo snel = 3 × 3 = **9 keer** zo lange remweg\n\nDaar komt nog bij dat je eerst moet zien dat er gevaar is en je voet naar de rem moet brengen. In die tijd rijd je nog gewoon door." },
-        { "beeld": { "type": "plattegrond", "lengte": 80, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "stoep" } ], "lijnen": ["geen", "onderbroken", "geen"], "objecten": [ { "x": 4, "strook": 1, "label": "50", "richting": "rechts", "kleur": "#2a9d8f" }, { "x": 4, "strook": 2, "label": "100", "richting": "rechts", "kleur": "#e63946" } ], "maten": [ { "van": 6, "tot": 21, "tekst": "remweg 1×", "strook": 1 }, { "van": 6, "tot": 66, "tekst": "remweg 4×", "strook": 2 } ] }, "onderschrift": "Twee keer zo snel (100 in plaats van 50 km/u): vier keer zo lange remweg." },
-        { "regel": "Je moet je auto altijd tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is. Pas je snelheid daarop aan.", "bron": "RVV art. 19" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 12, "kleur": "#6c757d" }, { "type": "bal", "x": 0.5, "z": 18 } ], "snelheid": 50, "alt": "Een bal rolt tussen geparkeerde auto's de weg op" }, "onderschrift": "Een bal rolt de weg op. Hoe lager je snelheid, hoe korter je remweg." },
-        { "letop": "Een beetje harder rijden maakt je remweg veel langer. Rustig rijden is daarom niet alleen zuiniger, maar ook veel veiliger." },
-        { "tip": "Dubbel zo snel, vier keer zo ver remmen." }
+        {
+          "tekst": "De **remweg** is de afstand die je aflegt vanaf het moment dat je remt tot je stilstaat. Die afstand groeit veel sneller dan je snelheid: hij groeit met het **kwadraat** van de snelheid.\n\n- 2 keer zo snel = 2 × 2 = **4 keer** zo lange remweg\n- 3 keer zo snel = 3 × 3 = **9 keer** zo lange remweg\n\nDaar komt nog bij dat je eerst moet zien dat er gevaar is en je voet naar de rem moet brengen. In die tijd rijd je nog gewoon door."
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 80,
+            "stroken": [
+              {
+                "type": "stoep"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "stoep"
+              }
+            ],
+            "lijnen": [
+              "geen",
+              "onderbroken",
+              "geen"
+            ],
+            "objecten": [
+              {
+                "x": 4,
+                "strook": 1,
+                "label": "50",
+                "richting": "rechts",
+                "kleur": "#2a9d8f"
+              },
+              {
+                "x": 4,
+                "strook": 2,
+                "label": "100",
+                "richting": "rechts",
+                "kleur": "#e63946"
+              }
+            ],
+            "maten": [
+              {
+                "van": 6,
+                "tot": 21,
+                "tekst": "remweg 1×",
+                "strook": 1
+              },
+              {
+                "van": 6,
+                "tot": 66,
+                "tekst": "remweg 4×",
+                "strook": 2
+              }
+            ]
+          },
+          "onderschrift": "Twee keer zo snel (100 in plaats van 50 km/u): vier keer zo lange remweg."
+        },
+        {
+          "regel": "Je moet je auto altijd tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is. Pas je snelheid daarop aan.",
+          "bron": "RVV art. 19"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/gevaar.jpg",
+            "snelheid": 50,
+            "alt": "Een bal rolt tussen geparkeerde auto's de weg op"
+          },
+          "onderschrift": "Een bal rolt de weg op. Hoe lager je snelheid, hoe korter je remweg."
+        },
+        {
+          "letop": "Een beetje harder rijden maakt je remweg veel langer. Rustig rijden is daarom niet alleen zuiniger, maar ook veel veiliger."
+        },
+        {
+          "tip": "Dubbel zo snel, vier keer zo ver remmen."
+        }
       ],
       "vragen": [
         {
@@ -152,7 +413,11 @@
         {
           "type": "mk",
           "vraag": "Je rijdt niet 30 maar 90 km/u. Hoe verandert je remweg, als de omstandigheden verder gelijk blijven?",
-          "opties": ["Hij wordt 9 keer zo lang", "Hij wordt 3 keer zo lang", "Hij wordt 6 keer zo lang"],
+          "opties": [
+            "Hij wordt 9 keer zo lang",
+            "Hij wordt 3 keer zo lang",
+            "Hij wordt 6 keer zo lang"
+          ],
           "antwoord": 0,
           "uitleg": "90 km/u is 3 keer zo snel als 30 km/u. De remweg groeit met het kwadraat: 3 × 3 = 9 keer zo lang.",
           "bron": "Algemene rijkennis"
@@ -162,40 +427,116 @@
     {
       "titel": "Geluid en milieuzones",
       "blokken": [
-        { "tekst": "Lawaai is ook een vorm van milieuvervuiling. Met je auto mag je **geen onnodig geluid** maken. Denk aan de motor zonder reden laten brullen bij een verkeerslicht." },
-        { "regel": "Bestuurders van een motorvoertuig, bromfietsers en snorfietsers mogen met hun voertuig geen onnodig geluid veroorzaken.", "bron": "RVV art. 57" },
-        { "tekst": "Veel steden hebben een **milieuzone**. Die herken je aan bord **C22e** met een onderbord. Een milieuzone met dit bord geldt voor personenauto's, bedrijfsauto's, vrachtauto's en autobussen **met een dieselmotor**. Op het onderbord staat welke emissieklassen er nog in mogen. Voor dieselpersonenauto's is dat bijvoorbeeld emissieklasse 4 tot en met 6, of 5 en 6.\n\nRijd je in een auto die **niet op diesel** rijdt, zoals een benzineauto, dan geldt de milieuzone niet voor jou." },
-        { "beeld": { "type": "borden", "items": [ { "code": "C22e", "tekst": "Gesloten vanwege emissie-eisen (milieuzone of nul-emissiezone)" } ] }, "onderschrift": "Bord C22e: het onderbord vertelt voor welke voertuigen de zone geldt." },
-        { "regel": "Een milieuzone met bord C22e geldt voor personenauto's, bedrijfsauto's, vrachtauto's en autobussen met een dieselmotor. Voertuigen die **40 jaar of ouder** zijn (gerekend vanaf de eerste toelating), zijn uitgezonderd.", "bron": "RVV art. 86d lid 1 en 3; Bijlage 1 RVV, bord C22e" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "C22e", "z": 11, "onder": "milieuzone", "groot": true } ], "snelheid": 30, "alt": "Bord milieuzone aan de rechterkant van de weg" }, "onderschrift": "Hier begint een milieuzone." },
-        { "tekst": "Hetzelfde bord C22e wordt ook gebruikt voor een **nul-emissiezone**. Die geldt alleen voor bedrijfsauto's en vrachtauto's die niet emissieloos zijn, niet voor gewone personenauto's. Het einde van een milieuzone of nul-emissiezone wordt aangegeven met bord C22f." },
-        { "letop": "Let op het onderbord! Bord C22e zelf zegt alleen dat er emissie-eisen gelden. Het onderbord vertelt of het om een milieuzone of een nul-emissiezone gaat en welke voertuigen er nog in mogen." }
+        {
+          "tekst": "Lawaai is ook een vorm van milieuvervuiling. Met je auto mag je **geen onnodig geluid** maken. Denk aan de motor zonder reden laten brullen bij een verkeerslicht."
+        },
+        {
+          "regel": "Bestuurders van een motorvoertuig, bromfietsers en snorfietsers mogen met hun voertuig geen onnodig geluid veroorzaken.",
+          "bron": "RVV art. 57"
+        },
+        {
+          "tekst": "Veel steden hebben een **milieuzone**. Die herken je aan bord **C22e** met een onderbord. Een milieuzone met dit bord geldt voor personenauto's, bedrijfsauto's, vrachtauto's en autobussen **met een dieselmotor**. Op het onderbord staat welke emissieklassen er nog in mogen. Voor dieselpersonenauto's is dat bijvoorbeeld emissieklasse 4 tot en met 6, of 5 en 6.\n\nRijd je in een auto die **niet op diesel** rijdt, zoals een benzineauto, dan geldt de milieuzone niet voor jou."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "C22e",
+                "tekst": "Gesloten vanwege emissie-eisen (milieuzone of nul-emissiezone)"
+              }
+            ]
+          },
+          "onderschrift": "Bord C22e: het onderbord vertelt voor welke voertuigen de zone geldt."
+        },
+        {
+          "regel": "Een milieuzone met bord C22e geldt voor personenauto's, bedrijfsauto's, vrachtauto's en autobussen met een dieselmotor. Voertuigen die **40 jaar of ouder** zijn (gerekend vanaf de eerste toelating), zijn uitgezonderd.",
+          "bron": "RVV art. 86d lid 1 en 3; Bijlage 1 RVV, bord C22e"
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "borden": [
+              {
+                "code": "C22e",
+                "z": 11,
+                "onder": "milieuzone",
+                "groot": true
+              }
+            ],
+            "snelheid": 30,
+            "alt": "Bord milieuzone aan de rechterkant van de weg"
+          },
+          "onderschrift": "Hier begint een milieuzone."
+        },
+        {
+          "tekst": "Hetzelfde bord C22e wordt ook gebruikt voor een **nul-emissiezone**. Die geldt alleen voor bedrijfsauto's en vrachtauto's die niet emissieloos zijn, niet voor gewone personenauto's. Het einde van een milieuzone of nul-emissiezone wordt aangegeven met bord C22f."
+        },
+        {
+          "letop": "Let op het onderbord! Bord C22e zelf zegt alleen dat er emissie-eisen gelden. Het onderbord vertelt of het om een milieuzone of een nul-emissiezone gaat en welke voertuigen er nog in mogen."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je staat stil voor een rood verkeerslicht. Je laat je motor een paar keer flink brullen. Overtreed je daarmee een verkeersregel?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 14, "stopstreep": true }, "licht": "rood", "snelheid": 0 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h8_01_rood_stopstreep.jpg",
+            "snelheid": 0,
+            "alt": "Je staat stil voor een rood verkeerslicht. Je laat je motor een paar keer flink "
+          },
           "uitleg": "Met een motorvoertuig mag je geen onnodig geluid maken. De motor zonder reden laten brullen is onnodig geluid.",
           "bron": "RVV art. 57"
         },
         {
           "type": "mk",
           "vraag": "Je nadert dit bord van een milieuzone voor personenauto's. Voor welke personenauto's geldt deze zone?",
-          "opties": ["Voor personenauto's met een dieselmotor", "Voor alle personenauto's", "Alleen voor elektrische personenauto's"],
+          "opties": [
+            "Voor personenauto's met een dieselmotor",
+            "Voor alle personenauto's",
+            "Alleen voor elektrische personenauto's"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "C22e", "z": 10, "onder": "milieuzone", "groot": true } ], "snelheid": 30 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "borden": [
+              {
+                "code": "C22e",
+                "z": 10,
+                "onder": "milieuzone",
+                "groot": true
+              }
+            ],
+            "snelheid": 30
+          },
           "uitleg": "Een milieuzone met bord C22e geldt voor personenauto's, bedrijfsauto's, vrachtauto's en autobussen met een dieselmotor. Het onderbord geeft aan welke emissieklassen er nog in mogen.",
           "bron": "RVV art. 86d lid 1; Bijlage 1 RVV, bord C22e"
         },
         {
           "type": "jn",
           "vraag": "Je rijdt in een dieselauto die 42 jaar geleden voor het eerst is toegelaten. Geldt de milieuzone voor diesels voor jouw auto?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "borden", "items": [ { "code": "C22e", "tekst": "Milieuzone" } ] },
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "C22e",
+                "tekst": "Milieuzone"
+              }
+            ]
+          },
           "uitleg": "Voertuigen met een datum van eerste toelating van 40 jaar of ouder zijn uitgezonderd van de milieuzone. Deze oldtimer mag er dus in.",
           "bron": "RVV art. 86d lid 3"
         }

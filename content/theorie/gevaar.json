@@ -5,29 +5,66 @@
     {
       "titel": "Zo kijk je: ver vooruit, opzij en in je spiegels",
       "blokken": [
-        { "tekst": "Gevaar herkennen begint met **goed kijken**. Veel beginners kijken alleen naar de weg vlak voor de auto. Dan zie je gevaar pas laat en moet je hard remmen.\n\nKijk daarom steeds in deze volgorde rond:\n1. **Ver vooruit**: wat gebeurt er verderop? Denk aan remlichten, een bus bij een halte, spelende kinderen of een bocht.\n2. **Dichtbij**: is de weg vlak voor je vrij?\n3. **Opzij**: de stoep, het fietspad, geparkeerde auto's, uitritten en zijwegen. Daar komt gevaar vaak vandaan.\n4. **Spiegels**: wie rijdt er achter of naast je? Kijk vooral in je spiegels voordat je afremt, afslaat of opzij gaat.\n\nBlijf je ogen bewegen. Staar niet naar één punt." },
-        { "regel": "Je moet je auto altijd tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is. Zie je minder ver, dan rijd je dus langzamer.", "bron": "RVV art. 19" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 11, "kleur": "#8d99ae" }, { "type": "auto", "x": "parkeerstrook", "z": 20, "kleur": "#e9c46a" }, { "type": "kind", "x": "stoep", "z": 33, "richting": "links" }, { "type": "kind", "x": 5.8, "z": 35, "richting": "rechts" }, { "type": "bal", "x": 4.6, "z": 34 }, { "type": "voetganger", "x": "stoep-links", "z": 18 }, { "type": "auto", "x": "tegen", "z": 42, "richting": "tegen", "kleur": "#2a9d8f" } ], "spiegelAuto": true, "snelheid": 40, "alt": "Woonstraat met geparkeerde auto's, verderop spelende kinderen en een auto in de binnenspiegel" }, "onderschrift": "Ver vooruit spelen kinderen. Opzij staan geparkeerde auto's. In je binnenspiegel zie je een auto achter je." },
-        { "tekst": "Waarom is ver kijken zo belangrijk? Bij 50 km/u rijd je bijna 14 meter per seconde. Hoe eerder je een gevaar ziet, hoe meer tijd je hebt. Dan is gas loslaten vaak genoeg en hoef je niet hard te remmen.\n\nHoud ook genoeg afstand tot je voorligger. Een vuistregel is: bij droog weer minstens **2 seconden** afstand." },
-        { "letop": "Kijk op het examen eerst snel over de hele foto: ver weg, de zijkanten, de binnenspiegel en de snelheid op het dashboard. Kies pas daarna je antwoord. Het gevaar staat vaak klein in beeld, bijvoorbeeld een kind tussen geparkeerde auto's." },
-        { "tip": "Kijk ver vooruit: wat je vroeg ziet, hoef je laat niet hard af te remmen." }
+        {
+          "tekst": "Gevaar herkennen begint met **goed kijken**. Veel beginners kijken alleen naar de weg vlak voor de auto. Dan zie je gevaar pas laat en moet je hard remmen.\n\nKijk daarom steeds in deze volgorde rond:\n1. **Ver vooruit**: wat gebeurt er verderop? Denk aan remlichten, een bus bij een halte, spelende kinderen of een bocht.\n2. **Dichtbij**: is de weg vlak voor je vrij?\n3. **Opzij**: de stoep, het fietspad, geparkeerde auto's, uitritten en zijwegen. Daar komt gevaar vaak vandaan.\n4. **Spiegels**: wie rijdt er achter of naast je? Kijk vooral in je spiegels voordat je afremt, afslaat of opzij gaat.\n\nBlijf je ogen bewegen. Staar niet naar één punt."
+        },
+        {
+          "regel": "Je moet je auto altijd tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is. Zie je minder ver, dan rijd je dus langzamer.",
+          "bron": "RVV art. 19"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h11_01_spiegel_kinderen.jpg",
+            "snelheid": 40,
+            "alt": "Woonstraat met geparkeerde auto's, verderop spelende kinderen en een auto in de binnenspiegel"
+          },
+          "onderschrift": "Ver vooruit spelen kinderen. Opzij staan geparkeerde auto's. In je binnenspiegel zie je een auto achter je."
+        },
+        {
+          "tekst": "Waarom is ver kijken zo belangrijk? Bij 50 km/u rijd je bijna 14 meter per seconde. Hoe eerder je een gevaar ziet, hoe meer tijd je hebt. Dan is gas loslaten vaak genoeg en hoef je niet hard te remmen.\n\nHoud ook genoeg afstand tot je voorligger. Een vuistregel is: bij droog weer minstens **2 seconden** afstand."
+        },
+        {
+          "letop": "Kijk op het examen eerst snel over de hele foto: ver weg, de zijkanten, de binnenspiegel en de snelheid op het dashboard. Kies pas daarna je antwoord. Het gevaar staat vaak klein in beeld, bijvoorbeeld een kind tussen geparkeerde auto's."
+        },
+        {
+          "tip": "Kijk ver vooruit: wat je vroeg ziet, hoef je laat niet hard af te remmen."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je ziet verderop kinderen spelen en je wilt rustig afremmen. Waarom kijk je eerst even in je binnenspiegel?",
-          "opties": ["Om te zien of je remlichten werken", "Om te weten of er iemand dicht achter je rijdt", "Dat is niet nodig, wat achter je gebeurt is niet jouw zorg"],
+          "opties": [
+            "Om te zien of je remlichten werken",
+            "Om te weten of er iemand dicht achter je rijdt",
+            "Dat is niet nodig, wat achter je gebeurt is niet jouw zorg"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 14, "kleur": "#6d597a" }, { "type": "kind", "x": "stoep", "z": 34, "richting": "links" }, { "type": "kind", "x": 5.9, "z": 36 } ], "spiegelAuto": true, "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h11_01_spiegel_kinderen.jpg",
+            "snelheid": 50,
+            "alt": "Je ziet verderop kinderen spelen en je wilt rustig afremmen. Waarom kijk je eers"
+          },
           "uitleg": "Rijdt er iemand dicht achter je, dan rem je extra vroeg en rustig. Zo kan hij ook op tijd stoppen. Is het gevaar dichtbij en acuut, dan rem je wel meteen: een botsing voor je voorkomen gaat voor.",
           "bron": "WVW art. 5; RVV art. 19"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 100 km/u op de rechterrijstrook van een autosnelweg. Links haalt een auto je rustig in. Ver voor je rijdt een auto ongeveer even hard als jij. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "rijstrook": 1, "objecten": [ { "type": "auto", "x": "links", "z": 16, "kleur": "#3a86ff" }, { "type": "auto", "x": "rijstrook", "z": 45, "kleur": "#e9c46a" } ], "snelheid": 100 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_06_snelweg_g1.jpg",
+            "snelheid": 100,
+            "alt": "Je rijdt 100 km/u op de rechterrijstrook van een autosnelweg. Links haalt een au"
+          },
           "uitleg": "De auto links blijft op zijn eigen rijstrook en de auto voor je rijdt even hard op ruime afstand. Er is geen gevaar en je snelheid past bij de situatie. Je hoeft dus niets te doen.",
           "bron": "RVV art. 19"
         }
@@ -36,38 +73,134 @@
     {
       "titel": "Remmen, gas loslaten of niets doen?",
       "blokken": [
-        { "tekst": "Bij een vraag over gevaarherkenning kies je uit drie antwoorden. Stel jezelf twee vragen: **Is er gevaar?** En: **hoe dichtbij is het?**\n\n- **Remmen**: het gevaar is dichtbij en acuut. Iemand staat al op jouw weg of komt er nu op, of je voorligger remt vlak voor je. Gas loslaten is dan te weinig. Je moet nu remmen om een botsing te voorkomen of om te stoppen.\n- **Gas loslaten**: er is een mogelijk gevaar verderop, of je rijdt te hard voor de situatie. Je hoeft nog niet te remmen. Maar als je snelheid alvast zakt, win je tijd en ruimte.\n- **Niets doen**: er is geen gevaar en je rijdt al met een passende snelheid. Je rijdt gewoon door." },
-        { "regel": "Het is verboden je zo te gedragen dat er gevaar op de weg ontstaat of kan ontstaan, of dat het verkeer wordt gehinderd. Onnodig remmen kan ook gevaar of hinder geven voor wie achter je rijdt.", "bron": "WVW art. 5" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "objecten": [ { "type": "voetganger", "x": 0.6, "z": 10, "richting": "links" } ], "snelheid": 50, "alt": "Voetganger loopt vlak voor de auto de weg op" }, "onderschrift": "Remmen: een voetganger loopt vlak voor je de weg op. Het gevaar is dichtbij en acuut." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "objecten": [ { "type": "voetganger", "x": 2.2, "z": 34, "richting": "links" } ], "snelheid": 50, "alt": "Voetganger verderop aan de rand van de stoep" }, "onderschrift": "Gas loslaten: verderop staat een voetganger aan de rand van de stoep. Misschien wil hij oversteken." },
-        { "tip": "Dichtbij en nu? Remmen. Verderop en misschien? Gas los. Niks aan de hand? Rijden zo." },
-        { "letop": "Kies **remmen** alleen als je echt nú moet ingrijpen. Is het gevaar nog ver weg, dan is gas loslaten genoeg. Kijk ook naar de snelheid op het dashboard: rijd je te hard voor wat je ziet, dan laat je gas los, ook als er nog niemand de weg op komt." }
+        {
+          "tekst": "Bij een vraag over gevaarherkenning kies je uit drie antwoorden. Stel jezelf twee vragen: **Is er gevaar?** En: **hoe dichtbij is het?**\n\n- **Remmen**: het gevaar is dichtbij en acuut. Iemand staat al op jouw weg of komt er nu op, of je voorligger remt vlak voor je. Gas loslaten is dan te weinig. Je moet nu remmen om een botsing te voorkomen of om te stoppen.\n- **Gas loslaten**: er is een mogelijk gevaar verderop, of je rijdt te hard voor de situatie. Je hoeft nog niet te remmen. Maar als je snelheid alvast zakt, win je tijd en ruimte.\n- **Niets doen**: er is geen gevaar en je rijdt al met een passende snelheid. Je rijdt gewoon door."
+        },
+        {
+          "regel": "Het is verboden je zo te gedragen dat er gevaar op de weg ontstaat of kan ontstaan, of dat het verkeer wordt gehinderd. Onnodig remmen kan ook gevaar of hinder geven voor wie achter je rijdt.",
+          "bron": "WVW art. 5"
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "objecten": [
+              {
+                "type": "voetganger",
+                "x": 0.6,
+                "z": 10,
+                "richting": "links"
+              }
+            ],
+            "snelheid": 50,
+            "alt": "Voetganger loopt vlak voor de auto de weg op"
+          },
+          "onderschrift": "Remmen: een voetganger loopt vlak voor je de weg op. Het gevaar is dichtbij en acuut."
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "objecten": [
+              {
+                "type": "voetganger",
+                "x": 2.2,
+                "z": 34,
+                "richting": "links"
+              }
+            ],
+            "snelheid": 50,
+            "alt": "Voetganger verderop aan de rand van de stoep"
+          },
+          "onderschrift": "Gas loslaten: verderop staat een voetganger aan de rand van de stoep. Misschien wil hij oversteken."
+        },
+        {
+          "tip": "Dichtbij en nu? Remmen. Verderop en misschien? Gas los. Niks aan de hand? Rijden zo."
+        },
+        {
+          "letop": "Kies **remmen** alleen als je echt nú moet ingrijpen. Is het gevaar nog ver weg, dan is gas loslaten genoeg. Kijk ook naar de snelheid op het dashboard: rijd je te hard voor wat je ziet, dan laat je gas los, ook als er nog niemand de weg op komt."
+        }
       ],
       "vragen": [
         {
           "type": "gevaar",
           "vraag": "Je rijdt 50 km/u door een straat binnen de bebouwde kom. Plotseling loopt er vlak voor je een hond de weg op. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "objecten": [ { "type": "hond", "x": 0.4, "z": 9, "richting": "links" }, { "type": "auto", "x": "tegen", "z": 38, "richting": "tegen", "kleur": "#8d99ae" } ], "snelheid": 50 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "objecten": [
+              {
+                "type": "hond",
+                "x": 0.4,
+                "z": 9,
+                "richting": "links"
+              },
+              {
+                "type": "auto",
+                "x": "tegen",
+                "z": 38,
+                "richting": "tegen",
+                "kleur": "#8d99ae"
+              }
+            ],
+            "snelheid": 50
+          },
           "uitleg": "De hond is al op jouw weg en heel dichtbij. Gas loslaten is te weinig: je moet nu remmen om een aanrijding te voorkomen.",
           "bron": "RVV art. 19; WVW art. 5"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. Je ziet dit bord en verderop staan pionnen aan de rand van jouw rijstrook. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "borden": [ { "code": "J16", "z": 13, "kant": "rechts" } ], "objecten": [ { "type": "pion", "x": 1.2, "z": 36 }, { "type": "pion", "x": 1.0, "z": 40 }, { "type": "pion", "x": 0.8, "z": 44 } ], "snelheid": 80 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_09_werk_strepen.jpg",
+            "snelheid": 80,
+            "alt": "Je rijdt 80 km/u buiten de bebouwde kom. Je ziet dit bord en verderop staan pion"
+          },
           "uitleg": "Bord J16 waarschuwt voor werk in uitvoering. Het werk is nog verderop, dus er is een mogelijk gevaar. Door gas los te laten pas je op tijd je snelheid aan zonder hard te hoeven remmen.",
           "bron": "Bijlage 1 RVV, bord J16; RVV art. 19"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 80 km/u op een rechte weg buiten de bebouwde kom. Er komt een tegenligger aan op zijn eigen weghelft. Op het fietspad rijdt een fietser in jouw richting. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "buiten", "fietspad": "rechts", "objecten": [ { "type": "fietser", "x": "fietspad", "z": 18 }, { "type": "auto", "x": "tegen", "z": 38, "richting": "tegen", "kleur": "#e76f51" } ], "snelheid": 80 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "buiten",
+            "fietspad": "rechts",
+            "objecten": [
+              {
+                "type": "fietser",
+                "x": "fietspad",
+                "z": 18
+              },
+              {
+                "type": "auto",
+                "x": "tegen",
+                "z": 38,
+                "richting": "tegen",
+                "kleur": "#e76f51"
+              }
+            ],
+            "snelheid": 80
+          },
           "uitleg": "De tegenligger blijft op zijn eigen weghelft en de fietser rijdt op een apart fietspad. Er is geen gevaar en je snelheid past bij deze weg. Je hoeft niets te doen.",
           "bron": "RVV art. 19"
         }
@@ -76,39 +209,119 @@
     {
       "titel": "Kinderen en voetgangers",
       "blokken": [
-        { "tekst": "Kinderen zijn klein en doen vaak iets onverwachts. Ze schatten het verkeer slecht in en rennen soms zomaar de straat op, bijvoorbeeld achter een bal aan. Tussen geparkeerde auto's zie je ze vaak pas heel laat.\n\nLet extra op bij:\n- scholen, speelplaatsen en woonwijken\n- een bal, een step of een fietsje op de stoep\n- kinderen die met elkaar spelen en niet op het verkeer letten\n- voetgangers die bij de rand van de stoep staan en naar de overkant kijken" },
-        { "beeld": { "type": "borden", "items": [ { "code": "J21", "tekst": "Waarschuwing: kinderen" }, { "code": "J22", "tekst": "Waarschuwing: voetgangersoversteekplaats" }, { "code": "L2", "tekst": "Voetgangersoversteekplaats (zebrapad)" }, { "code": "G5", "tekst": "Erf: niet harder dan 15 km/u" } ] }, "onderschrift": "Deze borden vertellen je: hier kun je kinderen of voetgangers verwachten." },
-        { "regel": "Voetgangers die op een zebrapad oversteken of duidelijk op het punt staan dat te doen, laat je voorgaan. Vlak voor of op een zebrapad mag je niet inhalen.", "bron": "RVV art. 49 lid 2; RVV art. 12" },
-        { "regel": "In een erf mogen voetgangers de hele breedte van de weg gebruiken. Je rijdt daar niet harder dan 15 km/u.", "bron": "RVV art. 44 en 45; Bijlage 1 RVV, bord G5" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "borden": [ { "code": "J21", "z": 12, "kant": "rechts" } ], "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 18, "kleur": "#8d99ae" }, { "type": "kind", "x": "stoep", "z": 30, "richting": "links" }, { "type": "kind", "x": 5.8, "z": 32 }, { "type": "bal", "x": 4.4, "z": 31 } ], "snelheid": 30, "alt": "Bord kinderen en spelende kinderen op de stoep" }, "onderschrift": "Bord J21 en spelende kinderen met een bal: houd je snelheid laag en wees klaar om te remmen." },
-        { "tip": "Een bal komt nooit alleen: na de bal komt het kind." },
-        { "letop": "Staat een voetganger bij een zebrapad en kijkt hij naar de overkant? Dan wil hij oversteken. Je moet hem voor laten gaan. Is het zebrapad dichtbij, dan is het antwoord dus **remmen**." }
+        {
+          "tekst": "Kinderen zijn klein en doen vaak iets onverwachts. Ze schatten het verkeer slecht in en rennen soms zomaar de straat op, bijvoorbeeld achter een bal aan. Tussen geparkeerde auto's zie je ze vaak pas heel laat.\n\nLet extra op bij:\n- scholen, speelplaatsen en woonwijken\n- een bal, een step of een fietsje op de stoep\n- kinderen die met elkaar spelen en niet op het verkeer letten\n- voetgangers die bij de rand van de stoep staan en naar de overkant kijken"
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "J21",
+                "tekst": "Waarschuwing: kinderen"
+              },
+              {
+                "code": "J22",
+                "tekst": "Waarschuwing: voetgangersoversteekplaats"
+              },
+              {
+                "code": "L2",
+                "tekst": "Voetgangersoversteekplaats (zebrapad)"
+              },
+              {
+                "code": "G5",
+                "tekst": "Erf: niet harder dan 15 km/u"
+              }
+            ]
+          },
+          "onderschrift": "Deze borden vertellen je: hier kun je kinderen of voetgangers verwachten."
+        },
+        {
+          "regel": "Voetgangers die op een zebrapad oversteken of duidelijk op het punt staan dat te doen, laat je voorgaan. Vlak voor of op een zebrapad mag je niet inhalen.",
+          "bron": "RVV art. 49 lid 2; RVV art. 12"
+        },
+        {
+          "regel": "In een erf mogen voetgangers de hele breedte van de weg gebruiken. Je rijdt daar niet harder dan 15 km/u.",
+          "bron": "RVV art. 44 en 45; Bijlage 1 RVV, bord G5"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_02_kinderen_stoep.jpg",
+            "snelheid": 30,
+            "borden": [
+              {
+                "code": "J21"
+              }
+            ],
+            "alt": "Bord kinderen en spelende kinderen op de stoep"
+          },
+          "onderschrift": "Bord J21 en spelende kinderen met een bal: houd je snelheid laag en wees klaar om te remmen."
+        },
+        {
+          "tip": "Een bal komt nooit alleen: na de bal komt het kind."
+        },
+        {
+          "letop": "Staat een voetganger bij een zebrapad en kijkt hij naar de overkant? Dan wil hij oversteken. Je moet hem voor laten gaan. Is het zebrapad dichtbij, dan is het antwoord dus **remmen**."
+        }
       ],
       "vragen": [
         {
           "type": "gevaar",
           "vraag": "Je rijdt 40 km/u door een woonstraat. Vlak voor je rolt een bal de weg op en een kind komt tussen de geparkeerde auto's vandaan. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 8, "kleur": "#e9c46a" }, { "type": "auto", "x": "parkeerstrook", "z": 16, "kleur": "#264653" }, { "type": "kind", "x": 1.4, "z": 12, "richting": "links" }, { "type": "bal", "x": 0, "z": 11 } ], "snelheid": 40 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/gevaar.jpg",
+            "snelheid": 40,
+            "alt": "Je rijdt 40 km/u door een woonstraat. Vlak voor je rolt een bal de weg op en een"
+          },
           "uitleg": "Het kind en de bal zijn al op of vlak bij jouw weg, heel dichtbij. Je moet nu remmen om een aanrijding te voorkomen.",
           "bron": "RVV art. 19; WVW art. 5"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Verderop spelen kinderen met een bal op de stoep. Ze zijn nog niet bij de rijbaan. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "J21", "z": 12, "kant": "rechts" } ], "objecten": [ { "type": "kind", "x": "stoep", "z": 33, "richting": "rechts" }, { "type": "kind", "x": 4.4, "z": 35, "richting": "links" }, { "type": "bal", "x": 3.6, "z": 34 } ], "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_02_kinderen_stoep.jpg",
+            "snelheid": 50,
+            "borden": [
+              {
+                "code": "J21"
+              }
+            ],
+            "alt": "Je rijdt 50 km/u binnen de bebouwde kom. Verderop spelen kinderen met een bal op"
+          },
           "uitleg": "Er is nog geen direct gevaar, maar de kinderen kunnen zomaar de straat op rennen. Door nu gas los te laten ben je voorbereid en kun je zo nodig op tijd stoppen.",
           "bron": "RVV art. 19; Bijlage 1 RVV, bord J21"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 40 km/u. Vlak voor je staat een voetganger aan de rand van het zebrapad. Hij kijkt naar de overkant. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "zebra": 12, "borden": [ { "code": "L2", "z": 10, "kant": "rechts" } ], "objecten": [ { "type": "voetganger", "x": 2.3, "z": 13, "richting": "links" } ], "snelheid": 40 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_10_zebra_wachten.jpg",
+            "snelheid": 40,
+            "alt": "Je rijdt 40 km/u. Vlak voor je staat een voetganger aan de rand van het zebrapad"
+          },
           "uitleg": "De voetganger wil duidelijk oversteken. Je moet hem voor laten gaan. Het zebrapad is dichtbij, dus je moet nu remmen om ervoor te kunnen stoppen.",
           "bron": "RVV art. 49 lid 2"
         }
@@ -117,37 +330,133 @@
     {
       "titel": "Fietsers en bromfietsers",
       "blokken": [
-        { "tekst": "Fietsers en bromfietsers zijn kwetsbaar. Ze doen soms iets wat je niet verwacht. Een fietser kan bijvoorbeeld:\n- zonder om te kijken uitwijken voor een geparkeerde auto of een gat in de weg\n- slingeren, bijvoorbeeld door harde wind\n- plotseling de weg oversteken\n\nKijk daarom niet alleen naar de fietser zelf, maar ook naar wat er vóór hem ligt. Staat er iets op zijn weg, dan moet hij straks uitwijken naar jouw kant." },
-        { "beeld": { "type": "borden", "items": [ { "code": "J24", "tekst": "Waarschuwing: fietsers en bromfietsers" }, { "code": "G11", "tekst": "Verplicht fietspad" } ] }, "onderschrift": "Bij bord J24 kun je fietsers en bromfietsers verwachten die de weg oprijden of oversteken." },
-        { "regel": "Je moet kunnen stoppen binnen de afstand die je overziet en die vrij is. Kun je een fietser niet met genoeg ruimte voorbij, dan blijf je erachter tot het wel kan.", "bron": "RVV art. 19; WVW art. 5" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "strook", "objecten": [ { "type": "fietser", "x": "fietsstrook", "z": 18 }, { "type": "auto", "x": "tegen", "z": 40, "richting": "tegen", "kleur": "#2a9d8f" } ], "snelheid": 40, "alt": "Fietser op een fietsstrook" }, "onderschrift": "Een fietser op de fietsstrook. Geef hem genoeg ruimte en let op of hij moet uitwijken." },
-        { "letop": "Een fietser die al is overgestoken en van jouw weg af rijdt, is geen gevaar meer. Kies dan niet zomaar 'gas loslaten'. Kijk goed waar de fietser naartoe gaat." }
+        {
+          "tekst": "Fietsers en bromfietsers zijn kwetsbaar. Ze doen soms iets wat je niet verwacht. Een fietser kan bijvoorbeeld:\n- zonder om te kijken uitwijken voor een geparkeerde auto of een gat in de weg\n- slingeren, bijvoorbeeld door harde wind\n- plotseling de weg oversteken\n\nKijk daarom niet alleen naar de fietser zelf, maar ook naar wat er vóór hem ligt. Staat er iets op zijn weg, dan moet hij straks uitwijken naar jouw kant."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "J24",
+                "tekst": "Waarschuwing: fietsers en bromfietsers"
+              },
+              {
+                "code": "G11",
+                "tekst": "Verplicht fietspad"
+              }
+            ]
+          },
+          "onderschrift": "Bij bord J24 kun je fietsers en bromfietsers verwachten die de weg oprijden of oversteken."
+        },
+        {
+          "regel": "Je moet kunnen stoppen binnen de afstand die je overziet en die vrij is. Kun je een fietser niet met genoeg ruimte voorbij, dan blijf je erachter tot het wel kan.",
+          "bron": "RVV art. 19; WVW art. 5"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_02_fietsstrook.jpg",
+            "snelheid": 40,
+            "alt": "Fietser op een fietsstrook"
+          },
+          "onderschrift": "Een fietser op de fietsstrook. Geef hem genoeg ruimte en let op of hij moet uitwijken."
+        },
+        {
+          "letop": "Een fietser die al is overgestoken en van jouw weg af rijdt, is geen gevaar meer. Kies dan niet zomaar 'gas loslaten'. Kijk goed waar de fietser naartoe gaat."
+        }
       ],
       "vragen": [
         {
           "type": "gevaar",
           "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Vlak voor je steekt een fietser van rechts de weg over. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "objecten": [ { "type": "fietser", "x": 0.8, "z": 11, "richting": "links" } ], "snelheid": 50 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "objecten": [
+              {
+                "type": "fietser",
+                "x": 0.8,
+                "z": 11,
+                "richting": "links"
+              }
+            ],
+            "snelheid": 50
+          },
           "uitleg": "De fietser rijdt al over jouw weg en is heel dichtbij. Je moet nu remmen om een aanrijding te voorkomen.",
           "bron": "RVV art. 19; WVW art. 5"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 50 km/u. Verderop fietst een fietser aan de rechterkant van de weg. Voor hem staat een auto stil aan de kant. Er komt een tegenligger aan. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "objecten": [ { "type": "fietser", "x": 1.0, "z": 30 }, { "type": "auto", "x": 1.1, "z": 40, "kleur": "#f4f1de" }, { "type": "auto", "x": "tegen", "z": 44, "richting": "tegen", "kleur": "#3a86ff" } ], "snelheid": 50 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "objecten": [
+              {
+                "type": "fietser",
+                "x": 1.0,
+                "z": 30
+              },
+              {
+                "type": "auto",
+                "x": 1.1,
+                "z": 40,
+                "kleur": "#f4f1de"
+              },
+              {
+                "type": "auto",
+                "x": "tegen",
+                "z": 44,
+                "richting": "tegen",
+                "kleur": "#3a86ff"
+              }
+            ],
+            "snelheid": 50
+          },
           "uitleg": "De fietser moet straks om de stilstaande auto heen en komt dan naar het midden van de weg. Door de tegenligger kun je hem niet met genoeg ruimte voorbij. Het is nog verderop, dus gas loslaten is genoeg.",
           "bron": "RVV art. 19; WVW art. 5"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Aan beide kanten van de weg ligt een fietspad. Op het linker fietspad komt een fietser je tegemoet. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "beide", "objecten": [ { "type": "fietser", "x": "fietspad-links", "z": 20, "richting": "tegen" }, { "type": "fietser", "x": "fietspad", "z": 30 } ], "snelheid": 50 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "fietspad": "beide",
+            "objecten": [
+              {
+                "type": "fietser",
+                "x": "fietspad-links",
+                "z": 20,
+                "richting": "tegen"
+              },
+              {
+                "type": "fietser",
+                "x": "fietspad",
+                "z": 30
+              }
+            ],
+            "snelheid": 50
+          },
           "uitleg": "De fietsers rijden op hun eigen fietspad, apart van de rijbaan. Er is geen gevaar en je snelheid past. Je hoeft niets te doen.",
           "bron": "RVV art. 19"
         }
@@ -156,38 +465,110 @@
     {
       "titel": "Voorliggers, remlichten en uitrijdende auto's",
       "blokken": [
-        { "tekst": "Andere auto's laten vaak al zien wat ze gaan doen. Let op deze signalen:\n- **Remlichten** bij je voorligger: hij mindert vaart. Hoe dichterbij hij is, hoe sneller jij moet reageren.\n- Een **richtingaanwijzer** bij een geparkeerde auto: hij wil misschien wegrijden.\n- Iemand die net in een geparkeerde auto is gestapt: die auto kan zo gaan rijden.\n- Een auto die uit een **uitrit** of zijweg komt en niet goed lijkt te stoppen." },
-        { "regel": "Wie wegrijdt vanaf de kant van de weg of uit een uitrit de weg oprijdt, maakt een bijzondere manoeuvre en moet het overige verkeer voor laten gaan. Ziet de ander jou toch niet, dan doe jij wat nodig is om een botsing te voorkomen.", "bron": "RVV art. 54; WVW art. 5" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 12, "kleur": "#8d99ae" }, { "type": "auto", "x": "parkeerstrook", "z": 28, "kleur": "#e63946", "knipper": "links" } ], "snelheid": 40, "alt": "Geparkeerde auto met richtingaanwijzer links" }, "onderschrift": "Verderop staat een geparkeerde auto met zijn richtingaanwijzer naar links: hij wil wegrijden. Laat gas los." },
-        { "tekst": "Houd genoeg afstand tot je voorligger, minstens **2 seconden**. Kies een vast punt, zoals een paal langs de weg. Passeert je voorligger dat punt, tel dan 'eenentwintig, tweeëntwintig'. Ben je eerder bij het punt, dan zit je te dicht op hem." },
-        { "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "borden": [ { "code": "J33", "z": 14, "kant": "rechts" } ], "objecten": [ { "type": "auto", "x": "rijstrook", "z": 55, "remlicht": true, "kleur": "#8d99ae" }, { "type": "auto", "x": "links", "z": 60, "remlicht": true, "kleur": "#e9c46a" } ], "snelheid": 100, "alt": "Bord file op de autosnelweg" }, "onderschrift": "Bord J33 waarschuwt voor file. Laat op tijd gas los, dan hoef je later niet hard te remmen." },
-        { "letop": "Remlichten vlak voor je: **remmen**. Remlichten ver voor je, of een bord dat waarschuwt voor file: meestal **gas loslaten**." }
+        {
+          "tekst": "Andere auto's laten vaak al zien wat ze gaan doen. Let op deze signalen:\n- **Remlichten** bij je voorligger: hij mindert vaart. Hoe dichterbij hij is, hoe sneller jij moet reageren.\n- Een **richtingaanwijzer** bij een geparkeerde auto: hij wil misschien wegrijden.\n- Iemand die net in een geparkeerde auto is gestapt: die auto kan zo gaan rijden.\n- Een auto die uit een **uitrit** of zijweg komt en niet goed lijkt te stoppen."
+        },
+        {
+          "regel": "Wie wegrijdt vanaf de kant van de weg of uit een uitrit de weg oprijdt, maakt een bijzondere manoeuvre en moet het overige verkeer voor laten gaan. Ziet de ander jou toch niet, dan doe jij wat nodig is om een botsing te voorkomen.",
+          "bron": "RVV art. 54; WVW art. 5"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h11_12_geparkeerd_knipper.jpg",
+            "snelheid": 40,
+            "alt": "Geparkeerde auto met richtingaanwijzer links"
+          },
+          "onderschrift": "Verderop staat een geparkeerde auto met zijn richtingaanwijzer naar links: hij wil wegrijden. Laat gas los."
+        },
+        {
+          "tekst": "Houd genoeg afstand tot je voorligger, minstens **2 seconden**. Kies een vast punt, zoals een paal langs de weg. Passeert je voorligger dat punt, tel dan 'eenentwintig, tweeëntwintig'. Ben je eerder bij het punt, dan zit je te dicht op hem."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h5_10_file_stil.jpg",
+            "snelheid": 100,
+            "borden": [
+              {
+                "code": "J33"
+              }
+            ],
+            "alt": "Bord file op de autosnelweg"
+          },
+          "onderschrift": "Bord J33 waarschuwt voor file. Laat op tijd gas los, dan hoef je later niet hard te remmen."
+        },
+        {
+          "letop": "Remlichten vlak voor je: **remmen**. Remlichten ver voor je, of een bord dat waarschuwt voor file: meestal **gas loslaten**."
+        }
       ],
       "vragen": [
         {
           "type": "gevaar",
           "vraag": "Je rijdt 40 km/u achter een auto. Plotseling gaan zijn remlichten aan. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 12, "remlicht": true, "kleur": "#3a86ff" } ], "snelheid": 40 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "objecten": [
+              {
+                "type": "auto",
+                "x": "rijstrook",
+                "z": 12,
+                "remlicht": true,
+                "kleur": "#3a86ff"
+              }
+            ],
+            "snelheid": 40
+          },
           "uitleg": "Je voorligger mindert vaart en hij rijdt vlak voor je. Als je alleen gas loslaat, botst je misschien achterop. Je moet nu remmen.",
           "bron": "RVV art. 19"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 50 km/u. Verderop heeft een geparkeerde auto zijn richtingaanwijzer naar links aan. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 13, "kleur": "#264653" }, { "type": "auto", "x": "parkeerstrook", "z": 31, "kleur": "#e9c46a", "knipper": "links" }, { "type": "auto", "x": "parkeerstrook", "z": 42, "kleur": "#8d99ae" } ], "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h11_12_geparkeerd_knipper.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt 50 km/u. Verderop heeft een geparkeerde auto zijn richtingaanwijzer naa"
+          },
           "uitleg": "De auto wil misschien wegrijden. Hij moet jou voor laten gaan, maar je weet niet of hij je ziet. Hij is nog verderop, dus gas loslaten is genoeg om voorbereid te zijn.",
           "bron": "RVV art. 54; RVV art. 19"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. Je voorligger rijdt ongeveer even hard als jij, op ruime afstand. Zijn remlichten zijn uit. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "buiten", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 48, "kleur": "#2a9d8f" } ], "snelheid": 80 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "buiten",
+            "objecten": [
+              {
+                "type": "auto",
+                "x": "rijstrook",
+                "z": 48,
+                "kleur": "#2a9d8f"
+              }
+            ],
+            "snelheid": 80
+          },
           "uitleg": "Je voorligger rijdt even hard en je houdt ruime afstand. Er is geen gevaar en je snelheid past. Je hoeft niets te doen.",
           "bron": "RVV art. 19"
         }
@@ -196,29 +577,91 @@
     {
       "titel": "Bussen, trams en hulpdiensten",
       "blokken": [
-        { "tekst": "Een bus bij een halte vraagt om extra aandacht:\n- De bus kan wegrijden. Geeft de buschauffeur richting aan, dan wil hij de weg weer op.\n- Mensen die uitstappen, lopen soms vlak voor of achter de bus de straat over. Je ziet ze pas laat, omdat de bus het zicht wegneemt.\n- Bij een tramhalte kunnen mensen over de weg naar de tram lopen." },
-        { "beeld": { "type": "borden", "items": [ { "code": "L3", "tekst": "Bushalte / tramhalte" }, { "code": "J14", "tekst": "Waarschuwing: tram(kruising)" } ] }, "onderschrift": "Bij deze borden kun je bussen, trams en overstekende reizigers verwachten." },
-        { "regel": "Binnen de bebouwde kom geef je een bus de gelegenheid om van de halte weg te rijden, als de buschauffeur dat met zijn richtingaanwijzer laat zien. Wil je een stilstaande bus of tram voorbijrijden aan de kant waar mensen in- en uitstappen, dan geef je hen daarvoor de gelegenheid.", "bron": "RVV art. 56 lid 1; RVV art. 52" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "L3", "z": 19, "kant": "rechts" } ], "objecten": [ { "type": "bus", "x": 2.4, "z": 22 }, { "type": "voetganger", "x": "stoep", "z": 24 } ], "snelheid": 40, "alt": "Bus bij een halte" }, "onderschrift": "Een bus bij de halte: let op mensen die uitstappen en op de bus die weer wil wegrijden." },
-        { "tekst": "Hoor je een sirene of zie je blauw zwaailicht in je spiegel? Een **voorrangsvoertuig** voert blauw licht en een tweetonige hoorn. Laat het voorgaan en maak op een veilige manier ruimte. Rem niet plotseling midden op de weg." },
-        { "letop": "Zie je verderop een bus die richting aangeeft, dan is **gas loslaten** genoeg om hem ruimte te geven. Loopt er vlak voor je iemand achter een bus vandaan de weg op, dan moet je **remmen**." }
+        {
+          "tekst": "Een bus bij een halte vraagt om extra aandacht:\n- De bus kan wegrijden. Geeft de buschauffeur richting aan, dan wil hij de weg weer op.\n- Mensen die uitstappen, lopen soms vlak voor of achter de bus de straat over. Je ziet ze pas laat, omdat de bus het zicht wegneemt.\n- Bij een tramhalte kunnen mensen over de weg naar de tram lopen."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "L3",
+                "tekst": "Bushalte / tramhalte"
+              },
+              {
+                "code": "J14",
+                "tekst": "Waarschuwing: tram(kruising)"
+              }
+            ]
+          },
+          "onderschrift": "Bij deze borden kun je bussen, trams en overstekende reizigers verwachten."
+        },
+        {
+          "regel": "Binnen de bebouwde kom geef je een bus de gelegenheid om van de halte weg te rijden, als de buschauffeur dat met zijn richtingaanwijzer laat zien. Wil je een stilstaande bus of tram voorbijrijden aan de kant waar mensen in- en uitstappen, dan geef je hen daarvoor de gelegenheid.",
+          "bron": "RVV art. 56 lid 1; RVV art. 52"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_11_bus_halte.jpg",
+            "snelheid": 40,
+            "alt": "Bus bij een halte"
+          },
+          "onderschrift": "Een bus bij de halte: let op mensen die uitstappen en op de bus die weer wil wegrijden."
+        },
+        {
+          "tekst": "Hoor je een sirene of zie je blauw zwaailicht in je spiegel? Een **voorrangsvoertuig** voert blauw licht en een tweetonige hoorn. Laat het voorgaan en maak op een veilige manier ruimte. Rem niet plotseling midden op de weg."
+        },
+        {
+          "letop": "Zie je verderop een bus die richting aangeeft, dan is **gas loslaten** genoeg om hem ruimte te geven. Loopt er vlak voor je iemand achter een bus vandaan de weg op, dan moet je **remmen**."
+        }
       ],
       "vragen": [
         {
           "type": "gevaar",
           "vraag": "Je rijdt 50 km/u binnen de bebouwde kom. Verderop staat een lijnbus bij de halte. De buschauffeur zet zijn richtingaanwijzer naar links aan om weg te rijden. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "L3", "z": 25, "kant": "rechts" } ], "objecten": [ { "type": "bus", "x": 2.4, "z": 30 } ], "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_11_bus_halte.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt 50 km/u binnen de bebouwde kom. Verderop staat een lijnbus bij de halte"
+          },
           "uitleg": "Binnen de bebouwde kom moet je de bus de gelegenheid geven om weg te rijden. De bus is nog verderop, dus gas loslaten is genoeg om hem ruimte te geven.",
           "bron": "RVV art. 56 lid 1"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt 40 km/u langs een bus die stilstaat bij de halte. Vlak voor je loopt een voetganger achter de bus vandaan de weg op. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "objecten": [ { "type": "bus", "x": 2.4, "z": 14 }, { "type": "voetganger", "x": 0.5, "z": 11, "richting": "links" } ], "snelheid": 40 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "objecten": [
+              {
+                "type": "bus",
+                "x": 2.4,
+                "z": 14
+              },
+              {
+                "type": "voetganger",
+                "x": 0.5,
+                "z": 11,
+                "richting": "links"
+              }
+            ],
+            "snelheid": 40
+          },
           "uitleg": "De voetganger staat al op jouw weg en is heel dichtbij. Je moet nu remmen om een aanrijding te voorkomen.",
           "bron": "RVV art. 19; WVW art. 5"
         }
@@ -227,29 +670,111 @@
     {
       "titel": "Slecht zicht: bochten, mist, regen en donker",
       "blokken": [
-        { "tekst": "Zie je minder ver, dan heb je minder tijd om te reageren. Dat gebeurt bijvoorbeeld:\n- in een bocht of vlak voor de top van een heuvel\n- achter een vrachtauto of bus die het zicht wegneemt\n- bij mist, zware regen of sneeuw\n- 's nachts en in de schemering\n- als een laagstaande zon je verblindt\n\nRij dan zo hard dat je kunt stoppen binnen het stuk weg dat je overziet en dat vrij is. Op een nat of glad wegdek remt je auto ook minder goed. Laat daarom op tijd gas los." },
-        { "regel": "Je moet altijd kunnen stoppen binnen de afstand die je kunt overzien en die vrij is. Bij nacht, en overdag als het zicht ernstig wordt belemmerd, voer je dimlicht.", "bron": "RVV art. 19; RVV art. 32 lid 1" },
-        { "beeld": { "type": "borden", "items": [ { "code": "J2", "tekst": "Bocht naar rechts" }, { "code": "J3", "tekst": "Bocht naar links" }, { "code": "J20", "tekst": "Slipgevaar" }, { "code": "J37", "tekst": "Gevaar (welk gevaar staat op het onderbord)" } ] }, "onderschrift": "Waarschuwingsborden: verderop is een bocht of een ander gevaar. Laat op tijd gas los." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "tijd": "nacht", "objecten": [ { "type": "fietser", "x": 1.0, "z": 30, "kleur": "#2b2d42" }, { "type": "auto", "x": "tegen", "z": 45, "richting": "tegen" } ], "snelheid": 40, "alt": "Donkere straat met een fietser in de lichtbundel" }, "onderschrift": "In het donker zie je vooral wat in je lichtbundel valt. Fietsers en voetgangers in donkere kleding zie je pas laat." },
-        { "tip": "Stoppen binnen je zicht: zie je minder, rij je minder hard." },
-        { "letop": "Mistachterlicht mag alleen bij mist of sneeuwval waarbij je minder dan 50 meter ver kunt zien (RVV art. 34). Bij regen mag het niet, hoe slecht je ook ziet." }
+        {
+          "tekst": "Zie je minder ver, dan heb je minder tijd om te reageren. Dat gebeurt bijvoorbeeld:\n- in een bocht of vlak voor de top van een heuvel\n- achter een vrachtauto of bus die het zicht wegneemt\n- bij mist, zware regen of sneeuw\n- 's nachts en in de schemering\n- als een laagstaande zon je verblindt\n\nRij dan zo hard dat je kunt stoppen binnen het stuk weg dat je overziet en dat vrij is. Op een nat of glad wegdek remt je auto ook minder goed. Laat daarom op tijd gas los."
+        },
+        {
+          "regel": "Je moet altijd kunnen stoppen binnen de afstand die je kunt overzien en die vrij is. Bij nacht, en overdag als het zicht ernstig wordt belemmerd, voer je dimlicht.",
+          "bron": "RVV art. 19; RVV art. 32 lid 1"
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "J2",
+                "tekst": "Bocht naar rechts"
+              },
+              {
+                "code": "J3",
+                "tekst": "Bocht naar links"
+              },
+              {
+                "code": "J20",
+                "tekst": "Slipgevaar"
+              },
+              {
+                "code": "J37",
+                "tekst": "Gevaar (welk gevaar staat op het onderbord)"
+              }
+            ]
+          },
+          "onderschrift": "Waarschuwingsborden: verderop is een bocht of een ander gevaar. Laat op tijd gas los."
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "tijd": "nacht",
+            "objecten": [
+              {
+                "type": "fietser",
+                "x": 1.0,
+                "z": 30,
+                "kleur": "#2b2d42"
+              },
+              {
+                "type": "auto",
+                "x": "tegen",
+                "z": 45,
+                "richting": "tegen"
+              }
+            ],
+            "snelheid": 40,
+            "alt": "Donkere straat met een fietser in de lichtbundel"
+          },
+          "onderschrift": "In het donker zie je vooral wat in je lichtbundel valt. Fietsers en voetgangers in donkere kleding zie je pas laat."
+        },
+        {
+          "tip": "Stoppen binnen je zicht: zie je minder, rij je minder hard."
+        },
+        {
+          "letop": "Mistachterlicht mag alleen bij mist of sneeuwval waarbij je minder dan 50 meter ver kunt zien (RVV art. 34). Bij regen mag het niet, hoe slecht je ook ziet."
+        }
       ],
       "vragen": [
         {
           "type": "gevaar",
           "vraag": "Je rijdt 80 km/u buiten de bebouwde kom. Er hangt dichte mist en je kunt maar een klein stuk van de weg zien. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "weer": "mist", "objecten": [ { "type": "auto", "x": "tegen", "z": 30, "richting": "tegen", "kleur": "#8d99ae" } ], "snelheid": 80 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
+            "snelheid": 80,
+            "alt": "Je rijdt 80 km/u buiten de bebouwde kom. Er hangt dichte mist en je kunt maar ee"
+          },
           "uitleg": "Door de mist kun je minder ver kijken. Je moet kunnen stoppen binnen de afstand die je overziet. Er is geen acuut gevaar vlak voor je, dus je laat gas los tot je snelheid past bij het zicht.",
           "bron": "RVV art. 19"
         },
         {
           "type": "gevaar",
           "vraag": "Het is donker. Je rijdt 50 km/u binnen de bebouwde kom. Vlak voor je steekt een voetganger in donkere kleding de weg over. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "tijd": "nacht", "objecten": [ { "type": "voetganger", "x": 0.5, "z": 10, "richting": "links", "kleur": "#3d405b" } ], "snelheid": 50 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "tijd": "nacht",
+            "objecten": [
+              {
+                "type": "voetganger",
+                "x": 0.5,
+                "z": 10,
+                "richting": "links",
+                "kleur": "#3d405b"
+              }
+            ],
+            "snelheid": 50
+          },
           "uitleg": "De voetganger loopt al over jouw weg en is heel dichtbij. Je moet nu remmen om een aanrijding te voorkomen.",
           "bron": "RVV art. 19; WVW art. 5"
         }

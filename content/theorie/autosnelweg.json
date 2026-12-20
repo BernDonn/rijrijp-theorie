@@ -38,17 +38,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 1,
-            "borden": [
-              {
-                "code": "G1",
-                "z": 14,
-                "groot": true
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h3_06_snelweg_g1.jpg",
             "snelheid": 90,
             "alt": "Bord G1 langs een weg met twee rijstroken en een vluchtstrook"
           },
@@ -72,19 +63,10 @@
           ],
           "antwoord": 1,
           "beeld": {
-            "type": "zicht",
-            "weg": "buiten",
-            "stroken": 1,
-            "tegen": true,
-            "midden": "doorgetrokken",
-            "borden": [
-              {
-                "code": "G3",
-                "z": 12,
-                "groot": true
-              }
-            ],
-            "snelheid": 80
+            "type": "foto",
+            "src": "img/theorie/sc/h3_07_autoweg_g3.jpg",
+            "snelheid": 80,
+            "alt": "Je rijdt buiten de bebouwde kom en passeert dit bord. Op wat voor weg rijd je nu"
           },
           "uitleg": "Dit is bord G3: autoweg. Een autosnelweg herken je aan bord G1.",
           "bron": "RVV art. 1; Bijlage 1 RVV, bord G3"
@@ -99,18 +81,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 1,
-            "borden": [
-              {
-                "code": "G2",
-                "z": 12,
-                "groot": true
-              }
-            ],
-            "snelheid": 100
+            "type": "foto",
+            "src": "img/theorie/sc/h5_01_einde_snelweg_g2.jpg",
+            "snelheid": 100,
+            "alt": "Je passeert dit bord. Wat betekent het?"
           },
           "uitleg": "Dit is bord G2: einde autosnelweg. Vanaf hier gelden de regels voor de autosnelweg niet meer.",
           "bron": "Bijlage 1 RVV, bord G2"
@@ -152,31 +126,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 3,
-            "rijstrook": 1,
-            "borden": [
-              {
-                "code": "A1",
-                "waarde": 100,
-                "z": 13,
-                "groot": true
-              }
-            ],
-            "objecten": [
-              {
-                "type": "vrachtwagen",
-                "x": "rijstrook",
-                "z": 32
-              },
-              {
-                "type": "auto",
-                "x": "links",
-                "z": 22,
-                "kleur": "#3a86ff"
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h5_02_snelweg_100.jpg",
             "snelheid": 100,
             "alt": "Bord A1 met 100 langs een autosnelweg met drie rijstroken"
           },
@@ -449,23 +400,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 3,
-            "rijstrook": 2,
-            "objecten": [
-              {
-                "type": "vrachtwagen",
-                "x": "rechts",
-                "z": 9
-              },
-              {
-                "type": "auto",
-                "x": "rechts",
-                "z": 34,
-                "kleur": "#2a9d8f"
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h5_03_inhalen_midden.jpg",
             "snelheid": 100,
             "alt": "Je haalt op de middelste rijstrook een vrachtauto in"
           },
@@ -554,18 +490,10 @@
           ],
           "antwoord": 2,
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 3,
-            "rijstrook": 1,
-            "objecten": [
-              {
-                "type": "vrachtwagen",
-                "x": "rijstrook",
-                "z": 28
-              }
-            ],
-            "snelheid": 80
+            "type": "foto",
+            "src": "img/theorie/sc/h5_02_snelweg_100.jpg",
+            "snelheid": 80,
+            "alt": "Je rijdt met een personenauto met caravan, samen 11 meter lang, op een autosnelw"
           },
           "uitleg": "Een samenstel langer dan 7 meter mag op een rijbaan met drie of meer rijstroken alleen de twee rechter rijstroken gebruiken. De linker rijstrook mag alleen om voor te sorteren.",
           "bron": "RVV art. 43 lid 4"
@@ -579,12 +507,10 @@
           ],
           "antwoord": 1,
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 2,
-            "spiegelAuto": true,
-            "snelheid": 110
+            "type": "foto",
+            "src": "img/theorie/sc/h5_04_links_vrij_rechts.jpg",
+            "snelheid": 110,
+            "alt": "Je hebt op deze autosnelweg net een vrachtauto ingehaald. De rechter rijstrook i"
           },
           "uitleg": "Je moet zoveel mogelijk rechts houden. Is de rechter rijstrook vrij, dan ga je daar weer rijden.",
           "bron": "RVV art. 3 lid 1"
@@ -598,39 +524,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 1,
-            "objecten": [
-              {
-                "type": "auto",
-                "x": "links",
-                "z": 10,
-                "kleur": "#6d597a",
-                "remlicht": true
-              },
-              {
-                "type": "auto",
-                "x": "links",
-                "z": 18,
-                "kleur": "#3a86ff",
-                "remlicht": true
-              },
-              {
-                "type": "vrachtwagen",
-                "x": "links",
-                "z": 28,
-                "remlicht": true
-              },
-              {
-                "type": "auto",
-                "x": "rijstrook",
-                "z": 24,
-                "kleur": "#2a9d8f"
-              }
-            ],
-            "snelheid": 30
+            "type": "foto",
+            "src": "img/theorie/sc/h4_07_file_rechts.jpg",
+            "snelheid": 30,
+            "alt": "Er staat file op de autosnelweg. Op de linker rijstrook staat het verkeer stil, "
           },
           "uitleg": "Bij file mag je een file rechts inhalen. Je hoeft dan ook niet de meest rechtse rijstrook te volgen.",
           "bron": "RVV art. 13"
@@ -645,33 +542,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 3,
-            "rijstrook": 3,
-            "portaal": {
-              "z": 40,
-              "borden": [
-                {
-                  "kruis": true
-                },
-                {
-                  "pijl": "links"
-                },
-                {
-                  "tekst": "70"
-                }
-              ]
-            },
-            "objecten": [
-              {
-                "type": "auto",
-                "x": "rechts",
-                "z": 26,
-                "kleur": "#3a86ff",
-                "knipper": "links"
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h5_05_matrix_3.jpg",
             "snelheid": 70,
             "alt": "Matrixborden: rood kruis rechts, witte pijl in het midden, 70 links"
           },
@@ -719,22 +591,10 @@
           ],
           "antwoord": 1,
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 1,
-            "portaal": {
-              "z": 35,
-              "borden": [
-                {
-                  "kruis": true
-                },
-                {
-                  "tekst": "90"
-                }
-              ]
-            },
-            "snelheid": 90
+            "type": "foto",
+            "src": "img/theorie/sc/h1_11_snelweg_kruis.jpg",
+            "snelheid": 90,
+            "alt": "Je rijdt op de rechter rijstrook. Wat betekent het teken boven jouw rijstrook?"
           },
           "uitleg": "Een rood kruis boven een rijstrook betekent dat je die rijstrook niet mag gebruiken. Je gaat tijdig en veilig naar de linker strook, die wel open is.",
           "bron": "RVV art. 73 onder b"
@@ -749,22 +609,10 @@
           ],
           "antwoord": 2,
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 1,
-            "portaal": {
-              "z": 35,
-              "borden": [
-                {
-                  "pijl": "links"
-                },
-                {
-                  "tekst": "90"
-                }
-              ]
-            },
-            "snelheid": 90
+            "type": "foto",
+            "src": "img/theorie/sc/h5_06_matrix_pijl.jpg",
+            "snelheid": 90,
+            "alt": "Je rijdt op de rechter rijstrook. Boven jouw strook zie je dit teken. Wat beteke"
           },
           "uitleg": "Een witte pijl is de voorwaarschuwing voor een rood kruis. Je gaat dus op tijd in de richting van de pijl naar een andere rijstrook.",
           "bron": "RVV art. 73 onder c"
@@ -775,29 +623,10 @@
           "antwoord": 100,
           "eenheid": "km/u",
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 1,
-            "borden": [
-              {
-                "code": "A1",
-                "waarde": 130,
-                "z": 12
-              }
-            ],
-            "portaal": {
-              "z": 40,
-              "borden": [
-                {
-                  "tekst": "100"
-                },
-                {
-                  "tekst": "100"
-                }
-              ]
-            },
-            "snelheid": 110
+            "type": "foto",
+            "src": "img/theorie/sc/h5_07_matrix_130_100.jpg",
+            "snelheid": 110,
+            "alt": "Langs de autosnelweg staat een bord met 130 km/u. Het matrixbord boven jouw rijs"
           },
           "uitleg": "Als een bord langs de weg en een elektronisch signaleringsbord allebei een maximumsnelheid aangeven, geldt de laagste. Dat is hier 100 km/u.",
           "bron": "RVV art. 63b lid 2"
@@ -819,19 +648,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 1,
-            "objecten": [
-              {
-                "type": "auto",
-                "x": "vluchtstrook",
-                "z": 20,
-                "kleur": "#8d99ae",
-                "knipper": "rechts"
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h5_08_pech_vluchtstrook.jpg",
             "snelheid": 100,
             "alt": "Een auto met pech staat op de vluchtstrook"
           },
@@ -881,12 +699,10 @@
           ],
           "antwoord": 1,
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 1,
-            "spiegelAuto": true,
-            "snelheid": 100
+            "type": "foto",
+            "src": "img/theorie/sc/h5_09_vluchtstrook_leeg.jpg",
+            "snelheid": 100,
+            "alt": "Je hebt op de autosnelweg je afslag net gemist. Mag je over de vluchtstrook een "
           },
           "uitleg": "Achteruitrijden is op de autosnelweg verboden en de vluchtstrook is alleen voor noodgevallen. Je rijdt door naar de volgende afrit.",
           "bron": "RVV art. 43 lid 1 en 3"
@@ -900,11 +716,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 1,
-            "snelheid": 60
+            "type": "foto",
+            "src": "img/theorie/sc/h5_09_vluchtstrook_leeg.jpg",
+            "snelheid": 60,
+            "alt": "Je krijgt op de autosnelweg een lekke band en kunt niet veilig doorrijden naar d"
           },
           "uitleg": "Een lekke band is een noodgeval, en daarvoor is de vluchtstrook bedoeld. De doorgetrokken streep mag je overschrijden om de vluchtstrook te bereiken.",
           "bron": "RVV art. 43 lid 3; art. 76 lid 2 onder a"
@@ -919,33 +734,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "snelweg",
-            "stroken": 2,
-            "rijstrook": 2,
-            "objecten": [
-              {
-                "type": "auto",
-                "x": "rijstrook",
-                "z": 24,
-                "kleur": "#e9c46a",
-                "remlicht": true
-              },
-              {
-                "type": "vrachtwagen",
-                "x": "rechts",
-                "z": 28,
-                "remlicht": true
-              },
-              {
-                "type": "auto",
-                "x": "rijstrook",
-                "z": 34,
-                "kleur": "#3a86ff",
-                "remlicht": true
-              }
-            ],
-            "snelheid": 100
+            "type": "foto",
+            "src": "img/theorie/sc/h5_10_file_stil.jpg",
+            "snelheid": 100,
+            "alt": "Je rijdt op de linker rijstrook van een autosnelweg. Voor je staat het verkeer o"
           },
           "uitleg": "Het verkeer voor je staat stil en jij rijdt nog hard. Je moet kunnen stoppen binnen de afstand die je overziet en die vrij is. Je remt dus meteen.",
           "bron": "RVV art. 19"

@@ -5,28 +5,75 @@
     {
       "titel": "Dimlicht: 's nachts en bij slecht zicht",
       "blokken": [
-        { "tekst": "**Dimlicht** is je gewone licht in het donker. Het verlicht de weg vóór je, maar verblindt tegenliggers niet.\n\nJe voert dimlicht in twee gevallen:\n- **'s nachts**\n- **overdag**, als het zicht **ernstig belemmerd** is, bijvoorbeeld door dichte mist, zware regen of sneeuw\n\nLet op wat de wet onder 'nacht' verstaat. Nacht is de tijd tussen **zonsondergang** en **zonsopgang**. Is de zon onder, dan is het voor de wet nacht, ook als het buiten nog licht lijkt." },
-        { "regel": "Bestuurders van een motorvoertuig voeren 's nachts dimlicht. Overdag voeren ze dimlicht als het zicht ernstig belemmerd is. Nacht is de periode tussen zonsondergang en zonsopgang.", "bron": "RVV art. 1 en art. 32 lid 1" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "tijd": "schemer", "objecten": [ { "type": "auto", "x": "tegen", "z": 30, "richting": "tegen", "kleur": "#8d99ae" } ], "snelheid": 60, "alt": "Weg buiten de bebouwde kom tijdens de schemer" }, "onderschrift": "De zon is net onder. Het is nog niet helemaal donker, maar je dimlicht moet aan." },
-        { "tekst": "Je achterlicht en de verlichting van je kentekenplaat achter branden altijd mee. Dat geldt bij groot licht, dimlicht, stadslicht en mistlicht. Zo zien bestuurders achter je dat er een auto rijdt." },
-        { "regel": "Achterlicht en de verlichting van de achterkentekenplaat branden steeds tegelijk met groot licht, dimlicht, stadslicht of mistlicht.", "bron": "RVV art. 32 lid 3" },
-        { "beeld": { "type": "symbolen", "items": [ { "code": "dimlicht", "tekst": "Dimlicht" }, { "code": "stadslicht", "tekst": "Stadslicht" } ] }, "onderschrift": "Deze symbolen zie je op de lichtschakelaar of als lampje op je dashboard." },
-        { "tip": "Is de zon onder, dan gaat je dimlicht aan. Kijk dus niet of het donker lijkt, maar denk aan de klok." }
+        {
+          "tekst": "**Dimlicht** is je gewone licht in het donker. Het verlicht de weg vóór je, maar verblindt tegenliggers niet.\n\nJe voert dimlicht in twee gevallen:\n- **'s nachts**\n- **overdag**, als het zicht **ernstig belemmerd** is, bijvoorbeeld door dichte mist, zware regen of sneeuw\n\nLet op wat de wet onder 'nacht' verstaat. Nacht is de tijd tussen **zonsondergang** en **zonsopgang**. Is de zon onder, dan is het voor de wet nacht, ook als het buiten nog licht lijkt."
+        },
+        {
+          "regel": "Bestuurders van een motorvoertuig voeren 's nachts dimlicht. Overdag voeren ze dimlicht als het zicht ernstig belemmerd is. Nacht is de periode tussen zonsondergang en zonsopgang.",
+          "bron": "RVV art. 1 en art. 32 lid 1"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h9_01_schemer_buiten.jpg",
+            "snelheid": 60,
+            "alt": "Weg buiten de bebouwde kom tijdens de schemer"
+          },
+          "onderschrift": "De zon is net onder. Het is nog niet helemaal donker, maar je dimlicht moet aan."
+        },
+        {
+          "tekst": "Je achterlicht en de verlichting van je kentekenplaat achter branden altijd mee. Dat geldt bij groot licht, dimlicht, stadslicht en mistlicht. Zo zien bestuurders achter je dat er een auto rijdt."
+        },
+        {
+          "regel": "Achterlicht en de verlichting van de achterkentekenplaat branden steeds tegelijk met groot licht, dimlicht, stadslicht of mistlicht.",
+          "bron": "RVV art. 32 lid 3"
+        },
+        {
+          "beeld": {
+            "type": "symbolen",
+            "items": [
+              {
+                "code": "dimlicht",
+                "tekst": "Dimlicht"
+              },
+              {
+                "code": "stadslicht",
+                "tekst": "Stadslicht"
+              }
+            ]
+          },
+          "onderschrift": "Deze symbolen zie je op de lichtschakelaar of als lampje op je dashboard."
+        },
+        {
+          "tip": "Is de zon onder, dan gaat je dimlicht aan. Kijk dus niet of het donker lijkt, maar denk aan de klok."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "De zon is tien minuten geleden ondergegaan. Je kunt nog redelijk goed zien. Moet je nu dimlicht voeren?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "buiten", "tijd": "schemer", "snelheid": 70 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h9_01_schemer_buiten.jpg",
+            "snelheid": 70,
+            "alt": "De zon is tien minuten geleden ondergegaan. Je kunt nog redelijk goed zien. Moet"
+          },
           "uitleg": "Na zonsondergang is het voor de wet nacht. 's Nachts moet je dimlicht voeren, ook als het buiten nog licht lijkt.",
           "bron": "RVV art. 1 (nacht); RVV art. 32 lid 1"
         },
         {
           "type": "mk",
           "vraag": "Je zet je dimlicht aan. Welke verlichting moet dan ook branden?",
-          "opties": ["Alleen het mistachterlicht", "Het achterlicht en de verlichting van je kentekenplaat achter", "De alarmlichten"],
+          "opties": [
+            "Alleen het mistachterlicht",
+            "Het achterlicht en de verlichting van je kentekenplaat achter",
+            "De alarmlichten"
+          ],
           "antwoord": 1,
           "uitleg": "Het achterlicht en de verlichting van de achterkentekenplaat branden altijd mee met groot licht, dimlicht, stadslicht of mistlicht.",
           "bron": "RVV art. 32 lid 3"
@@ -36,38 +83,91 @@
     {
       "titel": "Groot licht: alleen als je niemand verblindt",
       "blokken": [
-        { "tekst": "Met **groot licht** kijk je veel verder vooruit dan met dimlicht. Je mag groot licht voeren **in plaats van** dimlicht. Maar in drie gevallen mag het niet:\n1. **overdag**\n2. als je een **andere weggebruiker tegenkomt**, zoals een tegenligger, een fietser of een voetganger\n3. als je **kort achter een ander voertuig** rijdt\n\nIn die gevallen zou je de ander verblinden. Zet je groot licht dus op tijd terug naar dimlicht." },
-        { "regel": "Groot licht in plaats van dimlicht is toegestaan, behalve:\na. bij dag;\nb. als je een andere weggebruiker tegenkomt;\nc. als je kort achter een ander voertuig rijdt.", "bron": "RVV art. 32 lid 2" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "tijd": "nacht", "grootlicht": true, "tegen": true, "snelheid": 80, "alt": "Donkere weg buiten de bebouwde kom zonder ander verkeer, met groot licht" }, "onderschrift": "Nacht, niemand voor je en niemand tegemoet: groot licht mag." },
-        { "beeld": { "type": "symbolen", "items": [ { "code": "grootlicht", "tekst": "Groot licht" } ] }, "onderschrift": "Staat je groot licht aan, dan brandt dit lampje op je dashboard." },
-        { "tekst": "Even met je lichten knipperen is een **knippersignaal**. Net als claxonneren mag dat alleen om **dreigend gevaar** af te wenden. Je gebruikt het dus niet om iemand te groeten of op te jagen." },
-        { "regel": "Bestuurders mogen alleen geluidssignalen en knippersignalen geven om dreigend gevaar af te wenden.", "bron": "RVV art. 28" },
-        { "letop": "De wet verbiedt groot licht niet speciaal binnen de bebouwde kom. Het verbod geldt overdag, bij een tegenligger en als je kort achter iemand rijdt, binnen én buiten de bebouwde kom." },
-        { "tip": "Tegenligger of voorligger in zicht? Dan gaat je groot licht uit." }
+        {
+          "tekst": "Met **groot licht** kijk je veel verder vooruit dan met dimlicht. Je mag groot licht voeren **in plaats van** dimlicht. Maar in drie gevallen mag het niet:\n1. **overdag**\n2. als je een **andere weggebruiker tegenkomt**, zoals een tegenligger, een fietser of een voetganger\n3. als je **kort achter een ander voertuig** rijdt\n\nIn die gevallen zou je de ander verblinden. Zet je groot licht dus op tijd terug naar dimlicht."
+        },
+        {
+          "regel": "Groot licht in plaats van dimlicht is toegestaan, behalve:\na. bij dag;\nb. als je een andere weggebruiker tegenkomt;\nc. als je kort achter een ander voertuig rijdt.",
+          "bron": "RVV art. 32 lid 2"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h9_02_nacht_grootlicht.jpg",
+            "snelheid": 80,
+            "alt": "Donkere weg buiten de bebouwde kom zonder ander verkeer, met groot licht"
+          },
+          "onderschrift": "Nacht, niemand voor je en niemand tegemoet: groot licht mag."
+        },
+        {
+          "beeld": {
+            "type": "symbolen",
+            "items": [
+              {
+                "code": "grootlicht",
+                "tekst": "Groot licht"
+              }
+            ]
+          },
+          "onderschrift": "Staat je groot licht aan, dan brandt dit lampje op je dashboard."
+        },
+        {
+          "tekst": "Even met je lichten knipperen is een **knippersignaal**. Net als claxonneren mag dat alleen om **dreigend gevaar** af te wenden. Je gebruikt het dus niet om iemand te groeten of op te jagen."
+        },
+        {
+          "regel": "Bestuurders mogen alleen geluidssignalen en knippersignalen geven om dreigend gevaar af te wenden.",
+          "bron": "RVV art. 28"
+        },
+        {
+          "letop": "De wet verbiedt groot licht niet speciaal binnen de bebouwde kom. Het verbod geldt overdag, bij een tegenligger en als je kort achter iemand rijdt, binnen én buiten de bebouwde kom."
+        },
+        {
+          "tip": "Tegenligger of voorligger in zicht? Dan gaat je groot licht uit."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Het is nacht. Je rijdt met groot licht. Er komt een auto tegemoet. Moet je je groot licht uitzetten?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "buiten", "tijd": "nacht", "grootlicht": true, "objecten": [ { "type": "auto", "x": "tegen", "z": 35, "richting": "tegen", "kleur": "#8d99ae" } ], "snelheid": 70 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h9_03_nacht_tegenligger.jpg",
+            "snelheid": 70,
+            "alt": "Het is nacht. Je rijdt met groot licht. Er komt een auto tegemoet. Moet je je gr"
+          },
           "uitleg": "Groot licht mag niet als je een andere weggebruiker tegenkomt. Je schakelt terug naar dimlicht, zodat je de tegenligger niet verblindt.",
           "bron": "RVV art. 32 lid 2"
         },
         {
           "type": "jn",
           "vraag": "Het is nacht. Je rijdt buiten de bebouwde kom. Mag je nu groot licht voeren?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "tijd": "nacht", "tegen": true, "objecten": [ { "type": "auto", "x": "rijstrook", "z": 16, "kleur": "#e9c46a" } ], "snelheid": 70 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h9_04_nacht_voorligger.jpg",
+            "snelheid": 70,
+            "alt": "Het is nacht. Je rijdt buiten de bebouwde kom. Mag je nu groot licht voeren?"
+          },
           "uitleg": "Je rijdt kort achter een andere auto. Rijd je kort achter een ander voertuig, dan mag je geen groot licht voeren. Je houdt je dimlicht aan.",
           "bron": "RVV art. 32 lid 2"
         },
         {
           "type": "mk",
           "vraag": "Wanneer mag je groot licht voeren?",
-          "opties": ["Overdag, als het regent", "'s Nachts, als je niemand tegenkomt en niet kort achter een ander voertuig rijdt", "Altijd buiten de bebouwde kom"],
+          "opties": [
+            "Overdag, als het regent",
+            "'s Nachts, als je niemand tegenkomt en niet kort achter een ander voertuig rijdt",
+            "Altijd buiten de bebouwde kom"
+          ],
           "antwoord": 1,
           "uitleg": "Groot licht mag in plaats van dimlicht, maar niet bij dag, niet als je een andere weggebruiker tegenkomt en niet als je kort achter een ander voertuig rijdt.",
           "bron": "RVV art. 32 lid 2"
@@ -77,13 +177,48 @@
     {
       "titel": "Mistlicht vóór en mistachterlicht",
       "blokken": [
-        { "tekst": "Je auto kan twee soorten mistlicht hebben. Voor allebei gelden andere regels.\n\n**Mistlicht vóór** mag je aanzetten bij **mist, sneeuwval of regen** die het zicht **ernstig belemmert**. Je dimlicht hoeft dan niet aan.\n\n**Mistachterlicht** is een rood licht aan de achterkant. Het mag alleen bij **mist of sneeuwval** waardoor je **minder dan 50 meter** ver kunt zien. Bij regen mag het nooit, hoe slecht je ook kunt kijken. Wordt het zicht weer 50 meter of meer, dan zet je het mistachterlicht uit." },
-        { "regel": "Bij mist, sneeuwval of regen die het zicht ernstig belemmert, mag je mistlicht aan de voorkant voeren. Je hoeft dan geen dimlicht te voeren.\n\nBij mist of sneeuwval die het zicht beperkt tot minder dan 50 meter, mag je mistachterlicht voeren.", "bron": "RVV art. 34 lid 1 en lid 2" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "weer": "mist", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 30, "kleur": "#8d99ae" } ], "snelheid": 40, "alt": "Dichte mist buiten de bebouwde kom" }, "onderschrift": "Dichte mist: kun je minder dan 50 meter ver kijken, dan mag je mistachterlicht aan." },
-        { "beeld": { "type": "symbolen", "items": [ { "code": "mistvoor", "tekst": "Mistlicht vóór" }, { "code": "mistachter", "tekst": "Mistachterlicht" } ] }, "onderschrift": "Ook het mistachterlicht heeft een eigen lampje op je dashboard." },
-        { "regel": "Staat je groot licht of je mistachterlicht aan, dan zie je dat aan een lampje op je dashboard.", "bron": "Regeling voertuigen art. 5.2.62" },
-        { "letop": "Een bekende examenvalkuil: regen. Bij zware regen mag mistlicht vóór wel, maar mistachterlicht niet." },
-        { "tip": "Mistachterlicht: alleen bij mist of sneeuw én minder dan 50 meter zicht. Regen telt niet." }
+        {
+          "tekst": "Je auto kan twee soorten mistlicht hebben. Voor allebei gelden andere regels.\n\n**Mistlicht vóór** mag je aanzetten bij **mist, sneeuwval of regen** die het zicht **ernstig belemmert**. Je dimlicht hoeft dan niet aan.\n\n**Mistachterlicht** is een rood licht aan de achterkant. Het mag alleen bij **mist of sneeuwval** waardoor je **minder dan 50 meter** ver kunt zien. Bij regen mag het nooit, hoe slecht je ook kunt kijken. Wordt het zicht weer 50 meter of meer, dan zet je het mistachterlicht uit."
+        },
+        {
+          "regel": "Bij mist, sneeuwval of regen die het zicht ernstig belemmert, mag je mistlicht aan de voorkant voeren. Je hoeft dan geen dimlicht te voeren.\n\nBij mist of sneeuwval die het zicht beperkt tot minder dan 50 meter, mag je mistachterlicht voeren.",
+          "bron": "RVV art. 34 lid 1 en lid 2"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
+            "snelheid": 40,
+            "alt": "Dichte mist buiten de bebouwde kom"
+          },
+          "onderschrift": "Dichte mist: kun je minder dan 50 meter ver kijken, dan mag je mistachterlicht aan."
+        },
+        {
+          "beeld": {
+            "type": "symbolen",
+            "items": [
+              {
+                "code": "mistvoor",
+                "tekst": "Mistlicht vóór"
+              },
+              {
+                "code": "mistachter",
+                "tekst": "Mistachterlicht"
+              }
+            ]
+          },
+          "onderschrift": "Ook het mistachterlicht heeft een eigen lampje op je dashboard."
+        },
+        {
+          "regel": "Staat je groot licht of je mistachterlicht aan, dan zie je dat aan een lampje op je dashboard.",
+          "bron": "Regeling voertuigen art. 5.2.62"
+        },
+        {
+          "letop": "Een bekende examenvalkuil: regen. Bij zware regen mag mistlicht vóór wel, maar mistachterlicht niet."
+        },
+        {
+          "tip": "Mistachterlicht: alleen bij mist of sneeuw én minder dan 50 meter zicht. Regen telt niet."
+        }
       ],
       "vragen": [
         {
@@ -91,25 +226,47 @@
           "vraag": "Het is mistig. Je mag je mistachterlicht alleen aanzetten als je minder ver kunt kijken dan ... meter.",
           "antwoord": 50,
           "eenheid": "meter",
-          "beeld": { "type": "zicht", "weg": "buiten", "weer": "mist", "snelheid": 40 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
+            "snelheid": 40,
+            "alt": "Het is mistig. Je mag je mistachterlicht alleen aanzetten als je minder ver kunt"
+          },
           "uitleg": "Mistachterlicht mag alleen bij mist of sneeuwval waardoor het zicht minder dan 50 meter is.",
           "bron": "RVV art. 34 lid 2"
         },
         {
           "type": "jn",
           "vraag": "Het regent heel hard. Je kunt maar ongeveer 40 meter ver kijken. Mag je je mistachterlicht aanzetten?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "weer": "regen", "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h9_05_zware_regen.jpg",
+            "snelheid": 50,
+            "alt": "Het regent heel hard. Je kunt maar ongeveer 40 meter ver kijken. Mag je je mista"
+          },
           "uitleg": "Mistachterlicht mag alleen bij mist of sneeuwval met minder dan 50 meter zicht. Bij regen mag het niet, ook niet als je heel slecht kunt kijken.",
           "bron": "RVV art. 34 lid 2"
         },
         {
           "type": "mk",
           "vraag": "Het is overdag. Door zware regen kun je ernstig slecht zien. Welke verlichting mag je aan de voorkant van je auto voeren?",
-          "opties": ["Groot licht", "Geen verlichting, want het is dag", "Dimlicht, of mistlicht vóór in plaats van dimlicht"],
+          "opties": [
+            "Groot licht",
+            "Geen verlichting, want het is dag",
+            "Dimlicht, of mistlicht vóór in plaats van dimlicht"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "buiten", "weer": "regen", "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h9_05_zware_regen.jpg",
+            "snelheid": 50,
+            "alt": "Het is overdag. Door zware regen kun je ernstig slecht zien. Welke verlichting m"
+          },
           "uitleg": "Is het zicht overdag ernstig belemmerd, dan voer je dimlicht. Bij regen die het zicht ernstig belemmert, mag je ook mistlicht vóór voeren. Dan hoeft je dimlicht niet aan. Groot licht mag overdag niet.",
           "bron": "RVV art. 32 lid 1 en lid 2; RVV art. 34 lid 1"
         }
@@ -118,18 +275,41 @@
     {
       "titel": "Dagrijlicht en extra lichten",
       "blokken": [
-        { "tekst": "Veel auto's hebben **dagrijlicht**. Dat zijn witte lichten aan de voorkant, bedoeld voor overdag.\n\nVoor dagrijlicht gelden twee regels:\n- Het mag alleen **bij dag**.\n- Het brandt **nooit tegelijk met ander licht aan de voorkant**. Gaat je dimlicht aan, dan moet het dagrijlicht uit.\n\nDagrijlicht vervangt je dimlicht niet. Is het zicht overdag ernstig belemmerd, dan moet je toch dimlicht voeren (of mistlicht vóór)." },
-        { "regel": "Bestuurders van een motorvoertuig mogen bij dag dagrijlicht voeren. Het dagrijlicht brandt niet tegelijk met enig ander licht aan de voorkant. De plicht om bij slecht zicht dimlicht te voeren blijft gelden.", "bron": "RVV art. 41 lid 1; RVV art. 32 lid 1" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "tijd": "dag", "weer": "mist", "objecten": [ { "type": "auto", "x": "tegen", "z": 25, "richting": "tegen", "kleur": "#2a9d8f" } ], "snelheid": 40, "alt": "Overdag dichte mist op een weg buiten de bebouwde kom" }, "onderschrift": "Overdag, maar ernstig slecht zicht door mist: dagrijlicht is niet genoeg. Je dimlicht moet aan." },
-        { "tekst": "Sommige auto's hebben nog **extra lichten**, zoals bochtlicht, hoeklicht of manoeuvreerlichten. Die mag je samen met je dimlicht of mistlicht vóór gebruiken, als ze voor jouw auto zijn toegestaan. Met manoeuvreerlichten aan rijd je niet harder dan 10 km/u." },
-        { "regel": "Bochtlicht, hoeklicht, manoeuvreerlichten, markeringslichten en staaklichten mogen tegelijk met dimlicht of mistlicht vóór branden. Voor manoeuvreerlichten geldt een maximumsnelheid van 10 km per uur.", "bron": "RVV art. 41 lid 2" },
-        { "tip": "Dagrijlicht doet het alleen: het brandt nooit samen met ander licht aan de voorkant." }
+        {
+          "tekst": "Veel auto's hebben **dagrijlicht**. Dat zijn witte lichten aan de voorkant, bedoeld voor overdag.\n\nVoor dagrijlicht gelden twee regels:\n- Het mag alleen **bij dag**.\n- Het brandt **nooit tegelijk met ander licht aan de voorkant**. Gaat je dimlicht aan, dan moet het dagrijlicht uit.\n\nDagrijlicht vervangt je dimlicht niet. Is het zicht overdag ernstig belemmerd, dan moet je toch dimlicht voeren (of mistlicht vóór)."
+        },
+        {
+          "regel": "Bestuurders van een motorvoertuig mogen bij dag dagrijlicht voeren. Het dagrijlicht brandt niet tegelijk met enig ander licht aan de voorkant. De plicht om bij slecht zicht dimlicht te voeren blijft gelden.",
+          "bron": "RVV art. 41 lid 1; RVV art. 32 lid 1"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
+            "snelheid": 40,
+            "alt": "Overdag dichte mist op een weg buiten de bebouwde kom"
+          },
+          "onderschrift": "Overdag, maar ernstig slecht zicht door mist: dagrijlicht is niet genoeg. Je dimlicht moet aan."
+        },
+        {
+          "tekst": "Sommige auto's hebben nog **extra lichten**, zoals bochtlicht, hoeklicht of manoeuvreerlichten. Die mag je samen met je dimlicht of mistlicht vóór gebruiken, als ze voor jouw auto zijn toegestaan. Met manoeuvreerlichten aan rijd je niet harder dan 10 km/u."
+        },
+        {
+          "regel": "Bochtlicht, hoeklicht, manoeuvreerlichten, markeringslichten en staaklichten mogen tegelijk met dimlicht of mistlicht vóór branden. Voor manoeuvreerlichten geldt een maximumsnelheid van 10 km per uur.",
+          "bron": "RVV art. 41 lid 2"
+        },
+        {
+          "tip": "Dagrijlicht doet het alleen: het brandt nooit samen met ander licht aan de voorkant."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Mag je dagrijlicht en dimlicht tegelijk laten branden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
           "uitleg": "Dagrijlicht brandt nooit tegelijk met ander licht aan de voorkant. Zet je je dimlicht aan, dan moet het dagrijlicht uit.",
           "bron": "RVV art. 41 lid 1"
@@ -137,9 +317,18 @@
         {
           "type": "mk",
           "vraag": "Het is overdag. Door dichte mist kun je ernstig slecht zien. Alleen je dagrijlicht brandt. Is dat genoeg?",
-          "opties": ["Ja, dagrijlicht is bedoeld voor overdag", "Nee, je moet dimlicht of mistlicht vóór voeren", "Ja, als je ook je alarmlichten aanzet"],
+          "opties": [
+            "Ja, dagrijlicht is bedoeld voor overdag",
+            "Nee, je moet dimlicht of mistlicht vóór voeren",
+            "Ja, als je ook je alarmlichten aanzet"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "tijd": "dag", "weer": "mist", "snelheid": 40 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
+            "snelheid": 40,
+            "alt": "Het is overdag. Door dichte mist kun je ernstig slecht zien. Alleen je dagrijlic"
+          },
           "uitleg": "Is het zicht overdag ernstig belemmerd, dan moet je dimlicht voeren. Bij mist mag je ook mistlicht vóór gebruiken in plaats van dimlicht. Dagrijlicht is dan niet genoeg.",
           "bron": "RVV art. 32 lid 1; RVV art. 34 lid 1; RVV art. 41 lid 1"
         }
@@ -148,13 +337,88 @@
     {
       "titel": "Stilstaan met pech: licht en gevarendriehoek",
       "blokken": [
-        { "tekst": "Sta je **buiten de bebouwde kom** stil op de **rijbaan**, dan moeten anderen je op tijd zien. Dat geldt ook als je stilstaat op een **vluchtstrook**, vluchthaven, parkeerstrook of parkeerhaven langs een autosnelweg of autoweg.\n\nIs het nacht, of is het zicht overdag ernstig belemmerd? Dan voer je **stadslicht en achterlicht**. Stadslicht zijn twee lichten aan de voorkant die wit of geel stralen." },
-        { "regel": "Bestuurders van een motorvoertuig op meer dan twee wielen die buiten de bebouwde kom stilstaan op de rijbaan, of op een vluchtstrook, vluchthaven, parkeerstrook of parkeerhaven langs een autosnelweg of autoweg, voeren 's nachts en overdag bij ernstig belemmerd zicht stadslicht en achterlicht.", "bron": "RVV art. 38" },
-        { "beeld": { "type": "symbolen", "items": [ { "code": "stadslicht", "tekst": "Stadslicht" }, { "code": "alarm", "tekst": "Alarmlichten" } ] }, "onderschrift": "Stadslicht en de knop voor de alarmlichten." },
-        { "tekst": "Staat je auto op een plek waar aankomende bestuurders hem **niet op tijd kunnen zien**, dan moet je dat laten weten. Je hebt twee mogelijkheden:\n- Je zet je **alarmlichten** (waarschuwingsknipperlichten) aan.\n- Of je zet een **gevarendriehoek** neer, op **ongeveer 30 meter** van je auto. Je plaatst hem goed zichtbaar op de weg, aan de kant waar het verkeer vandaan komt dat gevaar loopt.\n\nKnipperen je alarmlichten, dan is de gevarendriehoek niet verplicht." },
-        { "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "berm" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "berm" } ], "lijnen": ["geen", "onderbroken", "geen"], "objecten": [ { "x": 44, "strook": 2, "label": "Pech", "kleur": "#e63946", "richting": "rechts" }, { "x": 4, "strook": 2, "label": "Auto", "richting": "rechts" } ], "maten": [ { "van": 14, "tot": 44, "tekst": "ongeveer 30 m", "strook": 2 } ] }, "onderschrift": "De gevarendriehoek staat ongeveer 30 meter vóór de auto met pech, aan de kant waar het verkeer vandaan komt." },
-        { "regel": "Een stilstaand motorvoertuig op meer dan twee wielen wordt aangeduid met een gevarendriehoek als aankomende bestuurders het niet op tijd kunnen zien. De driehoek staat goed zichtbaar op ongeveer 30 meter, in de richting van het verkeer waarvoor het voertuig gevaar oplevert. Dit hoeft niet als het knipperend waarschuwingslicht (alarmlicht) brandt.", "bron": "RVV art. 58 lid 1, 2 en 3" },
-        { "tip": "De driehoek zet je dertig meter terug, aan de kant van het aankomende verkeer." }
+        {
+          "tekst": "Sta je **buiten de bebouwde kom** stil op de **rijbaan**, dan moeten anderen je op tijd zien. Dat geldt ook als je stilstaat op een **vluchtstrook**, vluchthaven, parkeerstrook of parkeerhaven langs een autosnelweg of autoweg.\n\nIs het nacht, of is het zicht overdag ernstig belemmerd? Dan voer je **stadslicht en achterlicht**. Stadslicht zijn twee lichten aan de voorkant die wit of geel stralen."
+        },
+        {
+          "regel": "Bestuurders van een motorvoertuig op meer dan twee wielen die buiten de bebouwde kom stilstaan op de rijbaan, of op een vluchtstrook, vluchthaven, parkeerstrook of parkeerhaven langs een autosnelweg of autoweg, voeren 's nachts en overdag bij ernstig belemmerd zicht stadslicht en achterlicht.",
+          "bron": "RVV art. 38"
+        },
+        {
+          "beeld": {
+            "type": "symbolen",
+            "items": [
+              {
+                "code": "stadslicht",
+                "tekst": "Stadslicht"
+              },
+              {
+                "code": "alarm",
+                "tekst": "Alarmlichten"
+              }
+            ]
+          },
+          "onderschrift": "Stadslicht en de knop voor de alarmlichten."
+        },
+        {
+          "tekst": "Staat je auto op een plek waar aankomende bestuurders hem **niet op tijd kunnen zien**, dan moet je dat laten weten. Je hebt twee mogelijkheden:\n- Je zet je **alarmlichten** (waarschuwingsknipperlichten) aan.\n- Of je zet een **gevarendriehoek** neer, op **ongeveer 30 meter** van je auto. Je plaatst hem goed zichtbaar op de weg, aan de kant waar het verkeer vandaan komt dat gevaar loopt.\n\nKnipperen je alarmlichten, dan is de gevarendriehoek niet verplicht."
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "berm"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "berm"
+              }
+            ],
+            "lijnen": [
+              "geen",
+              "onderbroken",
+              "geen"
+            ],
+            "objecten": [
+              {
+                "x": 44,
+                "strook": 2,
+                "label": "Pech",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              },
+              {
+                "x": 4,
+                "strook": 2,
+                "label": "Auto",
+                "richting": "rechts"
+              }
+            ],
+            "maten": [
+              {
+                "van": 14,
+                "tot": 44,
+                "tekst": "ongeveer 30 m",
+                "strook": 2
+              }
+            ]
+          },
+          "onderschrift": "De gevarendriehoek staat ongeveer 30 meter vóór de auto met pech, aan de kant waar het verkeer vandaan komt."
+        },
+        {
+          "regel": "Een stilstaand motorvoertuig op meer dan twee wielen wordt aangeduid met een gevarendriehoek als aankomende bestuurders het niet op tijd kunnen zien. De driehoek staat goed zichtbaar op ongeveer 30 meter, in de richting van het verkeer waarvoor het voertuig gevaar oplevert. Dit hoeft niet als het knipperend waarschuwingslicht (alarmlicht) brandt.",
+          "bron": "RVV art. 58 lid 1, 2 en 3"
+        },
+        {
+          "tip": "De driehoek zet je dertig meter terug, aan de kant van het aankomende verkeer."
+        }
       ],
       "vragen": [
         {
@@ -168,16 +432,28 @@
         {
           "type": "mk",
           "vraag": "Deze auto staat 's nachts met pech stil op de vluchtstrook. Welke verlichting moet de bestuurder in elk geval voeren?",
-          "opties": ["Alleen de alarmlichten", "Stadslicht en achterlicht", "Geen, want de auto rijdt niet"],
+          "opties": [
+            "Alleen de alarmlichten",
+            "Stadslicht en achterlicht",
+            "Geen, want de auto rijdt niet"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "tijd": "nacht", "objecten": [ { "type": "auto", "x": "vluchtstrook", "z": 22, "kleur": "#8d99ae" } ], "snelheid": 90 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h9_06_nacht_pech_snelweg.jpg",
+            "snelheid": 90,
+            "alt": "Deze auto staat 's nachts met pech stil op de vluchtstrook. Welke verlichting mo"
+          },
           "uitleg": "Sta je 's nachts buiten de bebouwde kom stil op de rijbaan of op een vluchtstrook, dan moet je stadslicht en achterlicht voeren. Alarmlichten maken de gevarendriehoek overbodig, maar niet deze verlichting.",
           "bron": "RVV art. 38; RVV art. 58 lid 3"
         },
         {
           "type": "jn",
           "vraag": "Je staat met pech op een plek waar aankomende bestuurders je niet op tijd zien. Je alarmlichten knipperen. Ben je dan ook verplicht de gevarendriehoek neer te zetten?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
           "uitleg": "De gevarendriehoek is niet verplicht als je knipperend waarschuwingslicht (alarmlichten) voert.",
           "bron": "RVV art. 58 lid 1 en lid 3"
@@ -187,18 +463,57 @@
     {
       "titel": "Aanhangwagen en de lichten van fietsers",
       "blokken": [
-        { "tekst": "Trek je een **aanhangwagen**, dan moet die ook verlicht zijn. 's Nachts, en overdag bij ernstig belemmerd zicht, voert de aanhangwagen:\n- achterlicht\n- verlichting van de kentekenplaat achter\n- stadslicht, als de Regeling voertuigen dat voorschrijft\n\nStaat een aanhangwagen stil buiten de bebouwde kom op de rijbaan, of op een vluchtstrook langs een autosnelweg of autoweg? Dan voert hij 's nachts en bij slecht zicht ook achterlicht en het voorgeschreven stadslicht." },
-        { "regel": "Gekoppelde aanhangwagens voeren 's nachts en overdag bij ernstig belemmerd zicht achterlicht, verlichting van de achterkentekenplaat en het voorgeschreven stadslicht.", "bron": "RVV art. 33 en art. 39" },
-        { "tekst": "Ook **fietsers** moeten 's nachts en bij slecht zicht licht voeren. Zo herken je ze in het donker:\n- vóór een **wit of geel** licht (op de fiets of op de borst)\n- achter een **rood** licht (op de fiets of op de rug)\n\nDie lichten mogen **niet knipperen** en mogen anderen **niet verblinden**." },
-        { "regel": "Fietsers voeren 's nachts en bij ernstig belemmerd zicht vóór een wit of geel licht en achter een rood licht. Deze verlichting mag niet verblinden en niet knipperen.", "bron": "RVV art. 35 en art. 35a" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "tijd": "nacht", "fietspad": "rechts", "objecten": [ { "type": "fietser", "x": "fietspad", "z": 14 }, { "type": "fietser", "x": "tegen", "z": 26, "richting": "tegen" } ], "snelheid": 40, "alt": "Fietsers in het donker binnen de bebouwde kom" }, "onderschrift": "In het donker zie je een fietser vóór je aan zijn rode achterlicht, en een tegemoetkomende fietser aan zijn witte of gele voorlicht." },
-        { "letop": "Komt er 's nachts een fietser of voetganger tegemoet? Dat is ook een 'andere weggebruiker'. Je groot licht moet dan uit." }
+        {
+          "tekst": "Trek je een **aanhangwagen**, dan moet die ook verlicht zijn. 's Nachts, en overdag bij ernstig belemmerd zicht, voert de aanhangwagen:\n- achterlicht\n- verlichting van de kentekenplaat achter\n- stadslicht, als de Regeling voertuigen dat voorschrijft\n\nStaat een aanhangwagen stil buiten de bebouwde kom op de rijbaan, of op een vluchtstrook langs een autosnelweg of autoweg? Dan voert hij 's nachts en bij slecht zicht ook achterlicht en het voorgeschreven stadslicht."
+        },
+        {
+          "regel": "Gekoppelde aanhangwagens voeren 's nachts en overdag bij ernstig belemmerd zicht achterlicht, verlichting van de achterkentekenplaat en het voorgeschreven stadslicht.",
+          "bron": "RVV art. 33 en art. 39"
+        },
+        {
+          "tekst": "Ook **fietsers** moeten 's nachts en bij slecht zicht licht voeren. Zo herken je ze in het donker:\n- vóór een **wit of geel** licht (op de fiets of op de borst)\n- achter een **rood** licht (op de fiets of op de rug)\n\nDie lichten mogen **niet knipperen** en mogen anderen **niet verblinden**."
+        },
+        {
+          "regel": "Fietsers voeren 's nachts en bij ernstig belemmerd zicht vóór een wit of geel licht en achter een rood licht. Deze verlichting mag niet verblinden en niet knipperen.",
+          "bron": "RVV art. 35 en art. 35a"
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "tijd": "nacht",
+            "fietspad": "rechts",
+            "objecten": [
+              {
+                "type": "fietser",
+                "x": "fietspad",
+                "z": 14
+              },
+              {
+                "type": "fietser",
+                "x": "tegen",
+                "z": 26,
+                "richting": "tegen"
+              }
+            ],
+            "snelheid": 40,
+            "alt": "Fietsers in het donker binnen de bebouwde kom"
+          },
+          "onderschrift": "In het donker zie je een fietser vóór je aan zijn rode achterlicht, en een tegemoetkomende fietser aan zijn witte of gele voorlicht."
+        },
+        {
+          "letop": "Komt er 's nachts een fietser of voetganger tegemoet? Dat is ook een 'andere weggebruiker'. Je groot licht moet dan uit."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je rijdt 's nachts met een aanhangwagen achter je auto. Welke verlichting moet de aanhangwagen voeren?",
-          "opties": ["Achterlicht, verlichting van de kentekenplaat en het voorgeschreven stadslicht", "Geen, want de auto heeft al lichten", "Alleen een mistachterlicht"],
+          "opties": [
+            "Achterlicht, verlichting van de kentekenplaat en het voorgeschreven stadslicht",
+            "Geen, want de auto heeft al lichten",
+            "Alleen een mistachterlicht"
+          ],
           "antwoord": 0,
           "uitleg": "Een gekoppelde aanhangwagen voert 's nachts en bij slecht zicht achterlicht, verlichting van de achterkentekenplaat en het stadslicht dat de Regeling voertuigen voorschrijft.",
           "bron": "RVV art. 33"
@@ -206,9 +521,25 @@
         {
           "type": "jn",
           "vraag": "Het is nacht. Je ziet een fietser met een rood knipperend achterlicht. Is dat toegestaan?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "tijd": "nacht", "fietspad": "rechts", "objecten": [ { "type": "fietser", "x": "fietspad", "z": 13 } ], "snelheid": 40 },
+          "beeld": {
+            "type": "zicht",
+            "weg": "binnen",
+            "tijd": "nacht",
+            "fietspad": "rechts",
+            "objecten": [
+              {
+                "type": "fietser",
+                "x": "fietspad",
+                "z": 13
+              }
+            ],
+            "snelheid": 40
+          },
           "uitleg": "Het voor- en achterlicht van een fiets mag niet knipperen. Het achterlicht moet rood zijn en voortdurend zichtbaar blijven voor verkeer van achteren.",
           "bron": "RVV art. 35 lid 4; RVV art. 35a lid 2"
         }

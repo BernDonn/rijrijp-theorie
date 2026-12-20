@@ -5,29 +5,72 @@
     {
       "titel": "Altijd kunnen stoppen: pas je snelheid aan",
       "blokken": [
-        { "tekst": "Een maximumsnelheid is een **bovengrens**. Het is geen opdracht om zo hard te rijden. Vaak moet je langzamer.\n\nJe kijkt steeds hoe ver je de weg kunt overzien en of die weg vrij is. Denk aan mist, regen, donker, een bocht, een heuvel of geparkeerde auto's waar iemand achter kan staan. Kun je ver kijken, dan kun je sneller rijden. Zie je weinig, dan rijd je langzaam." },
-        { "regel": "Je moet je voertuig altijd tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is.", "bron": "RVV art. 19" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "weer": "mist", "midden": "onderbroken", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 30, "kleur": "#8d99ae" } ], "snelheid": 50, "alt": "Weg buiten de bebouwde kom in de mist" }, "onderschrift": "In de mist zie je maar een klein stuk van de weg. Je rijdt dan veel langzamer dan 80 km/u." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 10, "kleur": "#6d597a" }, { "type": "auto", "x": "parkeerstrook", "z": 17, "kleur": "#2a9d8f" }, { "type": "kind", "x": "stoep", "z": 15 } ], "snelheid": 30, "alt": "Straat met geparkeerde auto's en een kind op de stoep" }, "onderschrift": "Tussen geparkeerde auto's kan een kind de straat op lopen. Rijd zo dat je op tijd kunt stoppen." },
-        { "letop": "Op het examen staat vaak een snelheid op een bord, terwijl de situatie vraagt om langzamer te rijden. Mist, een bocht of spelende kinderen? Dan is de maximumsnelheid niet de goede snelheid." },
-        { "tip": "Zien = stoppen: wat je niet kunt overzien, rijd je niet blind in." }
+        {
+          "tekst": "Een maximumsnelheid is een **bovengrens**. Het is geen opdracht om zo hard te rijden. Vaak moet je langzamer.\n\nJe kijkt steeds hoe ver je de weg kunt overzien en of die weg vrij is. Denk aan mist, regen, donker, een bocht, een heuvel of geparkeerde auto's waar iemand achter kan staan. Kun je ver kijken, dan kun je sneller rijden. Zie je weinig, dan rijd je langzaam."
+        },
+        {
+          "regel": "Je moet je voertuig altijd tot stilstand kunnen brengen binnen de afstand die je kunt overzien en die vrij is.",
+          "bron": "RVV art. 19"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
+            "snelheid": 50,
+            "alt": "Weg buiten de bebouwde kom in de mist"
+          },
+          "onderschrift": "In de mist zie je maar een klein stuk van de weg. Je rijdt dan veel langzamer dan 80 km/u."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_02_kinderen_stoep.jpg",
+            "snelheid": 30,
+            "alt": "Straat met geparkeerde auto's en een kind op de stoep"
+          },
+          "onderschrift": "Tussen geparkeerde auto's kan een kind de straat op lopen. Rijd zo dat je op tijd kunt stoppen."
+        },
+        {
+          "letop": "Op het examen staat vaak een snelheid op een bord, terwijl de situatie vraagt om langzamer te rijden. Mist, een bocht of spelende kinderen? Dan is de maximumsnelheid niet de goede snelheid."
+        },
+        {
+          "tip": "Zien = stoppen: wat je niet kunt overzien, rijd je niet blind in."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je rijdt buiten de bebouwde kom op een weg waar 80 km/u mag. Het is mistig. Je kunt ongeveer 50 meter ver kijken. Hoe hard mag je rijden?",
-          "opties": ["80 km/u, want dat is de maximumsnelheid", "Zo hard dat je binnen 50 meter kunt stoppen", "Precies 50 km/u, want dat is de mistlimiet"],
+          "opties": [
+            "80 km/u, want dat is de maximumsnelheid",
+            "Zo hard dat je binnen 50 meter kunt stoppen",
+            "Precies 50 km/u, want dat is de mistlimiet"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "weer": "mist", "midden": "onderbroken", "snelheid": 60 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_01_mist_buiten.jpg",
+            "snelheid": 60,
+            "alt": "Je rijdt buiten de bebouwde kom op een weg waar 80 km/u mag. Het is mistig. Je k"
+          },
           "uitleg": "Je moet altijd kunnen stoppen binnen de afstand die je kunt overzien en die vrij is. Een vaste 'mistlimiet' bestaat niet; je past je snelheid aan wat je kunt zien.",
           "bron": "RVV art. 19"
         },
         {
           "type": "gevaar",
           "vraag": "Je rijdt binnen de bebouwde kom. Rechts staan geparkeerde auto's. Op de stoep spelen kinderen. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 11, "kleur": "#e9c46a" }, { "type": "auto", "x": "parkeerstrook", "z": 19, "kleur": "#3a86ff" }, { "type": "kind", "x": "stoep", "z": 22 }, { "type": "kind", "x": "stoep", "z": 24 } ], "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_02_kinderen_stoep.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt binnen de bebouwde kom. Rechts staan geparkeerde auto's. Op de stoep sp"
+          },
           "uitleg": "De kinderen staan nog op de stoep, maar kunnen ineens de straat op rennen. Dat is een mogelijk gevaar. Je laat het gas los, zodat je op tijd kunt stoppen als dat nodig is.",
           "bron": "RVV art. 19"
         }
@@ -36,12 +79,47 @@
     {
       "titel": "Binnen de bebouwde kom: 50 km/u",
       "blokken": [
-        { "tekst": "Binnen de bebouwde kom is de maximumsnelheid voor motorvoertuigen, zoals jouw personenauto, **50 km/u**. Dat geldt ook als er geen enkel snelheidsbord staat.\n\nWaar de bebouwde kom begint, staat bord **H1** met de naam van de plaats. Bij het einde staat bord **H2**." },
-        { "regel": "Binnen de bebouwde kom geldt voor motorvoertuigen een maximumsnelheid van 50 km/u.", "bron": "RVV art. 20 onderdeel a" },
-        { "beeld": { "type": "borden", "items": [ { "code": "H1", "waarde": "Rijrijp", "tekst": "Begin bebouwde kom" }, { "code": "H2", "waarde": "Rijrijp", "tekst": "Einde bebouwde kom" } ] }, "onderschrift": "Deze borden geven het begin en het einde van de bebouwde kom aan." },
-        { "regel": "De gemeenteraad stelt de grenzen van de bebouwde kom vast. De gemeente geeft die grenzen langs de weg aan.", "bron": "WVW art. 20a en 156a; Bijlage 1 RVV, borden H1 en H2" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "rechts", "borden": [ { "code": "H1", "waarde": "Rijrijp", "z": 13 } ], "snelheid": 50, "alt": "Bord H1 aan het begin van de bebouwde kom" }, "onderschrift": "Na bord H1 rijd je binnen de bebouwde kom. Zonder andere borden mag je maximaal 50 km/u." },
-        { "letop": "Borden kunnen binnen de bebouwde kom een andere snelheid aangeven: lager, bijvoorbeeld 30 km/u, of hoger, bijvoorbeeld 70 km/u. Het bord gaat dan voor de algemene regel van 50 km/u." }
+        {
+          "tekst": "Binnen de bebouwde kom is de maximumsnelheid voor motorvoertuigen, zoals jouw personenauto, **50 km/u**. Dat geldt ook als er geen enkel snelheidsbord staat.\n\nWaar de bebouwde kom begint, staat bord **H1** met de naam van de plaats. Bij het einde staat bord **H2**."
+        },
+        {
+          "regel": "Binnen de bebouwde kom geldt voor motorvoertuigen een maximumsnelheid van 50 km/u.",
+          "bron": "RVV art. 20 onderdeel a"
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "H1",
+                "waarde": "Rijrijp",
+                "tekst": "Begin bebouwde kom"
+              },
+              {
+                "code": "H2",
+                "waarde": "Rijrijp",
+                "tekst": "Einde bebouwde kom"
+              }
+            ]
+          },
+          "onderschrift": "Deze borden geven het begin en het einde van de bebouwde kom aan."
+        },
+        {
+          "regel": "De gemeenteraad stelt de grenzen van de bebouwde kom vast. De gemeente geeft die grenzen langs de weg aan.",
+          "bron": "WVW art. 20a en 156a; Bijlage 1 RVV, borden H1 en H2"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_03_kom_begin.jpg",
+            "snelheid": 50,
+            "alt": "Bord H1 aan het begin van de bebouwde kom"
+          },
+          "onderschrift": "Na bord H1 rijd je binnen de bebouwde kom. Zonder andere borden mag je maximaal 50 km/u."
+        },
+        {
+          "letop": "Borden kunnen binnen de bebouwde kom een andere snelheid aangeven: lager, bijvoorbeeld 30 km/u, of hoger, bijvoorbeeld 70 km/u. Het bord gaat dan voor de algemene regel van 50 km/u."
+        }
       ],
       "vragen": [
         {
@@ -49,16 +127,29 @@
           "vraag": "Je rijdt met je personenauto in deze straat binnen de bebouwde kom. Je ziet geen snelheidsborden. Wat is je maximumsnelheid?",
           "antwoord": 50,
           "eenheid": "km/u",
-          "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 14, "kleur": "#8338ec" } ], "snelheid": 40 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+            "snelheid": 40,
+            "alt": "Je rijdt met je personenauto in deze straat binnen de bebouwde kom. Je ziet geen"
+          },
           "uitleg": "Binnen de bebouwde kom geldt voor motorvoertuigen 50 km/u, als borden niets anders aangeven.",
           "bron": "RVV art. 20 onderdeel a"
         },
         {
           "type": "jn",
           "vraag": "Je rijdt voorbij dit bord. Daarna volgt een gewone weg, geen autoweg of autosnelweg. Er staan geen andere borden en de weg is vrij en overzichtelijk. Mag je hier 80 km/u rijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "borden": [ { "code": "H2", "waarde": "Rijrijp", "z": 12 } ], "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_05_kom_einde.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt voorbij dit bord. Daarna volgt een gewone weg, geen autoweg of autosnel"
+          },
           "uitleg": "Bord H2 betekent: einde bebouwde kom. Buiten de bebouwde kom mag je op een gewone weg maximaal 80 km/u.",
           "bron": "Bijlage 1 RVV, bord H2; RVV art. 21 onderdeel a"
         }
@@ -67,12 +158,53 @@
     {
       "titel": "Buiten de bebouwde kom: 80, 100 of 130 km/u",
       "blokken": [
-        { "tekst": "Buiten de bebouwde kom hangt je maximumsnelheid af van het soort weg:\n- **gewone weg**: 80 km/u\n- **autoweg** (begint bij bord G3): 100 km/u\n- **autosnelweg** (begint bij bord G1): 130 km/u\n\nDit zijn de snelheden als er geen snelheidsborden staan. Geven borden een lagere snelheid aan, dan volg je die borden." },
-        { "regel": "Buiten de bebouwde kom geldt voor motorvoertuigen een maximumsnelheid van 130 km/u op autosnelwegen, 100 km/u op autowegen en 80 km/u op andere wegen.", "bron": "RVV art. 21 onderdeel a" },
-        { "beeld": { "type": "borden", "items": [ { "code": "G1", "tekst": "Autosnelweg: 130 km/u" }, { "code": "G2", "tekst": "Einde autosnelweg" }, { "code": "G3", "tekst": "Autoweg: 100 km/u" }, { "code": "G4", "tekst": "Einde autoweg" } ] }, "onderschrift": "Zonder snelheidsborden: 130 km/u na G1 en 100 km/u na G3." },
-        { "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "rijstrook": 1, "strookLijn": "onderbroken", "borden": [ { "code": "G1", "z": 14 } ], "objecten": [ { "type": "auto", "x": "links", "z": 30, "kleur": "#e63946" } ], "snelheid": 120, "alt": "Bord G1 langs de autosnelweg" }, "onderschrift": "Na bord G1 rijd je op de autosnelweg. Zonder snelheidsborden mag je hier 130 km/u." },
-        { "regel": "Op de autosnelweg mag je alleen rijden met een motorvoertuig dat minstens 60 km/u mag én kan rijden. Op de autoweg is dat minstens 50 km/u.", "bron": "RVV art. 42" },
-        { "tip": "50 - 80 - 100 - 130: kom, buiten, autoweg, snelweg. Elke stap een trede hoger." }
+        {
+          "tekst": "Buiten de bebouwde kom hangt je maximumsnelheid af van het soort weg:\n- **gewone weg**: 80 km/u\n- **autoweg** (begint bij bord G3): 100 km/u\n- **autosnelweg** (begint bij bord G1): 130 km/u\n\nDit zijn de snelheden als er geen snelheidsborden staan. Geven borden een lagere snelheid aan, dan volg je die borden."
+        },
+        {
+          "regel": "Buiten de bebouwde kom geldt voor motorvoertuigen een maximumsnelheid van 130 km/u op autosnelwegen, 100 km/u op autowegen en 80 km/u op andere wegen.",
+          "bron": "RVV art. 21 onderdeel a"
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "G1",
+                "tekst": "Autosnelweg: 130 km/u"
+              },
+              {
+                "code": "G2",
+                "tekst": "Einde autosnelweg"
+              },
+              {
+                "code": "G3",
+                "tekst": "Autoweg: 100 km/u"
+              },
+              {
+                "code": "G4",
+                "tekst": "Einde autoweg"
+              }
+            ]
+          },
+          "onderschrift": "Zonder snelheidsborden: 130 km/u na G1 en 100 km/u na G3."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_06_snelweg_g1.jpg",
+            "snelheid": 120,
+            "alt": "Bord G1 langs de autosnelweg"
+          },
+          "onderschrift": "Na bord G1 rijd je op de autosnelweg. Zonder snelheidsborden mag je hier 130 km/u."
+        },
+        {
+          "regel": "Op de autosnelweg mag je alleen rijden met een motorvoertuig dat minstens 60 km/u mag én kan rijden. Op de autoweg is dat minstens 50 km/u.",
+          "bron": "RVV art. 42"
+        },
+        {
+          "tip": "50 - 80 - 100 - 130: kom, buiten, autoweg, snelweg. Elke stap een trede hoger."
+        }
       ],
       "vragen": [
         {
@@ -80,16 +212,30 @@
           "vraag": "Je rijdt buiten de bebouwde kom en passeert dit bord. Er staan geen snelheidsborden. Wat is je maximumsnelheid?",
           "antwoord": 100,
           "eenheid": "km/u",
-          "beeld": { "type": "zicht", "weg": "buiten", "midden": "dubbel", "borden": [ { "code": "G3", "z": 12 } ], "snelheid": 80 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_07_autoweg_g3.jpg",
+            "snelheid": 80,
+            "alt": "Je rijdt buiten de bebouwde kom en passeert dit bord. Er staan geen snelheidsbor"
+          },
           "uitleg": "Bord G3 betekent: autoweg. Buiten de bebouwde kom mag je op een autoweg maximaal 100 km/u.",
           "bron": "RVV art. 21 onderdeel a; Bijlage 1 RVV, bord G3"
         },
         {
           "type": "mk",
           "vraag": "Je rijdt met je personenauto op de autosnelweg. Er staan geen borden met een maximumsnelheid. Hoe hard mag je maximaal?",
-          "opties": ["100 km/u", "120 km/u", "130 km/u"],
+          "opties": [
+            "100 km/u",
+            "120 km/u",
+            "130 km/u"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "strookLijn": "onderbroken", "borden": [ { "code": "G1", "z": 15 } ], "snelheid": 100 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_06_snelweg_g1.jpg",
+            "snelheid": 100,
+            "alt": "Je rijdt met je personenauto op de autosnelweg. Er staan geen borden met een max"
+          },
           "uitleg": "Op een autosnelweg geldt voor motorvoertuigen een maximumsnelheid van 130 km/u, als er geen borden met een andere snelheid staan.",
           "bron": "RVV art. 21 onderdeel a"
         }
@@ -98,29 +244,90 @@
     {
       "titel": "Snelheidsborden: maximum en advies",
       "blokken": [
-        { "tekst": "Met borden kan een andere snelheid gelden dan de algemene regel. Er zijn vijf borden met een snelheid:\n- **A1**: maximumsnelheid. Harder rijden dan het getal mag niet.\n- **A2**: einde maximumsnelheid.\n- **A3**: maximumsnelheid op een elektronisch signaleringsbord (een matrixbord).\n- **A4**: adviessnelheid.\n- **A5**: einde adviessnelheid." },
-        { "beeld": { "type": "borden", "items": [ { "code": "A1", "waarde": 60, "tekst": "Maximumsnelheid 60 km/u" }, { "code": "A2", "waarde": 60, "tekst": "Einde maximumsnelheid 60 km/u" }, { "code": "A4", "waarde": 70, "tekst": "Adviessnelheid 70 km/u" }, { "code": "A5", "waarde": 70, "tekst": "Einde adviessnelheid 70 km/u" } ] }, "onderschrift": "Rond bord met rode rand: verbod. Blauw vierkant bord: advies." },
-        { "regel": "Je moet je houden aan verkeerstekens die een gebod of verbod geven. Verkeerstekens gaan boven de verkeersregels.", "bron": "RVV art. 62 en 63; Bijlage 1 RVV, borden A1 tot en met A5" },
-        { "tekst": "Na bord **A2** geldt weer de snelheid die bij die weg hoort, bijvoorbeeld 80 km/u op een gewone weg buiten de bebouwde kom.\n\nBord **A4** is een advies, geen verbod. De maximumsnelheid blijft gelden. Het advies vertelt je welke snelheid op dat stuk weg verstandig is, bijvoorbeeld vóór een bocht." },
-        { "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "borden": [ { "code": "A1", "waarde": 60, "z": 12 } ], "snelheid": 60, "alt": "Bord A1 met 60 langs een weg buiten de bebouwde kom" }, "onderschrift": "Buiten de bebouwde kom, maar bord A1 zegt 60: je mag hier niet harder dan 60 km/u." },
-        { "letop": "Verwar A1 en A4 niet. A1 (rond, rode rand) is een verbod: harder rijden mag niet. A4 (blauw, vierkant) is een advies. Beide getallen zijn geen minimum." }
+        {
+          "tekst": "Met borden kan een andere snelheid gelden dan de algemene regel. Er zijn vijf borden met een snelheid:\n- **A1**: maximumsnelheid. Harder rijden dan het getal mag niet.\n- **A2**: einde maximumsnelheid.\n- **A3**: maximumsnelheid op een elektronisch signaleringsbord (een matrixbord).\n- **A4**: adviessnelheid.\n- **A5**: einde adviessnelheid."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "A1",
+                "waarde": 60,
+                "tekst": "Maximumsnelheid 60 km/u"
+              },
+              {
+                "code": "A2",
+                "waarde": 60,
+                "tekst": "Einde maximumsnelheid 60 km/u"
+              },
+              {
+                "code": "A4",
+                "waarde": 70,
+                "tekst": "Adviessnelheid 70 km/u"
+              },
+              {
+                "code": "A5",
+                "waarde": 70,
+                "tekst": "Einde adviessnelheid 70 km/u"
+              }
+            ]
+          },
+          "onderschrift": "Rond bord met rode rand: verbod. Blauw vierkant bord: advies."
+        },
+        {
+          "regel": "Je moet je houden aan verkeerstekens die een gebod of verbod geven. Verkeerstekens gaan boven de verkeersregels.",
+          "bron": "RVV art. 62 en 63; Bijlage 1 RVV, borden A1 tot en met A5"
+        },
+        {
+          "tekst": "Na bord **A2** geldt weer de snelheid die bij die weg hoort, bijvoorbeeld 80 km/u op een gewone weg buiten de bebouwde kom.\n\nBord **A4** is een advies, geen verbod. De maximumsnelheid blijft gelden. Het advies vertelt je welke snelheid op dat stuk weg verstandig is, bijvoorbeeld vóór een bocht."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_07_buiten_60.jpg",
+            "snelheid": 60,
+            "alt": "Bord A1 met 60 langs een weg buiten de bebouwde kom"
+          },
+          "onderschrift": "Buiten de bebouwde kom, maar bord A1 zegt 60: je mag hier niet harder dan 60 km/u."
+        },
+        {
+          "letop": "Verwar A1 en A4 niet. A1 (rond, rode rand) is een verbod: harder rijden mag niet. A4 (blauw, vierkant) is een advies. Beide getallen zijn geen minimum."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je ziet dit blauwe bord langs de weg. Wat betekent het?",
-          "opties": ["Maximumsnelheid 70 km/u", "Einde maximumsnelheid 70 km/u", "Adviessnelheid 70 km/u"],
+          "opties": [
+            "Maximumsnelheid 70 km/u",
+            "Einde maximumsnelheid 70 km/u",
+            "Adviessnelheid 70 km/u"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "borden": [ { "code": "A4", "waarde": 70, "z": 9, "groot": true } ], "snelheid": 80 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_08_advies_70.jpg",
+            "snelheid": 80,
+            "alt": "Je ziet dit blauwe bord langs de weg. Wat betekent het?"
+          },
           "uitleg": "Dit is bord A4: adviessnelheid. Het is geen verbod, maar het geeft aan welke snelheid hier verstandig is.",
           "bron": "Bijlage 1 RVV, bord A4"
         },
         {
           "type": "jn",
           "vraag": "Je rijdt buiten de bebouwde kom op een gewone weg. Mag je hier 80 km/u rijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "borden": [ { "code": "A1", "waarde": 60, "z": 11 } ], "snelheid": 70 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_07_buiten_60.jpg",
+            "snelheid": 70,
+            "alt": "Je rijdt buiten de bebouwde kom op een gewone weg. Mag je hier 80 km/u rijden?"
+          },
           "uitleg": "Bord A1 geeft een maximumsnelheid van 60 km/u aan. Een bord gaat boven de algemene regel van 80 km/u.",
           "bron": "Bijlage 1 RVV, bord A1; RVV art. 62 en 63"
         }
@@ -129,28 +336,63 @@
     {
       "titel": "Twee snelheden in beeld? De laagste geldt",
       "blokken": [
-        { "tekst": "Op de autosnelweg hangen vaak **matrixborden** boven de rijstroken. Dat zijn elektronische signaleringsborden. Er kan een maximumsnelheid op staan (bord A3). Staat er een snelheid boven jouw rijstrook, dan mag je die rijstrook gebruiken, maar niet sneller dan dat getal.\n\nSoms staat er langs de weg een bord met een andere snelheid dan op het matrixbord. Dan geldt altijd de **laagste** snelheid." },
-        { "regel": "Geven een bord langs de weg en een elektronisch signaleringsbord allebei een maximumsnelheid aan, dan geldt de laagste.", "bron": "RVV art. 63b lid 2" },
-        { "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "rijstrook": 1, "strookLijn": "onderbroken", "borden": [ { "code": "A1", "waarde": 100, "z": 14 } ], "portaal": { "z": 45, "borden": [ { "tekst": "80" }, { "tekst": "80" } ] }, "snelheid": 80, "alt": "Bord A1 met 100 en matrixborden met 80" }, "onderschrift": "Langs de weg 100, boven de rijstroken 80: je mag maximaal 80 km/u." },
-        { "regel": "Bij rijstrooklichten betekent een maximumsnelheid (bord A3): de rijstrook mag worden gebruikt. Een rood kruis betekent: de rijstrook mag niet worden gebruikt.", "bron": "RVV art. 73" },
-        { "tip": "Twee snelheden in beeld? Kies altijd het kleinste getal." }
+        {
+          "tekst": "Op de autosnelweg hangen vaak **matrixborden** boven de rijstroken. Dat zijn elektronische signaleringsborden. Er kan een maximumsnelheid op staan (bord A3). Staat er een snelheid boven jouw rijstrook, dan mag je die rijstrook gebruiken, maar niet sneller dan dat getal.\n\nSoms staat er langs de weg een bord met een andere snelheid dan op het matrixbord. Dan geldt altijd de **laagste** snelheid."
+        },
+        {
+          "regel": "Geven een bord langs de weg en een elektronisch signaleringsbord allebei een maximumsnelheid aan, dan geldt de laagste.",
+          "bron": "RVV art. 63b lid 2"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_10_snelweg_80.jpg",
+            "snelheid": 80,
+            "alt": "Bord A1 met 100 en matrixborden met 80"
+          },
+          "onderschrift": "Langs de weg 100, boven de rijstroken 80: je mag maximaal 80 km/u."
+        },
+        {
+          "regel": "Bij rijstrooklichten betekent een maximumsnelheid (bord A3): de rijstrook mag worden gebruikt. Een rood kruis betekent: de rijstrook mag niet worden gebruikt.",
+          "bron": "RVV art. 73"
+        },
+        {
+          "tip": "Twee snelheden in beeld? Kies altijd het kleinste getal."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Langs de weg staat een bord met 100. Boven jouw rijstrook staat 70 op het matrixbord. Hoe hard mag je maximaal?",
-          "opties": ["100 km/u", "70 km/u", "85 km/u"],
+          "opties": [
+            "100 km/u",
+            "70 km/u",
+            "85 km/u"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "rijstrook": 1, "strookLijn": "onderbroken", "borden": [ { "code": "A1", "waarde": 100, "z": 13 } ], "portaal": { "z": 45, "borden": [ { "tekst": "70" }, { "tekst": "70" } ] }, "snelheid": 90 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_09_matrix_100_70.jpg",
+            "snelheid": 90,
+            "alt": "Langs de weg staat een bord met 100. Boven jouw rijstrook staat 70 op het matrix"
+          },
           "uitleg": "Geven een gewoon bord en een matrixbord allebei een maximumsnelheid aan, dan geldt de laagste: 70 km/u.",
           "bron": "RVV art. 63b lid 2"
         },
         {
           "type": "jn",
           "vraag": "Langs de weg staat een bord met 80. Boven jouw rijstrook staat 100 op het matrixbord. Mag je 100 km/u rijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "rijstrook": 1, "strookLijn": "onderbroken", "borden": [ { "code": "A1", "waarde": 80, "z": 13 } ], "portaal": { "z": 45, "borden": [ { "tekst": "100" }, { "tekst": "100" } ] }, "snelheid": 80 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_10_snelweg_80.jpg",
+            "snelheid": 80,
+            "alt": "Langs de weg staat een bord met 80. Boven jouw rijstrook staat 100 op het matrix"
+          },
           "uitleg": "Ook als het matrixbord de hoogste snelheid aangeeft, geldt de laagste van de twee. Je mag hier dus maximaal 80 km/u.",
           "bron": "RVV art. 63b lid 2"
         }
@@ -159,12 +401,33 @@
     {
       "titel": "Met een aanhangwagen: maximaal 90 km/u",
       "blokken": [
-        { "tekst": "Trek je met je personenauto een aanhangwagen, bijvoorbeeld een caravan, dan mag je nooit sneller dan **90 km/u**. Dat geldt voor een aanhangwagen met een toegestane maximummassa van niet meer dan 3500 kg. Ook op de autosnelweg, waar 130 km/u mag, blijft 90 km/u jouw grens.\n\nGeldt er op de weg een lagere snelheid, dan houd je je aan die lagere snelheid. Binnen de bebouwde kom blijft het dus 50 km/u." },
-        { "regel": "Personenauto's met een aanhangwagen met een toegestane maximummassa van niet meer dan 3500 kg mogen maximaal 90 km/u, voor zover er geen lagere maximumsnelheid geldt.", "bron": "RVV art. 22 onderdeel e" },
-        { "regel": "Geeft een bord een hogere snelheid aan dan voor jouw voertuig is toegestaan, dan geldt de laagste snelheid.", "bron": "RVV art. 63b lid 1" },
-        { "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "strookLijn": "onderbroken", "borden": [ { "code": "A1", "waarde": 130, "z": 14 } ], "objecten": [ { "type": "vrachtwagen", "x": "rijstrook", "z": 32 } ], "snelheid": 90, "alt": "Autosnelweg met bord A1 130" }, "onderschrift": "Het bord zegt 130. Met een aanhangwagen mag jij toch maximaal 90 km/u." },
-        { "regel": "Ook voor andere voertuigen gelden eigen maximumsnelheden. Vrachtauto's en de meeste autobussen mogen niet sneller dan 80 km/u.", "bron": "RVV art. 22 onderdeel a" },
-        { "tip": "Aanhanger erachter? Negentig is je plafond, wat het bord ook zegt." }
+        {
+          "tekst": "Trek je met je personenauto een aanhangwagen, bijvoorbeeld een caravan, dan mag je nooit sneller dan **90 km/u**. Dat geldt voor een aanhangwagen met een toegestane maximummassa van niet meer dan 3500 kg. Ook op de autosnelweg, waar 130 km/u mag, blijft 90 km/u jouw grens.\n\nGeldt er op de weg een lagere snelheid, dan houd je je aan die lagere snelheid. Binnen de bebouwde kom blijft het dus 50 km/u."
+        },
+        {
+          "regel": "Personenauto's met een aanhangwagen met een toegestane maximummassa van niet meer dan 3500 kg mogen maximaal 90 km/u, voor zover er geen lagere maximumsnelheid geldt.",
+          "bron": "RVV art. 22 onderdeel e"
+        },
+        {
+          "regel": "Geeft een bord een hogere snelheid aan dan voor jouw voertuig is toegestaan, dan geldt de laagste snelheid.",
+          "bron": "RVV art. 63b lid 1"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_10_snelweg_130.jpg",
+            "snelheid": 90,
+            "alt": "Autosnelweg met bord A1 130"
+          },
+          "onderschrift": "Het bord zegt 130. Met een aanhangwagen mag jij toch maximaal 90 km/u."
+        },
+        {
+          "regel": "Ook voor andere voertuigen gelden eigen maximumsnelheden. Vrachtauto's en de meeste autobussen mogen niet sneller dan 80 km/u.",
+          "bron": "RVV art. 22 onderdeel a"
+        },
+        {
+          "tip": "Aanhanger erachter? Negentig is je plafond, wat het bord ook zegt."
+        }
       ],
       "vragen": [
         {
@@ -172,16 +435,30 @@
           "vraag": "Je trekt met je personenauto een caravan met een toegestane maximummassa van 1000 kg. Je rijdt op deze autosnelweg. Wat is je maximumsnelheid?",
           "antwoord": 90,
           "eenheid": "km/u",
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "rijstrook": 1, "strookLijn": "onderbroken", "borden": [ { "code": "A1", "waarde": 130, "z": 12 } ], "snelheid": 85 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_10_snelweg_130.jpg",
+            "snelheid": 85,
+            "alt": "Je trekt met je personenauto een caravan met een toegestane maximummassa van 100"
+          },
           "uitleg": "Met een aanhangwagen tot 3500 kg toegestane maximummassa mag je nooit sneller dan 90 km/u. Het bord geeft een hogere snelheid aan, maar dan geldt de laagste.",
           "bron": "RVV art. 22 onderdeel e; art. 63b lid 1"
         },
         {
           "type": "mk",
           "vraag": "Je rijdt met een aanhangwagen (toegestane maximummassa 750 kg) binnen de bebouwde kom. Er staan geen snelheidsborden. Hoe hard mag je maximaal?",
-          "opties": ["90 km/u", "50 km/u", "30 km/u"],
+          "opties": [
+            "90 km/u",
+            "50 km/u",
+            "30 km/u"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "rechts", "snelheid": 40 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_04_straat_binnen.jpg",
+            "snelheid": 40,
+            "alt": "Je rijdt met een aanhangwagen (toegestane maximummassa 750 kg) binnen de bebouwd"
+          },
           "uitleg": "De 90 km/u voor een auto met aanhangwagen is een bovengrens. Geldt er een lagere maximumsnelheid, dan houd je je daaraan. Binnen de bebouwde kom is dat 50 km/u.",
           "bron": "RVV art. 20 onderdeel a en art. 22 onderdeel e"
         }
@@ -190,12 +467,44 @@
     {
       "titel": "In een erf: maximaal 15 km/u",
       "blokken": [
-        { "tekst": "Een **erf** begint bij bord **G5** en eindigt bij bord **G6**. In een erf mogen voetgangers de hele breedte van de weg gebruiken. Je kunt dus overal mensen en spelende kinderen op straat tegenkomen.\n\nDaarom mag je in een erf niet sneller rijden dan **15 km/u**." },
-        { "regel": "Voetgangers mogen wegen in een erf over de volle breedte gebruiken. Bestuurders mogen in een erf niet sneller rijden dan 15 km/u.", "bron": "RVV art. 44 en 45" },
-        { "beeld": { "type": "borden", "items": [ { "code": "G5", "tekst": "Erf: maximaal 15 km/u" }, { "code": "G6", "tekst": "Einde erf" } ] }, "onderschrift": "Begin en einde van een erf." },
-        { "beeld": { "type": "zicht", "weg": "erf", "tegen": false, "borden": [ { "code": "G5", "z": 10 } ], "objecten": [ { "type": "kind", "x": 1, "z": 20 }, { "type": "voetganger", "x": -2, "z": 26, "richting": "tegen" } ], "snelheid": 15, "alt": "Erf met een spelend kind en een voetganger op straat" }, "onderschrift": "In een erf lopen voetgangers over de hele weg. Je rijdt niet sneller dan 15 km/u." },
-        { "letop": "Staat er in een erf toch een bord met een hogere snelheid, dan geldt de laagste: 15 km/u." },
-        { "tip": "Erf = wandeltempo-plus: 15 km/u, want voetgangers mogen er overal lopen." }
+        {
+          "tekst": "Een **erf** begint bij bord **G5** en eindigt bij bord **G6**. In een erf mogen voetgangers de hele breedte van de weg gebruiken. Je kunt dus overal mensen en spelende kinderen op straat tegenkomen.\n\nDaarom mag je in een erf niet sneller rijden dan **15 km/u**."
+        },
+        {
+          "regel": "Voetgangers mogen wegen in een erf over de volle breedte gebruiken. Bestuurders mogen in een erf niet sneller rijden dan 15 km/u.",
+          "bron": "RVV art. 44 en 45"
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "G5",
+                "tekst": "Erf: maximaal 15 km/u"
+              },
+              {
+                "code": "G6",
+                "tekst": "Einde erf"
+              }
+            ]
+          },
+          "onderschrift": "Begin en einde van een erf."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_11_erf_g5.jpg",
+            "snelheid": 15,
+            "alt": "Erf met een spelend kind en een voetganger op straat"
+          },
+          "onderschrift": "In een erf lopen voetgangers over de hele weg. Je rijdt niet sneller dan 15 km/u."
+        },
+        {
+          "letop": "Staat er in een erf toch een bord met een hogere snelheid, dan geldt de laagste: 15 km/u."
+        },
+        {
+          "tip": "Erf = wandeltempo-plus: 15 km/u, want voetgangers mogen er overal lopen."
+        }
       ],
       "vragen": [
         {
@@ -203,16 +512,30 @@
           "vraag": "Je rijdt deze straat in. Hoe hard mag je hier maximaal rijden?",
           "antwoord": 15,
           "eenheid": "km/u",
-          "beeld": { "type": "zicht", "weg": "erf", "tegen": false, "borden": [ { "code": "G5", "z": 10, "groot": true } ], "snelheid": 20 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_11_erf_g5.jpg",
+            "snelheid": 20,
+            "alt": "Je rijdt deze straat in. Hoe hard mag je hier maximaal rijden?"
+          },
           "uitleg": "Bord G5 betekent: erf. In een erf mag je niet sneller rijden dan 15 km/u.",
           "bron": "RVV art. 45; Bijlage 1 RVV, bord G5"
         },
         {
           "type": "mk",
           "vraag": "Waarom mag je in een erf maar 15 km/u rijden?",
-          "opties": ["Omdat voetgangers in een erf de hele breedte van de weg mogen gebruiken", "Omdat je in een erf nooit mag parkeren", "Omdat in een erf alleen fietsers mogen rijden"],
+          "opties": [
+            "Omdat voetgangers in een erf de hele breedte van de weg mogen gebruiken",
+            "Omdat je in een erf nooit mag parkeren",
+            "Omdat in een erf alleen fietsers mogen rijden"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "erf", "tegen": false, "objecten": [ { "type": "voetganger", "x": 0, "z": 18, "richting": "links" } ], "snelheid": 15 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_11_erf_g5.jpg",
+            "snelheid": 15,
+            "alt": "Waarom mag je in een erf maar 15 km/u rijden?"
+          },
           "uitleg": "In een erf mogen voetgangers over de volle breedte van de weg lopen. Daarom geldt er een lage maximumsnelheid van 15 km/u.",
           "bron": "RVV art. 44 en 45"
         }

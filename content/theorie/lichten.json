@@ -5,31 +5,90 @@
     {
       "titel": "Rood, geel en groen",
       "blokken": [
-        { "tekst": "Een gewoon verkeerslicht heeft drie kleuren. Het licht vertelt je of je mag doorrijden of moet stoppen.\n\n- **Groen**: je mag doorrijden.\n- **Geel**: stoppen. Ben je al zo dichtbij dat je redelijkerwijs niet meer kunt stoppen, dan mag je doorrijden.\n- **Rood**: stoppen.\n\nJe stopt vóór de **stopstreep**, de witte dwarsstreep op de weg vóór het licht." },
-        { "beeld": { "type": "lichten", "items": [ { "kleur": "rood", "tekst": "Rood: stop" }, { "kleur": "geel", "tekst": "Geel: stop, tenzij dat niet meer kan" }, { "kleur": "groen", "tekst": "Groen: doorgaan" } ] }, "onderschrift": "De drie standen van een gewoon verkeerslicht." },
-        { "regel": "Bij driekleurige verkeerslichten betekent groen licht: doorgaan. Geel licht: stop; ben je zo dicht bij het licht dat stoppen redelijkerwijs niet meer kan, dan ga je door. Rood licht: stop.", "bron": "RVV art. 68 lid 1" },
-        { "regel": "Moet je stoppen, dan stop je vóór de stopstreep die voor jou bedoeld is.", "bron": "RVV art. 79" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 17, "stopstreep": true }, "licht": "rood", "objecten": [ { "type": "auto", "x": -8, "z": 17.5, "richting": "rechts", "kleur": "#2a9d8f" } ], "snelheid": 20, "alt": "Rood verkeerslicht met stopstreep voor een kruispunt" }, "onderschrift": "Rood licht: je stopt vóór de stopstreep." },
-        { "tekst": "Er bestaan ook verkeerslichten met maar **twee kleuren**: geel en rood. Die betekenen hetzelfde als bij een driekleurig licht: geel is stop (tenzij stoppen niet meer kan) en rood is stop.\n\nStaat er bij een kruispunt een verkeerslicht dat werkt, dan gaat het licht **boven de voorrangsborden**. Ook op een voorrangsweg stop je dus voor rood." },
-        { "regel": "Verkeerslichten gaan boven verkeerstekens die de voorrang regelen.", "bron": "RVV art. 64" },
-        { "tip": "Geel is geen 'nog snel even'. Geel betekent stoppen, behalve als je er al bijna bent." }
+        {
+          "tekst": "Een gewoon verkeerslicht heeft drie kleuren. Het licht vertelt je of je mag doorrijden of moet stoppen.\n\n- **Groen**: je mag doorrijden.\n- **Geel**: stoppen. Ben je al zo dichtbij dat je redelijkerwijs niet meer kunt stoppen, dan mag je doorrijden.\n- **Rood**: stoppen.\n\nJe stopt vóór de **stopstreep**, de witte dwarsstreep op de weg vóór het licht."
+        },
+        {
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "kleur": "rood",
+                "tekst": "Rood: stop"
+              },
+              {
+                "kleur": "geel",
+                "tekst": "Geel: stop, tenzij dat niet meer kan"
+              },
+              {
+                "kleur": "groen",
+                "tekst": "Groen: doorgaan"
+              }
+            ]
+          },
+          "onderschrift": "De drie standen van een gewoon verkeerslicht."
+        },
+        {
+          "regel": "Bij driekleurige verkeerslichten betekent groen licht: doorgaan. Geel licht: stop; ben je zo dicht bij het licht dat stoppen redelijkerwijs niet meer kan, dan ga je door. Rood licht: stop.",
+          "bron": "RVV art. 68 lid 1"
+        },
+        {
+          "regel": "Moet je stoppen, dan stop je vóór de stopstreep die voor jou bedoeld is.",
+          "bron": "RVV art. 79"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h8_01_rood_stopstreep.jpg",
+            "snelheid": 20,
+            "alt": "Rood verkeerslicht met stopstreep voor een kruispunt"
+          },
+          "onderschrift": "Rood licht: je stopt vóór de stopstreep."
+        },
+        {
+          "tekst": "Er bestaan ook verkeerslichten met maar **twee kleuren**: geel en rood. Die betekenen hetzelfde als bij een driekleurig licht: geel is stop (tenzij stoppen niet meer kan) en rood is stop.\n\nStaat er bij een kruispunt een verkeerslicht dat werkt, dan gaat het licht **boven de voorrangsborden**. Ook op een voorrangsweg stop je dus voor rood."
+        },
+        {
+          "regel": "Verkeerslichten gaan boven verkeerstekens die de voorrang regelen.",
+          "bron": "RVV art. 64"
+        },
+        {
+          "tip": "Geel is geen 'nog snel even'. Geel betekent stoppen, behalve als je er al bijna bent."
+        }
       ],
       "vragen": [
         {
           "type": "gevaar",
           "vraag": "Je nadert dit kruispunt. Wat doe je?",
-          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 18, "stopstreep": true }, "licht": "rood", "snelheid": 30 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h8_01_rood_stopstreep.jpg",
+            "snelheid": 30,
+            "alt": "Je nadert dit kruispunt. Wat doe je?"
+          },
           "uitleg": "Het licht staat op rood. Rood betekent stop. Je moet dus remmen, zodat je vóór de stopstreep stilstaat.",
           "bron": "RVV art. 68 lid 1 en art. 79"
         },
         {
           "type": "jn",
           "vraag": "Je rijdt op een voorrangsweg. Het verkeerslicht bij het kruispunt staat op rood. Moet je stoppen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 17, "stopstreep": true }, "licht": "rood", "borden": [ { "code": "B1", "z": 9, "kant": "rechts" } ], "snelheid": 40 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h8_02_rood_b1.jpg",
+            "snelheid": 40,
+            "alt": "Je rijdt op een voorrangsweg. Het verkeerslicht bij het kruispunt staat op rood."
+          },
           "uitleg": "Een verkeerslicht gaat boven borden die de voorrang regelen. Het bord voorrangsweg (B1) maakt dus niet uit: bij rood stop je.",
           "bron": "RVV art. 64 en art. 68 lid 1"
         }
@@ -38,31 +97,122 @@
     {
       "titel": "Pijlen, fietslichten en lichten per rijstrook",
       "blokken": [
-        { "tekst": "Soms zie je in het verkeerslicht een **pijl**. Dan geldt dat licht alleen voor de richting van de pijl. Een rode pijl naar links betekent dus: linksaf moet je stoppen. Voor rechtdoor kan een ander licht gelden.\n\nIs een weg verdeeld in rijstroken, dan kan een verkeerslicht ook voor **één rijstrook** gelden. Let dan op het licht dat bij jouw strook hoort." },
-        { "beeld": { "type": "lichten", "items": [ { "soort": "pijl", "pijl": "links", "kleur": "rood", "tekst": "Linksaf: stop" }, { "soort": "pijl", "pijl": "rechtdoor", "kleur": "groen", "tekst": "Rechtdoor: doorgaan" }, { "soort": "pijl", "pijl": "rechts", "kleur": "geel", "tekst": "Rechtsaf: stop, tenzij dat niet meer kan" } ] }, "onderschrift": "Een pijl in het licht geldt alleen voor die richting." },
-        { "regel": "Is in een verkeerslicht een verlichte pijl te zien, dan geldt het licht alleen voor de richting van de pijl. Een verkeerslicht kan ook beperkt zijn tot één rijstrook; dan geldt het alleen voor het verkeer op die strook.", "bron": "RVV art. 68 lid 2 en lid 6" },
-        { "tekst": "Zie je in het licht een **fiets**, dan is het een fietslicht. Dat licht geldt voor fietsers, voor bromfietsers op een fiets/bromfietspad en voor bestuurders van een gehandicaptenvoertuig. Met de auto volg je je eigen verkeerslicht." },
-        { "beeld": { "type": "lichten", "items": [ { "soort": "fiets", "kleur": "rood", "tekst": "Fietslicht: niet voor auto's" }, { "kleur": "groen", "tekst": "Licht voor de rijbaan" } ] }, "onderschrift": "Het fietslicht staat op rood, maar jij volgt als automobilist het gewone licht." },
-        { "regel": "Is een verlichte afbeelding van een fiets te zien, dan geldt het licht voor fietsers, bromfietsers op een fiets/bromfietspad en bestuurders van een gehandicaptenvoertuig.", "bron": "RVV art. 68 lid 3" },
-        { "letop": "Hangt er onder of bij het verkeerslicht een bord met de tekst **'Rechtsaf voor fietsers vrij'** of **'Rechtsaf voor (brom)fietsers vrij'**? Dan mogen die fietsers (en bromfietsers) bij geel en rood rechtsaf. Zij moeten dan wel het andere verkeer voor laten gaan. Schrik dus niet als je ze bij rood ziet afslaan (RVV art. 68 lid 5)." },
-        { "tekst": "Ook voetgangers hebben eigen lichten. Groen: oversteken mag. Groen knipperlicht: oversteken mag, maar het rode licht komt zo. Rood: voetgangers mogen niet meer beginnen met oversteken; wie al op de weg loopt, loopt zo snel mogelijk door (RVV art. 74)." }
+        {
+          "tekst": "Soms zie je in het verkeerslicht een **pijl**. Dan geldt dat licht alleen voor de richting van de pijl. Een rode pijl naar links betekent dus: linksaf moet je stoppen. Voor rechtdoor kan een ander licht gelden.\n\nIs een weg verdeeld in rijstroken, dan kan een verkeerslicht ook voor **één rijstrook** gelden. Let dan op het licht dat bij jouw strook hoort."
+        },
+        {
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "soort": "pijl",
+                "pijl": "links",
+                "kleur": "rood",
+                "tekst": "Linksaf: stop"
+              },
+              {
+                "soort": "pijl",
+                "pijl": "rechtdoor",
+                "kleur": "groen",
+                "tekst": "Rechtdoor: doorgaan"
+              },
+              {
+                "soort": "pijl",
+                "pijl": "rechts",
+                "kleur": "geel",
+                "tekst": "Rechtsaf: stop, tenzij dat niet meer kan"
+              }
+            ]
+          },
+          "onderschrift": "Een pijl in het licht geldt alleen voor die richting."
+        },
+        {
+          "regel": "Is in een verkeerslicht een verlichte pijl te zien, dan geldt het licht alleen voor de richting van de pijl. Een verkeerslicht kan ook beperkt zijn tot één rijstrook; dan geldt het alleen voor het verkeer op die strook.",
+          "bron": "RVV art. 68 lid 2 en lid 6"
+        },
+        {
+          "tekst": "Zie je in het licht een **fiets**, dan is het een fietslicht. Dat licht geldt voor fietsers, voor bromfietsers op een fiets/bromfietspad en voor bestuurders van een gehandicaptenvoertuig. Met de auto volg je je eigen verkeerslicht."
+        },
+        {
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "soort": "fiets",
+                "kleur": "rood",
+                "tekst": "Fietslicht: niet voor auto's"
+              },
+              {
+                "kleur": "groen",
+                "tekst": "Licht voor de rijbaan"
+              }
+            ]
+          },
+          "onderschrift": "Het fietslicht staat op rood, maar jij volgt als automobilist het gewone licht."
+        },
+        {
+          "regel": "Is een verlichte afbeelding van een fiets te zien, dan geldt het licht voor fietsers, bromfietsers op een fiets/bromfietspad en bestuurders van een gehandicaptenvoertuig.",
+          "bron": "RVV art. 68 lid 3"
+        },
+        {
+          "letop": "Hangt er onder of bij het verkeerslicht een bord met de tekst **'Rechtsaf voor fietsers vrij'** of **'Rechtsaf voor (brom)fietsers vrij'**? Dan mogen die fietsers (en bromfietsers) bij geel en rood rechtsaf. Zij moeten dan wel het andere verkeer voor laten gaan. Schrik dus niet als je ze bij rood ziet afslaan (RVV art. 68 lid 5)."
+        },
+        {
+          "tekst": "Ook voetgangers hebben eigen lichten. Groen: oversteken mag. Groen knipperlicht: oversteken mag, maar het rode licht komt zo. Rood: voetgangers mogen niet meer beginnen met oversteken; wie al op de weg loopt, loopt zo snel mogelijk door (RVV art. 74)."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je staat op de rijstrook voor rechtdoor en je wilt rechtdoor. Je ziet deze lichten. Mag je rijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "lichten", "items": [ { "soort": "pijl", "pijl": "links", "kleur": "rood", "tekst": "Linksaf" }, { "soort": "pijl", "pijl": "rechtdoor", "kleur": "groen", "tekst": "Rechtdoor" } ] },
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "soort": "pijl",
+                "pijl": "links",
+                "kleur": "rood",
+                "tekst": "Linksaf"
+              },
+              {
+                "soort": "pijl",
+                "pijl": "rechtdoor",
+                "kleur": "groen",
+                "tekst": "Rechtdoor"
+              }
+            ]
+          },
           "uitleg": "Een licht met een pijl geldt alleen voor de richting van die pijl. De rode pijl geldt voor linksaf. Voor rechtdoor brandt een groene pijl, dus je mag rijden.",
           "bron": "RVV art. 68 lid 2"
         },
         {
           "type": "mk",
           "vraag": "Je rijdt in een auto en wilt rechtdoor. Het fietslicht staat op rood en het gewone verkeerslicht op groen. Wat geldt voor jou?",
-          "opties": ["Je moet stoppen, want rood gaat altijd voor", "Je mag rijden, want het fietslicht geldt niet voor auto's", "Je mag alleen stapvoets rijden"],
+          "opties": [
+            "Je moet stoppen, want rood gaat altijd voor",
+            "Je mag rijden, want het fietslicht geldt niet voor auto's",
+            "Je mag alleen stapvoets rijden"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "lichten", "items": [ { "soort": "fiets", "kleur": "rood", "tekst": "Fietslicht" }, { "kleur": "groen", "tekst": "Gewoon licht" } ] },
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "soort": "fiets",
+                "kleur": "rood",
+                "tekst": "Fietslicht"
+              },
+              {
+                "kleur": "groen",
+                "tekst": "Gewoon licht"
+              }
+            ]
+          },
           "uitleg": "Een licht met een fiets geldt alleen voor fietsers, bromfietsers op het fiets/bromfietspad en gehandicaptenvoertuigen. Voor jou geldt het gewone groene licht.",
           "bron": "RVV art. 68 lid 3"
         }
@@ -71,32 +221,107 @@
     {
       "titel": "Geel knipperlicht, tram/buslichten en bruglichten",
       "blokken": [
-        { "tekst": "Een **geel knipperlicht** betekent: hier is een gevaarlijk punt, wees voorzichtig. Het licht zegt níet wie voorrang heeft. Knippert een verkeerslicht geel, dan kijk je dus naar de borden, de haaientanden en de gewone voorrangsregels." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 16, "haaientanden": true }, "licht": "geel-knipper", "borden": [ { "code": "B6", "z": 10, "kant": "rechts" } ], "snelheid": 30, "alt": "Geel knipperend verkeerslicht met haaientanden en bord B6" }, "onderschrift": "Het licht knippert geel. Bord B6 en de haaientanden regelen nu de voorrang." },
-        { "regel": "Geel knipperlicht betekent: gevaarlijk punt; voorzichtigheid geboden.", "bron": "RVV art. 75" },
-        { "tekst": "**Tram/buslichten** zien er anders uit dan gewone verkeerslichten. Wit licht of wit knipperlicht betekent: doorgaan, maar alleen in de richting die is aangegeven. Geel is stop (tenzij stoppen niet meer kan) en rood is stop.\n\nDeze lichten gelden voor trams en lijnbussen, en voor andere voertuigen die de busbaan of busstrook gebruiken waar het licht bij hoort. Rij je met de auto op de gewone rijstrook, dan volg je je eigen verkeerslicht." },
-        { "beeld": { "type": "lichten", "items": [ { "soort": "tram", "stand": 1, "tekst": "Tram/buslicht: niet voor jou op de gewone rijstrook" }, { "kleur": "rood", "tekst": "Jouw verkeerslicht: rood, dus stop" } ] }, "onderschrift": "Het tram/buslicht geldt niet voor auto's op de gewone rijstrook." },
-        { "regel": "Bij tram/buslichten betekent wit licht of wit knipperlicht: doorgaan (alleen voor de aangegeven richtingen). Geel licht: stop, tenzij stoppen redelijkerwijs niet meer kan. Rood licht: stop. Ze gelden voor trams, lijnbussen en andere voertuigen die de busbaan of busstrook gebruiken.", "bron": "RVV art. 70" },
-        { "tekst": "Bij een **beweegbare brug** staan bruglichten. Rood licht of rood knipperlicht betekent daar: stop. Met borden word je vooraf gewaarschuwd voor verkeerslichten of een beweegbare brug." },
-        { "beeld": { "type": "borden", "items": [ { "code": "J32", "tekst": "Let op: verkeerslichten" }, { "code": "J15", "tekst": "Let op: beweegbare brug" } ] }, "onderschrift": "Deze borden waarschuwen voor lichten verderop." },
-        { "regel": "Bij bruglichten betekent rood licht of rood knipperlicht: stop.", "bron": "RVV art. 72; Bijlage 1 RVV, borden J15 en J32" }
+        {
+          "tekst": "Een **geel knipperlicht** betekent: hier is een gevaarlijk punt, wees voorzichtig. Het licht zegt níet wie voorrang heeft. Knippert een verkeerslicht geel, dan kijk je dus naar de borden, de haaientanden en de gewone voorrangsregels."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_05_geel_rechts.jpg",
+            "snelheid": 30,
+            "alt": "Geel knipperend verkeerslicht met haaientanden en bord B6"
+          },
+          "onderschrift": "Het licht knippert geel. Bord B6 en de haaientanden regelen nu de voorrang."
+        },
+        {
+          "regel": "Geel knipperlicht betekent: gevaarlijk punt; voorzichtigheid geboden.",
+          "bron": "RVV art. 75"
+        },
+        {
+          "tekst": "**Tram/buslichten** zien er anders uit dan gewone verkeerslichten. Wit licht of wit knipperlicht betekent: doorgaan, maar alleen in de richting die is aangegeven. Geel is stop (tenzij stoppen niet meer kan) en rood is stop.\n\nDeze lichten gelden voor trams en lijnbussen, en voor andere voertuigen die de busbaan of busstrook gebruiken waar het licht bij hoort. Rij je met de auto op de gewone rijstrook, dan volg je je eigen verkeerslicht."
+        },
+        {
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "soort": "tram",
+                "stand": 1,
+                "tekst": "Tram/buslicht: niet voor jou op de gewone rijstrook"
+              },
+              {
+                "kleur": "rood",
+                "tekst": "Jouw verkeerslicht: rood, dus stop"
+              }
+            ]
+          },
+          "onderschrift": "Het tram/buslicht geldt niet voor auto's op de gewone rijstrook."
+        },
+        {
+          "regel": "Bij tram/buslichten betekent wit licht of wit knipperlicht: doorgaan (alleen voor de aangegeven richtingen). Geel licht: stop, tenzij stoppen redelijkerwijs niet meer kan. Rood licht: stop. Ze gelden voor trams, lijnbussen en andere voertuigen die de busbaan of busstrook gebruiken.",
+          "bron": "RVV art. 70"
+        },
+        {
+          "tekst": "Bij een **beweegbare brug** staan bruglichten. Rood licht of rood knipperlicht betekent daar: stop. Met borden word je vooraf gewaarschuwd voor verkeerslichten of een beweegbare brug."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "J32",
+                "tekst": "Let op: verkeerslichten"
+              },
+              {
+                "code": "J15",
+                "tekst": "Let op: beweegbare brug"
+              }
+            ]
+          },
+          "onderschrift": "Deze borden waarschuwen voor lichten verderop."
+        },
+        {
+          "regel": "Bij bruglichten betekent rood licht of rood knipperlicht: stop.",
+          "bron": "RVV art. 72; Bijlage 1 RVV, borden J15 en J32"
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Het verkeerslicht knippert geel. Van links nadert een auto. Mag jij als eerste het kruispunt over?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 15, "haaientanden": true }, "licht": "geel-knipper", "borden": [ { "code": "B6", "z": 9, "kant": "rechts" } ], "objecten": [ { "type": "auto", "x": -8, "z": 15.6, "richting": "rechts", "kleur": "#e9c46a" } ], "snelheid": 20 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_06_geel_links.jpg",
+            "snelheid": 20,
+            "alt": "Het verkeerslicht knippert geel. Van links nadert een auto. Mag jij als eerste h"
+          },
           "uitleg": "Geel knipperlicht regelt de voorrang niet. Het waarschuwt alleen voor een gevaarlijk punt. Bord B6 en de haaientanden zeggen dat jij voorrang moet verlenen aan verkeer op de kruisende weg, dus ook aan de auto van links.",
           "bron": "RVV art. 75 en art. 80; Bijlage 1 RVV, bord B6"
         },
         {
           "type": "mk",
           "vraag": "Voor wie gelden tram/buslichten?",
-          "opties": ["Voor al het verkeer dat over tramrails rijdt", "Alleen voor trams", "Voor trams, lijnbussen en voertuigen die de busbaan of busstrook gebruiken"],
+          "opties": [
+            "Voor al het verkeer dat over tramrails rijdt",
+            "Alleen voor trams",
+            "Voor trams, lijnbussen en voertuigen die de busbaan of busstrook gebruiken"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "lichten", "items": [ { "soort": "tram", "stand": 1, "tekst": "Tram/buslicht" } ] },
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "soort": "tram",
+                "stand": 1,
+                "tekst": "Tram/buslicht"
+              }
+            ]
+          },
           "uitleg": "Tram/buslichten gelden voor bestuurders van een tram en een lijnbus. Ze gelden ook voor andere voertuigen die de busbaan of busstrook gebruiken waar het licht bij hoort.",
           "bron": "RVV art. 70 lid 3 en lid 4"
         }
@@ -105,30 +330,85 @@
     {
       "titel": "Overweg: lichten en slagbomen",
       "blokken": [
-        { "tekst": "Bij een **overweg** kruist de weg het spoor. Een trein kan niet uitwijken en heeft een lange remweg. Daarom gaat een spoorvoertuig altijd voor.\n\nVaak staan er lichten bij de overweg:\n- **Wit knipperlicht**: er nadert geen trein.\n- **Rood knipperlicht**: stop.\n\nRood knipperlicht betekent stop, ook als de **slagbomen** nog omhoog staan. Wacht tot het rode licht uit is." },
-        { "beeld": { "type": "borden", "items": [ { "code": "J10", "tekst": "Overweg met slagbomen" }, { "code": "J11", "tekst": "Overweg zonder slagbomen" } ] }, "onderschrift": "Deze borden waarschuwen dat er een overweg aankomt." },
-        { "regel": "Bij overweglichten betekent wit knipperlicht: er nadert geen trein. Rood knipperlicht: stop.", "bron": "RVV art. 71" },
-        { "regel": "Je mag een overweg alleen oprijden als je direct kunt doorrijden en de overweg helemaal kunt vrijmaken. Een spoorvoertuig laat je voorgaan en je houdt de overweg helemaal vrij. Op een overweg mag je niet stilstaan.", "bron": "RVV art. 15a en art. 23 lid 1" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "borden": [ { "code": "J10", "z": 10, "kant": "rechts" } ], "objecten": [ { "type": "auto", "x": "rijstrook", "z": 22, "remlicht": true, "kleur": "#6d597a" }, { "type": "vrachtwagen", "x": "rijstrook", "z": 32, "remlicht": true } ], "snelheid": 40, "alt": "Bord overweg met slagbomen en stilstaand verkeer verderop" }, "onderschrift": "Staat het verkeer na de overweg stil? Dan wacht je vóór de overweg." },
-        { "tekst": "Ook een begeleider van een railvoertuig kan je laten stoppen. Dat doet hij met een stopbord (bord F10), een rode vlag of een rode lamp. Dan moet je stoppen (RVV art. 82 lid 4)." },
-        { "tip": "Wit bij het spoor: je mag door. Rood dat knippert: je staat stil." }
+        {
+          "tekst": "Bij een **overweg** kruist de weg het spoor. Een trein kan niet uitwijken en heeft een lange remweg. Daarom gaat een spoorvoertuig altijd voor.\n\nVaak staan er lichten bij de overweg:\n- **Wit knipperlicht**: er nadert geen trein.\n- **Rood knipperlicht**: stop.\n\nRood knipperlicht betekent stop, ook als de **slagbomen** nog omhoog staan. Wacht tot het rode licht uit is."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "J10",
+                "tekst": "Overweg met slagbomen"
+              },
+              {
+                "code": "J11",
+                "tekst": "Overweg zonder slagbomen"
+              }
+            ]
+          },
+          "onderschrift": "Deze borden waarschuwen dat er een overweg aankomt."
+        },
+        {
+          "regel": "Bij overweglichten betekent wit knipperlicht: er nadert geen trein. Rood knipperlicht: stop.",
+          "bron": "RVV art. 71"
+        },
+        {
+          "regel": "Je mag een overweg alleen oprijden als je direct kunt doorrijden en de overweg helemaal kunt vrijmaken. Een spoorvoertuig laat je voorgaan en je houdt de overweg helemaal vrij. Op een overweg mag je niet stilstaan.",
+          "bron": "RVV art. 15a en art. 23 lid 1"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h8_03_overweg_file.jpg",
+            "snelheid": 40,
+            "alt": "Bord overweg met slagbomen en stilstaand verkeer verderop"
+          },
+          "onderschrift": "Staat het verkeer na de overweg stil? Dan wacht je vóór de overweg."
+        },
+        {
+          "tekst": "Ook een begeleider van een railvoertuig kan je laten stoppen. Dat doet hij met een stopbord (bord F10), een rode vlag of een rode lamp. Dan moet je stoppen (RVV art. 82 lid 4)."
+        },
+        {
+          "tip": "Wit bij het spoor: je mag door. Rood dat knippert: je staat stil."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je nadert een overweg met slagbomen. De rode lichten beginnen te knipperen, maar de slagbomen zijn nog omhoog. Mag je nog snel oversteken?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "borden", "items": [ { "code": "J10", "tekst": "Overweg met slagbomen" } ] },
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "J10",
+                "tekst": "Overweg met slagbomen"
+              }
+            ]
+          },
           "uitleg": "Rood knipperlicht bij een overweg betekent stop. Dat geldt meteen, ook als de slagbomen nog niet dicht zijn.",
           "bron": "RVV art. 71 onder b"
         },
         {
           "type": "mk",
           "vraag": "Je rijdt naar een overweg. De lichten zijn uit en de slagbomen staan open. Vlak achter de overweg staat een file stil. Wat doe je?",
-          "opties": ["Je wacht vóór de overweg tot je er in één keer helemaal overheen kunt", "Je rijdt de overweg op en wacht daar tot de file verder rijdt", "Je rijdt door en zet je alarmlichten aan"],
+          "opties": [
+            "Je wacht vóór de overweg tot je er in één keer helemaal overheen kunt",
+            "Je rijdt de overweg op en wacht daar tot de file verder rijdt",
+            "Je rijdt door en zet je alarmlichten aan"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "buiten", "borden": [ { "code": "J10", "z": 10, "kant": "rechts" } ], "objecten": [ { "type": "auto", "x": "rijstrook", "z": 22, "remlicht": true, "kleur": "#457b9d" }, { "type": "auto", "x": "rijstrook", "z": 30, "remlicht": true, "kleur": "#e76f51" } ], "snelheid": 30 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h8_03_overweg_file.jpg",
+            "snelheid": 30,
+            "alt": "Je rijdt naar een overweg. De lichten zijn uit en de slagbomen staan open. Vlak "
+          },
           "uitleg": "Je mag een overweg alleen oprijden als je direct kunt doorrijden en de overweg helemaal kunt vrijmaken. Op een overweg stilstaan is verboden.",
           "bron": "RVV art. 15a lid 1 en art. 23 lid 1"
         }
@@ -137,30 +417,80 @@
     {
       "titel": "Lichten boven de rijstrook: kruis, pijl en snelheid",
       "blokken": [
-        { "tekst": "Boven de rijstroken van grote wegen hangen vaak **matrixborden** (rijstrooklichten). Ze gelden voor de strook waar ze boven hangen.\n\n- **Rood kruis**: je mag deze rijstrook niet gebruiken. Ga naar een andere strook.\n- **Witte pijl** (schuin naar links of rechts): waarschuwing vooraf. Verderop komt een rood kruis. Ga op tijd en veilig naar een andere strook.\n- **Groene pijl** of een **maximumsnelheid**: je mag deze strook gebruiken.\n- **BUS**: alleen voor lijnbussen en autobussen. **LIJNBUS**: alleen voor lijnbussen." },
-        { "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "portaal": { "z": 45, "borden": [ { "kruis": true }, { "pijl": "links" }, { "tekst": "70" } ] }, "snelheid": 70, "alt": "Matrixborden boven drie rijstroken: kruis, witte pijl en 70" }, "onderschrift": "Van rechts naar links: rood kruis boven jouw strook, een witte pijl boven de middelste strook en 70 boven de linkerstrook." },
-        { "beeld": { "type": "lichten", "items": [ { "soort": "kruis", "kleur": "rood", "tekst": "Rood kruis: deze strook niet gebruiken" } ] }, "onderschrift": "Een rood kruis betekent: eruit." },
-        { "regel": "Bij rijstrooklichten betekent: groene pijl of maximumsnelheid: de rijstrook mag worden gebruikt. Rood kruis: de rijstrook mag niet worden gebruikt; de vluchtstrook mag je alleen in noodgevallen gebruiken. Witte pijl: voorwaarschuwing voor een rood kruis. BUS: alleen voor lijnbussen en autobussen. LIJNBUS: alleen voor lijnbussen.", "bron": "RVV art. 73" },
-        { "tekst": "Staat er langs de weg een bord met een maximumsnelheid en geeft het matrixbord boven je strook een andere snelheid? Dan geldt de **laagste** snelheid." },
-        { "regel": "Geven borden langs de weg en elektronische signaleringsborden allebei een maximumsnelheid aan, dan geldt de laagste maximumsnelheid.", "bron": "RVV art. 63b lid 2; Bijlage 1 RVV, bord A3" },
-        { "tip": "Een kruis boven je strook betekent: eruit. Een witte pijl is het seintje vooraf." }
+        {
+          "tekst": "Boven de rijstroken van grote wegen hangen vaak **matrixborden** (rijstrooklichten). Ze gelden voor de strook waar ze boven hangen.\n\n- **Rood kruis**: je mag deze rijstrook niet gebruiken. Ga naar een andere strook.\n- **Witte pijl** (schuin naar links of rechts): waarschuwing vooraf. Verderop komt een rood kruis. Ga op tijd en veilig naar een andere strook.\n- **Groene pijl** of een **maximumsnelheid**: je mag deze strook gebruiken.\n- **BUS**: alleen voor lijnbussen en autobussen. **LIJNBUS**: alleen voor lijnbussen."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h5_05_matrix_3.jpg",
+            "snelheid": 70,
+            "alt": "Matrixborden boven drie rijstroken: kruis, witte pijl en 70"
+          },
+          "onderschrift": "Van rechts naar links: rood kruis boven jouw strook, een witte pijl boven de middelste strook en 70 boven de linkerstrook."
+        },
+        {
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "soort": "kruis",
+                "kleur": "rood",
+                "tekst": "Rood kruis: deze strook niet gebruiken"
+              }
+            ]
+          },
+          "onderschrift": "Een rood kruis betekent: eruit."
+        },
+        {
+          "regel": "Bij rijstrooklichten betekent: groene pijl of maximumsnelheid: de rijstrook mag worden gebruikt. Rood kruis: de rijstrook mag niet worden gebruikt; de vluchtstrook mag je alleen in noodgevallen gebruiken. Witte pijl: voorwaarschuwing voor een rood kruis. BUS: alleen voor lijnbussen en autobussen. LIJNBUS: alleen voor lijnbussen.",
+          "bron": "RVV art. 73"
+        },
+        {
+          "tekst": "Staat er langs de weg een bord met een maximumsnelheid en geeft het matrixbord boven je strook een andere snelheid? Dan geldt de **laagste** snelheid."
+        },
+        {
+          "regel": "Geven borden langs de weg en elektronische signaleringsborden allebei een maximumsnelheid aan, dan geldt de laagste maximumsnelheid.",
+          "bron": "RVV art. 63b lid 2; Bijlage 1 RVV, bord A3"
+        },
+        {
+          "tip": "Een kruis boven je strook betekent: eruit. Een witte pijl is het seintje vooraf."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je rijdt op de rechterrijstrook. Boven jouw strook zie je dit teken. Wat doe je?",
-          "opties": ["Je rijdt rustig door op deze strook", "Je gaat naar de vluchtstrook", "Je gaat naar een andere rijstrook, want je mag deze strook niet gebruiken"],
+          "opties": [
+            "Je rijdt rustig door op deze strook",
+            "Je gaat naar de vluchtstrook",
+            "Je gaat naar een andere rijstrook, want je mag deze strook niet gebruiken"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "portaal": { "z": 40, "borden": [ { "kruis": true }, { "tekst": "90" }, { "tekst": "90" } ] }, "snelheid": 90 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_11_snelweg_kruis.jpg",
+            "snelheid": 90,
+            "alt": "Je rijdt op de rechterrijstrook. Boven jouw strook zie je dit teken. Wat doe je?"
+          },
           "uitleg": "Een rood kruis boven een rijstrook betekent dat je die strook niet mag gebruiken. Je gaat veilig naar een andere rijstrook. De vluchtstrook mag je alleen in noodgevallen gebruiken.",
           "bron": "RVV art. 73 onder b"
         },
         {
           "type": "mk",
           "vraag": "Je rijdt op de rechterrijstrook. Boven jouw strook zie je een witte pijl naar links. Wat betekent dat?",
-          "opties": ["Verderop is deze strook afgesloten met een rood kruis; ga op tijd naar links", "Je moet hier de snelweg verlaten", "Deze strook is alleen bedoeld voor inhalen"],
+          "opties": [
+            "Verderop is deze strook afgesloten met een rood kruis; ga op tijd naar links",
+            "Je moet hier de snelweg verlaten",
+            "Deze strook is alleen bedoeld voor inhalen"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "portaal": { "z": 40, "borden": [ { "pijl": "links" }, { "tekst": "90" }, { "tekst": "90" } ] }, "snelheid": 90 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h5_06_matrix_pijl.jpg",
+            "snelheid": 90,
+            "alt": "Je rijdt op de rechterrijstrook. Boven jouw strook zie je een witte pijl naar li"
+          },
           "uitleg": "Een witte pijl boven je rijstrook is een voorwaarschuwing: er komt een rood kruis aan. Wissel op tijd en veilig van strook.",
           "bron": "RVV art. 73 onder c"
         },
@@ -169,7 +499,12 @@
           "vraag": "Langs de weg staat een bord met 100. Boven jouw rijstrook geeft het matrixbord 80 aan. Hoe hard mag je hier maximaal rijden?",
           "antwoord": 80,
           "eenheid": "km/u",
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "borden": [ { "code": "A1", "waarde": 100, "z": 14, "kant": "rechts" } ], "portaal": { "z": 45, "borden": [ { "tekst": "80" }, { "tekst": "80" }, { "tekst": "80" } ] }, "snelheid": 100 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_10_snelweg_80.jpg",
+            "snelheid": 100,
+            "alt": "Langs de weg staat een bord met 100. Boven jouw rijstrook geeft het matrixbord 8"
+          },
           "uitleg": "Geven een bord langs de weg en een elektronisch signaleringsbord allebei een maximumsnelheid aan, dan geldt de laagste. Dat is hier 80 km/u.",
           "bron": "RVV art. 63b lid 2"
         }
@@ -178,30 +513,69 @@
     {
       "titel": "Verkeersregelaars, politie en voorrangsvoertuigen",
       "blokken": [
-        { "tekst": "Soms regelt een mens het verkeer. Je moet de **aanwijzingen** opvolgen die mondeling of met gebaren worden gegeven door:\n- bevoegde ambtenaren die je als zodanig herkent, zoals de politie\n- militairen van de Koninklijke Marechaussee\n- bevoegde verkeersregelaars die je als zodanig herkent\n\nAanwijzingen gaan **boven alles**: boven verkeerslichten, borden en de gewone verkeersregels. Staat het licht op groen, maar geeft een verkeersregelaar je een stopteken? Dan stop je." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 18 }, "licht": "groen", "objecten": [ { "type": "voetganger", "x": 0, "z": 15, "richting": "tegen", "label": "Regelaar" } ], "snelheid": 20, "alt": "Verkeersregelaar op een kruispunt terwijl het licht groen is" }, "onderschrift": "Een aanwijzing van de verkeersregelaar gaat boven het groene licht." },
-        { "regel": "Weggebruikers moeten de aanwijzingen opvolgen die mondeling of met gebaren worden gegeven door bevoegde en herkenbare ambtenaren, de Koninklijke Marechaussee en bevoegde en herkenbare verkeersregelaars. Aanwijzingen gaan boven verkeerstekens en verkeersregels.", "bron": "RVV art. 82 lid 1 en art. 84" },
-        { "tekst": "Je moet ook stoppen als:\n- een bevoegde **verkeersbrigadier** je een stopteken geeft (RVV art. 82 lid 3)\n- iemand een **rode lamp** naar je laat zien als stopteken\n- op een voertuig van de politie of van weginspecteurs van Rijkswaterstaat een verlicht bord **'STOP'** of **'STOP POLITIE'** in rode letters brandt (RVV art. 83)\n\nOp auto's van onder andere de politie en Rijkswaterstaat kunnen verlichte borden ook andere aanwijzingen geven. Die volg je ook op (RVV art. 82a)." },
-        { "regel": "Een **voorrangsvoertuig** voert blauw zwaai-, flits- of knipperlicht én een tweetonige hoorn. Zo'n voertuig laat je altijd voorgaan.", "bron": "RVV art. 1, art. 29 lid 1 en art. 50" },
-        { "letop": "Alleen blauw licht zonder tweetonige hoorn is wettelijk geen voorrangsvoertuig; let dan wel extra goed op. Een **geel of groen zwaailicht** voeren voertuigen die bepaalde werkzaamheden doen. Dat zijn geen voorrangsvoertuigen (RVV art. 30)." },
-        { "tip": "Blauw licht + tweetonige hoorn = voorrangsvoertuig. Mens gaat boven licht, licht gaat boven bord, bord gaat boven regel." }
+        {
+          "tekst": "Soms regelt een mens het verkeer. Je moet de **aanwijzingen** opvolgen die mondeling of met gebaren worden gegeven door:\n- bevoegde ambtenaren die je als zodanig herkent, zoals de politie\n- militairen van de Koninklijke Marechaussee\n- bevoegde verkeersregelaars die je als zodanig herkent\n\nAanwijzingen gaan **boven alles**: boven verkeerslichten, borden en de gewone verkeersregels. Staat het licht op groen, maar geeft een verkeersregelaar je een stopteken? Dan stop je."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_03_agent_groen.jpg",
+            "snelheid": 20,
+            "alt": "Verkeersregelaar op een kruispunt terwijl het licht groen is"
+          },
+          "onderschrift": "Een aanwijzing van de verkeersregelaar gaat boven het groene licht."
+        },
+        {
+          "regel": "Weggebruikers moeten de aanwijzingen opvolgen die mondeling of met gebaren worden gegeven door bevoegde en herkenbare ambtenaren, de Koninklijke Marechaussee en bevoegde en herkenbare verkeersregelaars. Aanwijzingen gaan boven verkeerstekens en verkeersregels.",
+          "bron": "RVV art. 82 lid 1 en art. 84"
+        },
+        {
+          "tekst": "Je moet ook stoppen als:\n- een bevoegde **verkeersbrigadier** je een stopteken geeft (RVV art. 82 lid 3)\n- iemand een **rode lamp** naar je laat zien als stopteken\n- op een voertuig van de politie of van weginspecteurs van Rijkswaterstaat een verlicht bord **'STOP'** of **'STOP POLITIE'** in rode letters brandt (RVV art. 83)\n\nOp auto's van onder andere de politie en Rijkswaterstaat kunnen verlichte borden ook andere aanwijzingen geven. Die volg je ook op (RVV art. 82a)."
+        },
+        {
+          "regel": "Een **voorrangsvoertuig** voert blauw zwaai-, flits- of knipperlicht én een tweetonige hoorn. Zo'n voertuig laat je altijd voorgaan.",
+          "bron": "RVV art. 1, art. 29 lid 1 en art. 50"
+        },
+        {
+          "letop": "Alleen blauw licht zonder tweetonige hoorn is wettelijk geen voorrangsvoertuig; let dan wel extra goed op. Een **geel of groen zwaailicht** voeren voertuigen die bepaalde werkzaamheden doen. Dat zijn geen voorrangsvoertuigen (RVV art. 30)."
+        },
+        {
+          "tip": "Blauw licht + tweetonige hoorn = voorrangsvoertuig. Mens gaat boven licht, licht gaat boven bord, bord gaat boven regel."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Het verkeerslicht staat op groen. Een verkeersregelaar op het kruispunt geeft jou een teken dat je moet stoppen. Wat doe je?",
-          "opties": ["Doorrijden, want het licht is groen", "Stoppen, want de aanwijzing van de verkeersregelaar gaat voor", "Toeteren, zodat de verkeersregelaar opzij gaat"],
+          "opties": [
+            "Doorrijden, want het licht is groen",
+            "Stoppen, want de aanwijzing van de verkeersregelaar gaat voor",
+            "Toeteren, zodat de verkeersregelaar opzij gaat"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 18 }, "licht": "groen", "objecten": [ { "type": "voetganger", "x": 0, "z": 15, "richting": "tegen", "label": "Regelaar" } ], "snelheid": 20 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h1_03_agent_groen.jpg",
+            "snelheid": 20,
+            "alt": "Het verkeerslicht staat op groen. Een verkeersregelaar op het kruispunt geeft jo"
+          },
           "uitleg": "Aanwijzingen van een bevoegde verkeersregelaar moet je opvolgen. Ze gaan boven verkeerslichten en borden.",
           "bron": "RVV art. 82 lid 1 en art. 84"
         },
         {
           "type": "jn",
           "vraag": "Voor je rijdt een auto met een geel zwaailicht op het dak. Is dit een voorrangsvoertuig?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 20, "kleur": "#f4a261" } ], "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h8_04_geel_zwaailicht.jpg",
+            "snelheid": 50,
+            "alt": "Voor je rijdt een auto met een geel zwaailicht op het dak. Is dit een voorrangsv"
+          },
           "uitleg": "Een voorrangsvoertuig voert blauw licht én een tweetonige hoorn. Een geel zwaailicht gebruiken voertuigen die bepaalde werkzaamheden doen. Die hebben geen voorrang.",
           "bron": "RVV art. 1, art. 29 lid 1 en art. 30"
         }
@@ -210,40 +584,97 @@
     {
       "titel": "Signalen geven: richting, claxon en lichten",
       "blokken": [
-        { "tekst": "Andere weggebruikers moeten weten wat jij gaat doen. Daarom geef je **richting aan**. Met de auto doe je dat met je richtingaanwijzer. Een fietser kan dat ook met zijn arm doen.\n\nJe geeft richting aan:\n- voordat je afslaat\n- als je wilt wegrijden\n- als je een ander motorvoertuig wilt inhalen\n- als je de doorgaande rijbaan oprijdt of verlaat\n- als je van rijstrook wisselt\n- bij alle andere belangrijke bewegingen opzij" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 18 }, "objecten": [ { "type": "auto", "x": "rijstrook", "z": 12, "knipper": "links", "remlicht": true, "kleur": "#3a86ff" } ], "snelheid": 20, "alt": "Auto voor je die links richting aangeeft voor een kruispunt" }, "onderschrift": "De auto voor je geeft richting aan naar links: hij gaat afslaan." },
-        { "regel": "Bestuurders geven vóór het afslaan een teken met hun richtingaanwijzer of hun arm. Bestuurders van een motorvoertuig geven ook richting aan als ze willen wegrijden, inhalen, de doorgaande rijbaan op- of afrijden, van rijstrook wisselen en bij andere belangrijke zijdelingse verplaatsingen.", "bron": "RVV art. 17 lid 2 en art. 55" },
-        { "beeld": { "type": "symbolen", "items": [ { "code": "richting", "tekst": "Dit lampje knippert als je richting aangeeft" } ] }, "onderschrift": "Controlelampje van de richtingaanwijzer op je dashboard." },
-        { "tekst": "Binnen de bebouwde kom geeft een **bus** soms richting aan om van een bushalte weg te rijden. Dan geef je de bus de gelegenheid om weg te rijden (RVV art. 56)." },
-        { "tekst": "**Toeteren** (claxon) en **knipperen met je koplampen** zijn waarschuwingen. Je mag ze alleen gebruiken om dreigend gevaar te voorkomen. Iemand groeten, iemand bedanken of iemand laten weten dat hij mag gaan: dat mag er niet mee." },
-        { "regel": "Bestuurders mogen alleen geluidssignalen en knippersignalen geven om dreigend gevaar af te wenden.", "bron": "RVV art. 28" },
-        { "tip": "Je toetert alleen bij gevaar, nooit om iemand gedag te zeggen." }
+        {
+          "tekst": "Andere weggebruikers moeten weten wat jij gaat doen. Daarom geef je **richting aan**. Met de auto doe je dat met je richtingaanwijzer. Een fietser kan dat ook met zijn arm doen.\n\nJe geeft richting aan:\n- voordat je afslaat\n- als je wilt wegrijden\n- als je een ander motorvoertuig wilt inhalen\n- als je de doorgaande rijbaan oprijdt of verlaat\n- als je van rijstrook wisselt\n- bij alle andere belangrijke bewegingen opzij"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_05_links_voorgesorteerd.jpg",
+            "snelheid": 20,
+            "alt": "Auto voor je die links richting aangeeft voor een kruispunt"
+          },
+          "onderschrift": "De auto voor je geeft richting aan naar links: hij gaat afslaan."
+        },
+        {
+          "regel": "Bestuurders geven vóór het afslaan een teken met hun richtingaanwijzer of hun arm. Bestuurders van een motorvoertuig geven ook richting aan als ze willen wegrijden, inhalen, de doorgaande rijbaan op- of afrijden, van rijstrook wisselen en bij andere belangrijke zijdelingse verplaatsingen.",
+          "bron": "RVV art. 17 lid 2 en art. 55"
+        },
+        {
+          "beeld": {
+            "type": "symbolen",
+            "items": [
+              {
+                "code": "richting",
+                "tekst": "Dit lampje knippert als je richting aangeeft"
+              }
+            ]
+          },
+          "onderschrift": "Controlelampje van de richtingaanwijzer op je dashboard."
+        },
+        {
+          "tekst": "Binnen de bebouwde kom geeft een **bus** soms richting aan om van een bushalte weg te rijden. Dan geef je de bus de gelegenheid om weg te rijden (RVV art. 56)."
+        },
+        {
+          "tekst": "**Toeteren** (claxon) en **knipperen met je koplampen** zijn waarschuwingen. Je mag ze alleen gebruiken om dreigend gevaar te voorkomen. Iemand groeten, iemand bedanken of iemand laten weten dat hij mag gaan: dat mag er niet mee."
+        },
+        {
+          "regel": "Bestuurders mogen alleen geluidssignalen en knippersignalen geven om dreigend gevaar af te wenden.",
+          "bron": "RVV art. 28"
+        },
+        {
+          "tip": "Je toetert alleen bij gevaar, nooit om iemand gedag te zeggen."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je wilt de vrachtwagen voor je inhalen en gaat daarvoor naar de linkerrijstrook. Moet je richting aangeven?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "rijstrook": 1, "objecten": [ { "type": "vrachtwagen", "x": "rijstrook", "z": 22 } ], "snelheid": 90 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h5_02_snelweg_100.jpg",
+            "snelheid": 90,
+            "alt": "Je wilt de vrachtwagen voor je inhalen en gaat daarvoor naar de linkerrijstrook."
+          },
           "uitleg": "Als bestuurder van een motorvoertuig geef je richting aan als je een ander motorvoertuig wilt inhalen en als je van rijstrook wisselt.",
           "bron": "RVV art. 55"
         },
         {
           "type": "jn",
           "vraag": "Een voetganger staat bij het zebrapad. Mag je met je koplampen knipperen om te laten weten dat hij mag oversteken?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "zebra": 14, "borden": [ { "code": "L2", "z": 12, "kant": "rechts" } ], "objecten": [ { "type": "voetganger", "x": "stoep", "z": 15, "richting": "links" } ], "snelheid": 20 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_10_zebra_wachten.jpg",
+            "snelheid": 20,
+            "alt": "Een voetganger staat bij het zebrapad. Mag je met je koplampen knipperen om te l"
+          },
           "uitleg": "Knippersignalen met je lichten mag je alleen geven om dreigend gevaar af te wenden. Iemand laten weten dat hij mag oversteken valt daar niet onder. Je stopt gewoon en laat de voetganger voorgaan.",
           "bron": "RVV art. 28 en art. 49 lid 2"
         },
         {
           "type": "jn",
           "vraag": "Je rijdt binnen de bebouwde kom. De bus bij de halte geeft richting aan om weg te rijden. Moet je de bus de gelegenheid geven om weg te rijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "L3", "z": 18, "kant": "rechts" } ], "objecten": [ { "type": "bus", "x": 2.4, "z": 20, "knipper": "links", "kleur": "#f1c40f" } ], "snelheid": 40 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_11_bus_halte.jpg",
+            "snelheid": 40,
+            "alt": "Je rijdt binnen de bebouwde kom. De bus bij de halte geeft richting aan om weg t"
+          },
           "uitleg": "Binnen de bebouwde kom geef je een bus de gelegenheid om van een bushalte weg te rijden als de buschauffeur dat met zijn richtingaanwijzer laat weten.",
           "bron": "RVV art. 56 lid 1"
         }

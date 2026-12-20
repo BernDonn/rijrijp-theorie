@@ -5,17 +5,38 @@
     {
       "titel": "Stilstaan of parkeren?",
       "blokken": [
-        { "tekst": "Staat je auto stil langs de weg, dan is dat **stilstaan** of **parkeren**. Het verschil zit in de tijd en in wat je doet.\n\n- Je stopt en een passagier stapt **direct** in of uit. Of je laadt of lost **direct** spullen. Dan is het **stilstaan**.\n- Duurt het langer dan daarvoor nodig is, dan is het **parkeren**. Bijvoorbeeld als je even een winkel in loopt, of in de auto op iemand wacht.\n\nHet maakt niet uit of de motor aan of uit staat. Het gaat alleen om de vraag of je meteen weer verder kunt." },
-        { "regel": "Parkeren is het laten stilstaan van een voertuig langer dan nodig is voor het direct in- of uitstappen van passagiers of het direct laden of lossen van goederen.", "bron": "RVV art. 1" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 13, "kleur": "#2a9d8f" }, { "type": "voetganger", "x": "stoep", "z": 13, "richting": "rechts" } ], "snelheid": 20, "alt": "Een auto staat langs de kant, een passagier stapt uit" }, "onderschrift": "De passagier stapt direct uit en de auto rijdt meteen weer weg: dat is stilstaan." },
-        { "tip": "Even uitstappen = stilstaan. Wachten of weglopen = parkeren." },
-        { "letop": "Rij je weer weg vanaf de kant van de weg, dan is dat een bijzondere manoeuvre. Je laat dan al het andere verkeer voorgaan, ook fietsers." }
+        {
+          "tekst": "Staat je auto stil langs de weg, dan is dat **stilstaan** of **parkeren**. Het verschil zit in de tijd en in wat je doet.\n\n- Je stopt en een passagier stapt **direct** in of uit. Of je laadt of lost **direct** spullen. Dan is het **stilstaan**.\n- Duurt het langer dan daarvoor nodig is, dan is het **parkeren**. Bijvoorbeeld als je even een winkel in loopt, of in de auto op iemand wacht.\n\nHet maakt niet uit of de motor aan of uit staat. Het gaat alleen om de vraag of je meteen weer verder kunt."
+        },
+        {
+          "regel": "Parkeren is het laten stilstaan van een voertuig langer dan nodig is voor het direct in- of uitstappen van passagiers of het direct laden of lossen van goederen.",
+          "bron": "RVV art. 1"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_01_uitstappen.jpg",
+            "snelheid": 20,
+            "alt": "Een auto staat langs de kant, een passagier stapt uit"
+          },
+          "onderschrift": "De passagier stapt direct uit en de auto rijdt meteen weer weg: dat is stilstaan."
+        },
+        {
+          "tip": "Even uitstappen = stilstaan. Wachten of weglopen = parkeren."
+        },
+        {
+          "letop": "Rij je weer weg vanaf de kant van de weg, dan is dat een bijzondere manoeuvre. Je laat dan al het andere verkeer voorgaan, ook fietsers."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je zet je auto langs de kant en loopt naar een pinautomaat. Na drie minuten ben je terug. Wat heb je gedaan?",
-          "opties": ["Stilstaan, want je was maar kort weg", "Parkeren", "Geen van beide, want de motor stond nog aan"],
+          "opties": [
+            "Stilstaan, want je was maar kort weg",
+            "Parkeren",
+            "Geen van beide, want de motor stond nog aan"
+          ],
           "antwoord": 1,
           "uitleg": "Je bent weggelopen. Dat duurt langer dan nodig is om direct iemand te laten in- of uitstappen of direct te laden en lossen. Dus heb je geparkeerd, ook al was het maar drie minuten.",
           "bron": "RVV art. 1"
@@ -23,7 +44,10 @@
         {
           "type": "jn",
           "vraag": "Je stopt langs de stoep. Je zet direct een zware doos uit de kofferbak op de stoep en rijdt meteen weer verder. Heb je geparkeerd?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
           "uitleg": "Direct goederen laden of lossen is stilstaan, geen parkeren. Je bent niet langer gebleven dan daarvoor nodig was.",
           "bron": "RVV art. 1"
@@ -33,29 +57,112 @@
     {
       "titel": "Hier mag je niet eens stilstaan",
       "blokken": [
-        { "tekst": "Op sommige plekken staat je auto altijd in de weg of neemt hij het zicht weg. Daar mag je **niet stilstaan**, dus ook niet even om iemand te laten uitstappen:\n- op een **kruispunt** of een **overweg**\n- op een **fietsstrook**, en ook op de rijbaan naast een fietsstrook\n- op een **oversteekplaats** (zoals een zebrapad) en binnen **5 meter** daarvan\n- in een **tunnel**\n- bij een **bushalte**: ter hoogte van de geblokte markering, of als die markering er niet is, binnen **12 meter** van het bord bushalte\n- op de rijbaan naast een **busstrook**\n- langs een **gele doorgetrokken streep**" },
-        { "regel": "De bestuurder mag zijn voertuig niet laten stilstaan op een kruispunt of overweg, op of naast een fietsstrook, op of binnen 5 meter van een oversteekplaats, in een tunnel, bij een bushalte, naast een busstrook en langs een gele doorgetrokken streep.", "bron": "RVV art. 23 lid 1" },
-        { "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "stoep" } ], "lijnen": ["geen", "onderbroken", "geen"], "zebra": 25, "objecten": [ { "x": 14, "strook": 2, "label": "Mag wel", "kleur": "#2a9d8f", "richting": "rechts" } ], "maten": [ { "van": 20, "tot": 25, "tekst": "5 m", "strook": 2 }, { "van": 28, "tot": 33, "tekst": "5 m", "strook": 2 } ], "alt": "Zebrapad met aan beide kanten 5 meter waar je niet mag stilstaan" }, "onderschrift": "Op het zebrapad en 5 meter ervoor en erna mag je niet stilstaan." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "strook", "objecten": [ { "type": "fietser", "x": "fietsstrook", "z": 16 } ], "snelheid": 30, "alt": "Weg met een fietsstrook op de rijbaan" }, "onderschrift": "Op een fietsstrook en op de rijbaan ernaast mag je niet stilstaan." },
-        { "letop": "Bij een bushalte is er één uitzondering: je mag daar wél stoppen om een passagier **direct** te laten in- of uitstappen. Op een kruispunt, overweg, zebrapad of langs een gele doorgetrokken streep mag ook dat niet." },
-        { "tip": "Bushalte = twaalf meter vrij, zoals een bus lang is. En: geel doorgetrokken = stop nooit." }
+        {
+          "tekst": "Op sommige plekken staat je auto altijd in de weg of neemt hij het zicht weg. Daar mag je **niet stilstaan**, dus ook niet even om iemand te laten uitstappen:\n- op een **kruispunt** of een **overweg**\n- op een **fietsstrook**, en ook op de rijbaan naast een fietsstrook\n- op een **oversteekplaats** (zoals een zebrapad) en binnen **5 meter** daarvan\n- in een **tunnel**\n- bij een **bushalte**: ter hoogte van de geblokte markering, of als die markering er niet is, binnen **12 meter** van het bord bushalte\n- op de rijbaan naast een **busstrook**\n- langs een **gele doorgetrokken streep**"
+        },
+        {
+          "regel": "De bestuurder mag zijn voertuig niet laten stilstaan op een kruispunt of overweg, op of naast een fietsstrook, op of binnen 5 meter van een oversteekplaats, in een tunnel, bij een bushalte, naast een busstrook en langs een gele doorgetrokken streep.",
+          "bron": "RVV art. 23 lid 1"
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "stoep"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "stoep"
+              }
+            ],
+            "lijnen": [
+              "geen",
+              "onderbroken",
+              "geen"
+            ],
+            "zebra": 25,
+            "objecten": [
+              {
+                "x": 14,
+                "strook": 2,
+                "label": "Mag wel",
+                "kleur": "#2a9d8f",
+                "richting": "rechts"
+              }
+            ],
+            "maten": [
+              {
+                "van": 20,
+                "tot": 25,
+                "tekst": "5 m",
+                "strook": 2
+              },
+              {
+                "van": 28,
+                "tot": 33,
+                "tekst": "5 m",
+                "strook": 2
+              }
+            ],
+            "alt": "Zebrapad met aan beide kanten 5 meter waar je niet mag stilstaan"
+          },
+          "onderschrift": "Op het zebrapad en 5 meter ervoor en erna mag je niet stilstaan."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_02_fietsstrook.jpg",
+            "snelheid": 30,
+            "alt": "Weg met een fietsstrook op de rijbaan"
+          },
+          "onderschrift": "Op een fietsstrook en op de rijbaan ernaast mag je niet stilstaan."
+        },
+        {
+          "letop": "Bij een bushalte is er één uitzondering: je mag daar wél stoppen om een passagier **direct** te laten in- of uitstappen. Op een kruispunt, overweg, zebrapad of langs een gele doorgetrokken streep mag ook dat niet."
+        },
+        {
+          "tip": "Bushalte = twaalf meter vrij, zoals een bus lang is. En: geel doorgetrokken = stop nooit."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je passagier wil hier uitstappen. Mag je even op de fietsstrook stilstaan?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "strook", "objecten": [ { "type": "fietser", "x": "fietsstrook", "z": 22 } ], "snelheid": 25 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_02_fietsstrook.jpg",
+            "snelheid": 25,
+            "alt": "Je passagier wil hier uitstappen. Mag je even op de fietsstrook stilstaan?"
+          },
           "uitleg": "Op een fietsstrook mag je niet stilstaan, ook niet even om iemand te laten uitstappen. Op de rijbaan naast de fietsstrook mag het ook niet.",
           "bron": "RVV art. 23 lid 1 onder b"
         },
         {
           "type": "jn",
           "vraag": "Je stopt vlak bij dit bord om je passagier direct te laten uitstappen. Daarna rijd je meteen verder. Er zijn geen gele strepen. Mag dat?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "L3", "z": 13 } ], "objecten": [ { "type": "voetganger", "x": "stoep", "z": 15, "richting": "links" } ], "snelheid": 15 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_03_bushalte_bord.jpg",
+            "snelheid": 15,
+            "alt": "Je stopt vlak bij dit bord om je passagier direct te laten uitstappen. Daarna ri"
+          },
           "uitleg": "Bij een bushalte mag je niet stilstaan, behalve om passagiers direct te laten in- of uitstappen. Dat doe je hier, dus het mag.",
           "bron": "RVV art. 23 lid 1 onder e en lid 2"
         }
@@ -64,28 +171,132 @@
     {
       "titel": "Hier mag je niet parkeren",
       "blokken": [
-        { "tekst": "Op andere plekken mag je wel even stilstaan, maar **niet parkeren**. Je auto zou daar te lang in de weg staan. Je mag niet parkeren:\n- binnen **5 meter** van een **kruispunt**\n- voor een **inrit** of **uitrit**\n- **buiten de bebouwde kom** op de rijbaan van een **voorrangsweg**\n- langs een **gele onderbroken streep**\n- op een plek voor **laden en lossen**\n- op een plek voor **vergunninghouders**, als je geen vergunning voor die plek hebt\n\nEn je mag **nooit dubbel parkeren**: dus niet naast een auto die al langs de kant geparkeerd staat." },
-        { "regel": "De bestuurder mag zijn voertuig niet parkeren binnen 5 meter van een kruispunt, voor een in- of uitrit, buiten de bebouwde kom op de rijbaan van een voorrangsweg, langs een gele onderbroken streep, op een laad- en losplaats of zonder vergunning op een vergunninghoudersplaats. Dubbel parkeren is verboden.", "bron": "RVV art. 24 lid 1 en 3" },
-        { "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "stoep" } ], "lijnen": ["geen", "onderbroken", "geen"], "kruising": 35, "objecten": [ { "x": 19, "strook": 2, "label": "Goed", "kleur": "#2a9d8f", "richting": "rechts" } ], "maten": [ { "van": 26.5, "tot": 31.5, "tekst": "5 m", "strook": 2 } ], "alt": "Kruispunt met 5 meter waar je niet mag parkeren" }, "onderschrift": "Binnen 5 meter van het kruispunt mag je niet parkeren. Deze auto staat verder weg en staat goed." },
-        { "letop": "Binnen 5 meter van een kruispunt mag je niet parkeren, maar even stilstaan om iemand direct te laten uitstappen mag daar wel. Alleen óp het kruispunt zelf mag je niet stilstaan." },
-        { "tip": "Vijf is de vrije zone: 5 meter rond een kruispunt (niet parkeren) en rond een oversteekplaats (niet eens stilstaan)." }
+        {
+          "tekst": "Op andere plekken mag je wel even stilstaan, maar **niet parkeren**. Je auto zou daar te lang in de weg staan. Je mag niet parkeren:\n- binnen **5 meter** van een **kruispunt**\n- voor een **inrit** of **uitrit**\n- **buiten de bebouwde kom** op de rijbaan van een **voorrangsweg**\n- langs een **gele onderbroken streep**\n- op een plek voor **laden en lossen**\n- op een plek voor **vergunninghouders**, als je geen vergunning voor die plek hebt\n\nEn je mag **nooit dubbel parkeren**: dus niet naast een auto die al langs de kant geparkeerd staat."
+        },
+        {
+          "regel": "De bestuurder mag zijn voertuig niet parkeren binnen 5 meter van een kruispunt, voor een in- of uitrit, buiten de bebouwde kom op de rijbaan van een voorrangsweg, langs een gele onderbroken streep, op een laad- en losplaats of zonder vergunning op een vergunninghoudersplaats. Dubbel parkeren is verboden.",
+          "bron": "RVV art. 24 lid 1 en 3"
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "stoep"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "stoep"
+              }
+            ],
+            "lijnen": [
+              "geen",
+              "onderbroken",
+              "geen"
+            ],
+            "kruising": 35,
+            "objecten": [
+              {
+                "x": 19,
+                "strook": 2,
+                "label": "Goed",
+                "kleur": "#2a9d8f",
+                "richting": "rechts"
+              }
+            ],
+            "maten": [
+              {
+                "van": 26.5,
+                "tot": 31.5,
+                "tekst": "5 m",
+                "strook": 2
+              }
+            ],
+            "alt": "Kruispunt met 5 meter waar je niet mag parkeren"
+          },
+          "onderschrift": "Binnen 5 meter van het kruispunt mag je niet parkeren. Deze auto staat verder weg en staat goed."
+        },
+        {
+          "letop": "Binnen 5 meter van een kruispunt mag je niet parkeren, maar even stilstaan om iemand direct te laten uitstappen mag daar wel. Alleen óp het kruispunt zelf mag je niet stilstaan."
+        },
+        {
+          "tip": "Vijf is de vrije zone: 5 meter rond een kruispunt (niet parkeren) en rond een oversteekplaats (niet eens stilstaan)."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je rijdt buiten de bebouwde kom op deze weg. Je wilt een half uur pauzeren. Mag je je auto op de rijbaan parkeren?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "borden": [ { "code": "B1", "z": 12 } ], "snelheid": 60 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_04_buiten_b1.jpg",
+            "snelheid": 60,
+            "alt": "Je rijdt buiten de bebouwde kom op deze weg. Je wilt een half uur pauzeren. Mag "
+          },
           "uitleg": "Bord B1 betekent: voorrangsweg. Buiten de bebouwde kom mag je niet parkeren op de rijbaan van een voorrangsweg.",
           "bron": "RVV art. 24 lid 1 onder c; Bijlage 1 RVV, bord B1"
         },
         {
           "type": "jn",
           "vraag": "Langs de stoep ligt een gele onderbroken streep. Je stopt hier om je passagier direct te laten uitstappen en rijdt meteen weer door. Mag dat?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "stoep" } ], "lijnen": ["geen", "onderbroken", "gele-blok"], "geel": { "van": 5, "tot": 45 }, "objecten": [ { "x": 25, "strook": 2, "label": "Jij", "kleur": "#e63946", "richting": "rechts" }, { "x": 25, "strook": 3, "type": "voetganger" } ] },
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "stoep"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "stoep"
+              }
+            ],
+            "lijnen": [
+              "geen",
+              "onderbroken",
+              "gele-blok"
+            ],
+            "geel": {
+              "van": 5,
+              "tot": 45
+            },
+            "objecten": [
+              {
+                "x": 25,
+                "strook": 2,
+                "label": "Jij",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              },
+              {
+                "x": 25,
+                "strook": 3,
+                "type": "voetganger"
+              }
+            ]
+          },
           "uitleg": "Langs een gele onderbroken streep mag je niet parkeren. Stilstaan om iemand direct te laten uitstappen is geen parkeren, dus dat mag wel.",
           "bron": "RVV art. 24 lid 1 onder e; RVV art. 1"
         }
@@ -94,31 +305,123 @@
     {
       "titel": "Borden en gele strepen",
       "blokken": [
-        { "tekst": "Met borden en gele strepen kan de wegbeheerder extra regels maken. Let goed op het verschil tussen één streep en een kruis op het bord:\n- **E1** (rode rand, één schuine streep): **parkeerverbod**. Even stilstaan mag wel.\n- **E2** (rode rand, een kruis): **verbod stil te staan**. Ook even stoppen mag niet.\n- **E4** (blauw bord met P): **parkeergelegenheid**. Hier mag je parkeren." },
-        { "beeld": { "type": "borden", "items": [ { "code": "E1", "tekst": "Parkeerverbod" }, { "code": "E2", "tekst": "Verbod stil te staan" }, { "code": "E4", "tekst": "Parkeergelegenheid" } ] }, "onderschrift": "Eén streep: niet parkeren. Een kruis: niet stilstaan." },
-        { "tekst": "Sommige parkeerplaatsen zijn maar voor een bepaalde groep. Je parkeert daar alleen als je bij die groep hoort:\n- **E7**: plek voor het direct laden en lossen van goederen. Parkeren mag hier niet.\n- **E8c**: alleen voor het opladen van elektrische voertuigen.\n- **E9**: alleen voor vergunninghouders.\n\nStaan er op een onderbord dagen of uren, dan geldt het bord alleen op die dagen of uren. Zijn er **parkeervakken**, dan mag je alleen in die vakken parkeren." },
-        { "beeld": { "type": "borden", "items": [ { "code": "E7" }, { "code": "E8c" }, { "code": "E9" } ] }, "onderschrift": "Parkeerplaatsen voor een bepaalde groep of een bepaald doel." },
-        { "regel": "Is een parkeergelegenheid voorzien van parkeervakken, dan mag je alleen in die vakken parkeren. Je mag er niet parkeren als je voertuig niet hoort bij de groep op het bord of onderbord.", "bron": "RVV art. 24 lid 1 onder d en lid 4" },
-        { "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "stoep" } ], "lijnen": ["gele-streep", "onderbroken", "gele-blok"], "geel": { "van": 0, "tot": 50 }, "alt": "Gele doorgetrokken streep boven, gele onderbroken streep onder" }, "onderschrift": "Boven: gele doorgetrokken streep, je mag niet stilstaan. Onder: gele onderbroken streep, je mag niet parkeren." },
-        { "letop": "De borden E1 en E2 gelden alleen voor de kant van de weg waar ze staan. Staat het bord links, dan mag je aan de rechterkant gewoon stoppen of parkeren, als daar geen andere regel geldt." },
-        { "tip": "Geel gestippeld = 'stop even'. Geel doorgetrokken = 'stop nooit'." }
+        {
+          "tekst": "Met borden en gele strepen kan de wegbeheerder extra regels maken. Let goed op het verschil tussen één streep en een kruis op het bord:\n- **E1** (rode rand, één schuine streep): **parkeerverbod**. Even stilstaan mag wel.\n- **E2** (rode rand, een kruis): **verbod stil te staan**. Ook even stoppen mag niet.\n- **E4** (blauw bord met P): **parkeergelegenheid**. Hier mag je parkeren."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "E1",
+                "tekst": "Parkeerverbod"
+              },
+              {
+                "code": "E2",
+                "tekst": "Verbod stil te staan"
+              },
+              {
+                "code": "E4",
+                "tekst": "Parkeergelegenheid"
+              }
+            ]
+          },
+          "onderschrift": "Eén streep: niet parkeren. Een kruis: niet stilstaan."
+        },
+        {
+          "tekst": "Sommige parkeerplaatsen zijn maar voor een bepaalde groep. Je parkeert daar alleen als je bij die groep hoort:\n- **E7**: plek voor het direct laden en lossen van goederen. Parkeren mag hier niet.\n- **E8c**: alleen voor het opladen van elektrische voertuigen.\n- **E9**: alleen voor vergunninghouders.\n\nStaan er op een onderbord dagen of uren, dan geldt het bord alleen op die dagen of uren. Zijn er **parkeervakken**, dan mag je alleen in die vakken parkeren."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "E7"
+              },
+              {
+                "code": "E8c"
+              },
+              {
+                "code": "E9"
+              }
+            ]
+          },
+          "onderschrift": "Parkeerplaatsen voor een bepaalde groep of een bepaald doel."
+        },
+        {
+          "regel": "Is een parkeergelegenheid voorzien van parkeervakken, dan mag je alleen in die vakken parkeren. Je mag er niet parkeren als je voertuig niet hoort bij de groep op het bord of onderbord.",
+          "bron": "RVV art. 24 lid 1 onder d en lid 4"
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "stoep"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "stoep"
+              }
+            ],
+            "lijnen": [
+              "gele-streep",
+              "onderbroken",
+              "gele-blok"
+            ],
+            "geel": {
+              "van": 0,
+              "tot": 50
+            },
+            "alt": "Gele doorgetrokken streep boven, gele onderbroken streep onder"
+          },
+          "onderschrift": "Boven: gele doorgetrokken streep, je mag niet stilstaan. Onder: gele onderbroken streep, je mag niet parkeren."
+        },
+        {
+          "letop": "De borden E1 en E2 gelden alleen voor de kant van de weg waar ze staan. Staat het bord links, dan mag je aan de rechterkant gewoon stoppen of parkeren, als daar geen andere regel geldt."
+        },
+        {
+          "tip": "Geel gestippeld = 'stop even'. Geel doorgetrokken = 'stop nooit'."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je ziet dit bord rechts naast de weg. Mag je hier even stoppen om iemand te laten instappen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "E2", "z": 11, "groot": true } ], "objecten": [ { "type": "voetganger", "x": "stoep", "z": 15, "richting": "links" } ], "snelheid": 20 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_05_bord_e2.jpg",
+            "snelheid": 20,
+            "alt": "Je ziet dit bord rechts naast de weg. Mag je hier even stoppen om iemand te late"
+          },
           "uitleg": "Bord E2 is een verbod stil te staan. Ook even stoppen om iemand te laten instappen is stilstaan, en dat mag hier dus niet.",
           "bron": "Bijlage 1 RVV, bord E2; RVV art. 62"
         },
         {
           "type": "jn",
           "vraag": "Dit bord staat alleen aan de linkerkant van de weg. Aan de rechterkant zijn geen borden, strepen, kruispunten of uitritten. Mag je rechts langs de kant parkeren?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "E1", "z": 12, "kant": "links", "groot": true } ], "snelheid": 20 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_06_bord_e1_links.jpg",
+            "snelheid": 20,
+            "alt": "Dit bord staat alleen aan de linkerkant van de weg. Aan de rechterkant zijn geen"
+          },
           "uitleg": "Bord E1 (parkeerverbod) geldt alleen voor de kant van de weg waar het bord staat. Aan de rechterkant mag je dus parkeren.",
           "bron": "RVV art. 65 lid 2; Bijlage 1 RVV, bord E1"
         }
@@ -127,19 +430,45 @@
     {
       "titel": "Blauwe zone en parkeerschijf",
       "blokken": [
-        { "tekst": "In een **blauwe zone** (officieel: parkeerschijf-zone) mag je gratis parkeren, maar niet onbeperkt. Je herkent de zone aan bord **E10**. Op het bord staat hoe lang je mag parkeren. Het einde van de zone wordt aangegeven met bord E11.\n\nIn de zone mag je alleen parkeren op aangegeven parkeerplaatsen of op plekken met een **blauwe streep**. Je legt dan een **parkeerschijf** goed zichtbaar **achter de voorruit**." },
-        { "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "borden": [ { "code": "E10", "z": 11, "groot": true } ], "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 19, "kleur": "#457b9d" } ], "snelheid": 25, "alt": "Bord E10 aan het begin van een blauwe zone" }, "onderschrift": "Bord E10: hier begint een blauwe zone. Parkeren mag alleen met een parkeerschijf." },
-        { "regel": "In een parkeerschijf-zone mag je alleen parkeren op aangegeven parkeerplaatsen of plekken met een blauwe streep. Een auto moet dan een duidelijk zichtbare parkeerschijf achter de voorruit hebben.", "bron": "RVV art. 25 lid 1 en 2; Bijlage 1 RVV, bord E10" },
-        { "tekst": "Zo stel je de parkeerschijf in:\n1. Kijk hoe laat je aankomt.\n2. Rond die tijd **naar boven** af op het eerstvolgende **hele of halve uur**. Kom je om 9.10 uur aan, dan zet je de schijf op 9.30 uur.\n3. Ben je langer gebleven dan de tijd op het bord, dan sta je fout.\n\nEen parkeerschijf die vanzelf verspringt, zodat de aankomsttijd steeds later wordt, mag je niet gebruiken." },
-        { "regel": "Bij het instellen mag je de aankomsttijd naar boven afronden op het eerstvolgende hele of halve uur. De toegestane parkeerduur mag niet voorbij zijn.", "bron": "RVV art. 25 lid 3 en 4" },
-        { "tip": "Blauwe schijf: altijd vooruit afronden, nooit terug." },
-        { "letop": "Staan er op een onderbord dagen of uren, dan heb je de parkeerschijf alleen op die dagen of uren nodig." }
+        {
+          "tekst": "In een **blauwe zone** (officieel: parkeerschijf-zone) mag je gratis parkeren, maar niet onbeperkt. Je herkent de zone aan bord **E10**. Op het bord staat hoe lang je mag parkeren. Het einde van de zone wordt aangegeven met bord E11.\n\nIn de zone mag je alleen parkeren op aangegeven parkeerplaatsen of op plekken met een **blauwe streep**. Je legt dan een **parkeerschijf** goed zichtbaar **achter de voorruit**."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_07_blauwe_zone.jpg",
+            "snelheid": 25,
+            "alt": "Bord E10 aan het begin van een blauwe zone"
+          },
+          "onderschrift": "Bord E10: hier begint een blauwe zone. Parkeren mag alleen met een parkeerschijf."
+        },
+        {
+          "regel": "In een parkeerschijf-zone mag je alleen parkeren op aangegeven parkeerplaatsen of plekken met een blauwe streep. Een auto moet dan een duidelijk zichtbare parkeerschijf achter de voorruit hebben.",
+          "bron": "RVV art. 25 lid 1 en 2; Bijlage 1 RVV, bord E10"
+        },
+        {
+          "tekst": "Zo stel je de parkeerschijf in:\n1. Kijk hoe laat je aankomt.\n2. Rond die tijd **naar boven** af op het eerstvolgende **hele of halve uur**. Kom je om 9.10 uur aan, dan zet je de schijf op 9.30 uur.\n3. Ben je langer gebleven dan de tijd op het bord, dan sta je fout.\n\nEen parkeerschijf die vanzelf verspringt, zodat de aankomsttijd steeds later wordt, mag je niet gebruiken."
+        },
+        {
+          "regel": "Bij het instellen mag je de aankomsttijd naar boven afronden op het eerstvolgende hele of halve uur. De toegestane parkeerduur mag niet voorbij zijn.",
+          "bron": "RVV art. 25 lid 3 en 4"
+        },
+        {
+          "tip": "Blauwe schijf: altijd vooruit afronden, nooit terug."
+        },
+        {
+          "letop": "Staan er op een onderbord dagen of uren, dan heb je de parkeerschijf alleen op die dagen of uren nodig."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je parkeert om 14.40 uur in een blauwe zone. Op welke tijd zet je je parkeerschijf?",
-          "opties": ["15.00 uur", "14.30 uur", "14.40 uur"],
+          "opties": [
+            "15.00 uur",
+            "14.30 uur",
+            "14.40 uur"
+          ],
           "antwoord": 0,
           "uitleg": "Je mag de aankomsttijd naar boven afronden op het eerstvolgende hele of halve uur. Na 14.40 uur is dat 15.00 uur. Terug naar 14.30 uur mag niet, en de schijf toont alleen hele en halve uren.",
           "bron": "RVV art. 25 lid 3 en 4"
@@ -147,9 +476,20 @@
         {
           "type": "jn",
           "vraag": "Je parkeert in deze zone op een plek met een blauwe streep. Mag je de parkeerschijf achterin op de hoedenplank leggen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "borden", "items": [ { "code": "E10", "tekst": "Parkeerschijf-zone" } ] },
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "E10",
+                "tekst": "Parkeerschijf-zone"
+              }
+            ]
+          },
           "uitleg": "Heeft je auto een voorruit, dan moet de parkeerschijf duidelijk zichtbaar achter de voorruit liggen.",
           "bron": "RVV art. 25 lid 2"
         }
@@ -158,30 +498,82 @@
     {
       "titel": "Gehandicaptenparkeerplaats en erf",
       "blokken": [
-        { "tekst": "Een **gehandicaptenparkeerplaats** herken je aan bord **E6**. Je mag daar alleen parkeren als:\n- er een geldige **gehandicaptenparkeerkaart** goed zichtbaar in de auto ligt, **en**\n- het parkeren te maken heeft met het **vervoer van de persoon** aan wie de kaart is gegeven.\n\nRijdt de kaarthouder niet mee en ga je hem ook niet ophalen of wegbrengen, dan mag je er dus niet staan. Ook niet met zijn kaart." },
-        { "beeld": { "type": "borden", "items": [ { "code": "E6", "tekst": "Gehandicaptenparkeerplaats" }, { "code": "G5", "tekst": "Erf" } ] }, "onderschrift": "E6: alleen met kaart en voor vervoer van de kaarthouder. G5: in een erf parkeer je alleen op aangegeven plekken." },
-        { "regel": "Op een gehandicaptenparkeerplaats mag een auto alleen parkeren met een geldige, goed zichtbare gehandicaptenparkeerkaart, als het parkeren rechtstreeks te maken heeft met het vervoer van degene aan wie de kaart is gegeven.", "bron": "RVV art. 26 lid 1" },
-        { "tekst": "Met een gehandicaptenparkeerkaart mag je, als je de kaarthouder vervoert, **maximaal 3 uur** parkeren op plekken waar dat anders niet mag:\n- langs een gele onderbroken streep\n- bij bord E1 (parkeerverbod)\n- in een erf buiten de aangegeven parkeerplaatsen\n\nJe legt dan een parkeerschijf in de auto met de tijd waarop je bent gaan parkeren." },
-        { "regel": "Met een geldige gehandicaptenparkeerkaart mag je, bij vervoer van een gehandicapte, maximaal 3 uur parkeren langs een gele onderbroken streep, bij bord E1 en in een erf. Je gebruikt dan een parkeerschijf.", "bron": "RVV art. 85 lid 1, 3 en 4" },
-        { "letop": "De kaart geeft je geen recht om te **stilstaan** waar dat verboden is. Langs een gele doorgetrokken streep of bij bord E2 mag je dus ook met een kaart niet stoppen." },
-        { "tekst": "In een **erf** (bord G5) spelen kinderen en lopen voetgangers over de hele weg. Daarom mag je een auto in een erf alleen parkeren op plekken die als **parkeerplaats** zijn aangegeven, bijvoorbeeld met vakken of een bord." },
-        { "beeld": { "type": "zicht", "weg": "erf", "borden": [ { "code": "G5", "z": 10 } ], "objecten": [ { "type": "kind", "x": 3, "z": 20 } ], "snelheid": 15, "alt": "Ingang van een erf met bord G5" }, "onderschrift": "In een erf mag je alleen parkeren op aangegeven parkeerplaatsen." },
-        { "regel": "Bestuurders van een motorvoertuig mogen binnen een erf alleen parkeren op plaatsen die als parkeerplaats zijn aangeduid of aangegeven.", "bron": "RVV art. 46 lid 1" }
+        {
+          "tekst": "Een **gehandicaptenparkeerplaats** herken je aan bord **E6**. Je mag daar alleen parkeren als:\n- er een geldige **gehandicaptenparkeerkaart** goed zichtbaar in de auto ligt, **en**\n- het parkeren te maken heeft met het **vervoer van de persoon** aan wie de kaart is gegeven.\n\nRijdt de kaarthouder niet mee en ga je hem ook niet ophalen of wegbrengen, dan mag je er dus niet staan. Ook niet met zijn kaart."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "E6",
+                "tekst": "Gehandicaptenparkeerplaats"
+              },
+              {
+                "code": "G5",
+                "tekst": "Erf"
+              }
+            ]
+          },
+          "onderschrift": "E6: alleen met kaart en voor vervoer van de kaarthouder. G5: in een erf parkeer je alleen op aangegeven plekken."
+        },
+        {
+          "regel": "Op een gehandicaptenparkeerplaats mag een auto alleen parkeren met een geldige, goed zichtbare gehandicaptenparkeerkaart, als het parkeren rechtstreeks te maken heeft met het vervoer van degene aan wie de kaart is gegeven.",
+          "bron": "RVV art. 26 lid 1"
+        },
+        {
+          "tekst": "Met een gehandicaptenparkeerkaart mag je, als je de kaarthouder vervoert, **maximaal 3 uur** parkeren op plekken waar dat anders niet mag:\n- langs een gele onderbroken streep\n- bij bord E1 (parkeerverbod)\n- in een erf buiten de aangegeven parkeerplaatsen\n\nJe legt dan een parkeerschijf in de auto met de tijd waarop je bent gaan parkeren."
+        },
+        {
+          "regel": "Met een geldige gehandicaptenparkeerkaart mag je, bij vervoer van een gehandicapte, maximaal 3 uur parkeren langs een gele onderbroken streep, bij bord E1 en in een erf. Je gebruikt dan een parkeerschijf.",
+          "bron": "RVV art. 85 lid 1, 3 en 4"
+        },
+        {
+          "letop": "De kaart geeft je geen recht om te **stilstaan** waar dat verboden is. Langs een gele doorgetrokken streep of bij bord E2 mag je dus ook met een kaart niet stoppen."
+        },
+        {
+          "tekst": "In een **erf** (bord G5) spelen kinderen en lopen voetgangers over de hele weg. Daarom mag je een auto in een erf alleen parkeren op plekken die als **parkeerplaats** zijn aangegeven, bijvoorbeeld met vakken of een bord."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_11_erf_g5.jpg",
+            "snelheid": 15,
+            "alt": "Ingang van een erf met bord G5"
+          },
+          "onderschrift": "In een erf mag je alleen parkeren op aangegeven parkeerplaatsen."
+        },
+        {
+          "regel": "Bestuurders van een motorvoertuig mogen binnen een erf alleen parkeren op plaatsen die als parkeerplaats zijn aangeduid of aangegeven.",
+          "bron": "RVV art. 46 lid 1"
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je rijdt met je opa naar de apotheek. Hij heeft een geldige gehandicaptenparkeerkaart en die ligt goed zichtbaar achter de voorruit. Jullie stappen samen uit. Mag je op deze plek parkeren?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "borden": [ { "code": "E6", "z": 12, "groot": true } ], "snelheid": 15 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_08_bord_e6.jpg",
+            "snelheid": 15,
+            "alt": "Je rijdt met je opa naar de apotheek. Hij heeft een geldige gehandicaptenparkeer"
+          },
           "uitleg": "Bord E6 is een gehandicaptenparkeerplaats. Je hebt een geldige kaart in de auto en het parkeren heeft te maken met het vervoer van de kaarthouder. Dan mag het.",
           "bron": "RVV art. 26 lid 1 onder b; Bijlage 1 RVV, bord E6"
         },
         {
           "type": "mk",
           "vraag": "Je vervoert iemand met een geldige gehandicaptenparkeerkaart. Waar mag je dan toch **niet** stoppen?",
-          "opties": ["Langs een gele onderbroken streep", "Bij bord E1", "Langs een gele doorgetrokken streep"],
+          "opties": [
+            "Langs een gele onderbroken streep",
+            "Bij bord E1",
+            "Langs een gele doorgetrokken streep"
+          ],
           "antwoord": 2,
           "uitleg": "Met de kaart mag je maximaal 3 uur parkeren langs een gele onderbroken streep en bij bord E1. Langs een gele doorgetrokken streep is stilstaan verboden, en daar geeft de kaart geen uitzondering op.",
           "bron": "RVV art. 23 lid 1 onder g; RVV art. 85 lid 1"
@@ -189,9 +581,17 @@
         {
           "type": "jn",
           "vraag": "Je gaat een uur op visite in deze straat. Er zijn nergens parkeerplaatsen aangegeven. Mag je je auto langs de kant van de weg parkeren?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "erf", "borden": [ { "code": "G5", "z": 10, "groot": true } ], "snelheid": 15 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h3_11_erf_g5.jpg",
+            "snelheid": 15,
+            "alt": "Je gaat een uur op visite in deze straat. Er zijn nergens parkeerplaatsen aangeg"
+          },
           "uitleg": "Bord G5 betekent: erf. In een erf mag je een auto alleen parkeren op aangegeven parkeerplaatsen. Die zijn er hier niet.",
           "bron": "RVV art. 46 lid 1; Bijlage 1 RVV, bord G5"
         }
@@ -200,13 +600,48 @@
     {
       "titel": "Stilstaan buiten de kom, op de snelweg en bij pech",
       "blokken": [
-        { "tekst": "Op een **autosnelweg** of **autoweg** mag je op de rijbaan niet stilstaan. De **vluchtstrook** en de **berm** zijn alleen voor noodgevallen, zoals pech of een ongeluk. Even stoppen om te bellen of iemand te laten uitstappen hoort daar niet bij." },
-        { "regel": "Op de rijbaan van een autosnelweg of autoweg mag je je voertuig niet laten stilstaan. De vluchtstrook, vluchthaven en berm gebruik je alleen in een noodgeval.", "bron": "RVV art. 43 lid 2 en 3" },
-        { "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "objecten": [ { "type": "auto", "x": "vluchtstrook", "z": 24, "kleur": "#8d99ae", "remlicht": true } ], "snelheid": 100, "alt": "Auto met pech op de vluchtstrook van de snelweg" }, "onderschrift": "De vluchtstrook is alleen voor noodgevallen." },
-        { "tekst": "Sta je met een auto **buiten de bebouwde kom** stil op de rijbaan, dan moet je 's nachts **stadslicht en achterlicht** aan hebben. Overdag ook, als het zicht ernstig slecht is, bijvoorbeeld door mist. Dat geldt ook op parkeerstroken, vluchtstroken en vluchthavens langs een autosnelweg of autoweg.\n\nStaat je auto stil op een plek waar ander verkeer hem niet op tijd ziet? Zet dan de **alarmlichten** aan, of zet een **gevarendriehoek** op de weg op ongeveer **30 meter** achter je auto, aan de kant waar het verkeer vandaan komt." },
-        { "beeld": { "type": "symbolen", "items": [ { "code": "stadslicht", "tekst": "Stadslicht: aan als je 's nachts buiten de kom stilstaat" }, { "code": "alarm", "tekst": "Alarmlichten: waarschuw het verkeer achter je" } ] }, "onderschrift": "Stilstaan buiten de bebouwde kom: zorg dat anderen je zien." },
-        { "regel": "Een stilstaande auto die door ander verkeer niet op tijd te zien is, geef je aan met een gevarendriehoek op ongeveer 30 meter, in de richting van het naderende verkeer. Dat hoeft niet als de alarmlichten knipperen.", "bron": "RVV art. 58; RVV art. 38" },
-        { "tip": "Pech in het donker buiten de kom: licht aan, alarm aan, driehoek op dertig meter." }
+        {
+          "tekst": "Op een **autosnelweg** of **autoweg** mag je op de rijbaan niet stilstaan. De **vluchtstrook** en de **berm** zijn alleen voor noodgevallen, zoals pech of een ongeluk. Even stoppen om te bellen of iemand te laten uitstappen hoort daar niet bij."
+        },
+        {
+          "regel": "Op de rijbaan van een autosnelweg of autoweg mag je je voertuig niet laten stilstaan. De vluchtstrook, vluchthaven en berm gebruik je alleen in een noodgeval.",
+          "bron": "RVV art. 43 lid 2 en 3"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h5_08_pech_vluchtstrook.jpg",
+            "snelheid": 100,
+            "alt": "Auto met pech op de vluchtstrook van de snelweg"
+          },
+          "onderschrift": "De vluchtstrook is alleen voor noodgevallen."
+        },
+        {
+          "tekst": "Sta je met een auto **buiten de bebouwde kom** stil op de rijbaan, dan moet je 's nachts **stadslicht en achterlicht** aan hebben. Overdag ook, als het zicht ernstig slecht is, bijvoorbeeld door mist. Dat geldt ook op parkeerstroken, vluchtstroken en vluchthavens langs een autosnelweg of autoweg.\n\nStaat je auto stil op een plek waar ander verkeer hem niet op tijd ziet? Zet dan de **alarmlichten** aan, of zet een **gevarendriehoek** op de weg op ongeveer **30 meter** achter je auto, aan de kant waar het verkeer vandaan komt."
+        },
+        {
+          "beeld": {
+            "type": "symbolen",
+            "items": [
+              {
+                "code": "stadslicht",
+                "tekst": "Stadslicht: aan als je 's nachts buiten de kom stilstaat"
+              },
+              {
+                "code": "alarm",
+                "tekst": "Alarmlichten: waarschuw het verkeer achter je"
+              }
+            ]
+          },
+          "onderschrift": "Stilstaan buiten de bebouwde kom: zorg dat anderen je zien."
+        },
+        {
+          "regel": "Een stilstaande auto die door ander verkeer niet op tijd te zien is, geef je aan met een gevarendriehoek op ongeveer 30 meter, in de richting van het naderende verkeer. Dat hoeft niet als de alarmlichten knipperen.",
+          "bron": "RVV art. 58; RVV art. 38"
+        },
+        {
+          "tip": "Pech in het donker buiten de kom: licht aan, alarm aan, driehoek op dertig meter."
+        }
       ],
       "vragen": [
         {
@@ -220,9 +655,17 @@
         {
           "type": "jn",
           "vraag": "Het is nacht. Je staat met je auto buiten de bebouwde kom stil op de rijbaan. Moet je stadslicht en achterlicht aan hebben?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "buiten", "tijd": "nacht", "midden": "onderbroken", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 18, "kleur": "#6d597a", "remlicht": true } ], "snelheid": 0 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h6_09_nacht_buiten_stil.jpg",
+            "snelheid": 0,
+            "alt": "Het is nacht. Je staat met je auto buiten de bebouwde kom stil op de rijbaan. Mo"
+          },
           "uitleg": "Een auto die 's nachts buiten de bebouwde kom op de rijbaan stilstaat, moet stadslicht en achterlicht voeren, zodat ander verkeer hem op tijd ziet.",
           "bron": "RVV art. 38"
         }

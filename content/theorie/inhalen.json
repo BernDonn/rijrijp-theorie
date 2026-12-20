@@ -5,28 +5,115 @@
     {
       "titel": "Je plaats op de weg: rechts houden",
       "blokken": [
-        { "tekst": "De belangrijkste regel voor je plaats op de weg is kort: **houd zoveel mogelijk rechts**. Dat geldt op een smalle straat, maar ook op een autosnelweg met drie rijstroken. Heb je iemand ingehaald en is de rechter rijstrook weer vrij? Dan ga je terug naar rechts.\n\nAls automobilist rijd je op de **rijbaan**. Het fietspad, het trottoir en het voetpad zijn niet voor jou." },
-        { "regel": "Bestuurders moeten zoveel mogelijk rechts houden.", "bron": "RVV art. 3 lid 1" },
-        { "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 1, "objecten": [ { "type": "vrachtwagen", "x": "rijstrook", "z": 32 }, { "type": "auto", "x": "links", "z": 20, "kleur": "#2a9d8f" } ], "snelheid": 100, "alt": "Autosnelweg met drie rijstroken, jij rijdt op de rechter rijstrook" }, "onderschrift": "Ook op een weg met drie rijstroken hoor je op de rechter rijstrook, behalve als je inhaalt." },
-        { "tekst": "Op sommige wegen ligt een **fietsstrook**: een strook op de rijbaan met fietsjes erop. Is die strook gemarkeerd met een **doorgetrokken streep**, dan mag je er als automobilist niet op rijden. Alleen fietsers en bestuurders van een gehandicaptenvoertuig mogen die strook gebruiken." },
-        { "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "stoep" }, { "type": "fietspad" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "fietspad" }, { "type": "stoep" } ], "lijnen": ["geen", "doorgetrokken", "onderbroken", "doorgetrokken", "geen"], "objecten": [ { "x": 18, "strook": 3, "label": "Jij", "kleur": "#e63946", "richting": "rechts" }, { "x": 36, "strook": 2, "richting": "links", "kleur": "#8d99ae" }, { "x": 30, "strook": 4, "type": "fietser", "label": "Fietser", "richting": "rechts" } ] }, "onderschrift": "Fietsstroken met een doorgetrokken streep: daar mag jij niet op rijden." },
-        { "regel": "Auto's en andere motorvoertuigen gebruiken de rijbaan. Andere bestuurders dan fietsers en bestuurders van een gehandicaptenvoertuig mogen een fietsstrook met doorgetrokken strepen niet gebruiken.", "bron": "RVV art. 10 lid 1 en 2" },
-        { "tip": "'Rechts rijden, links inhalen' – de basis van elke rit." }
+        {
+          "tekst": "De belangrijkste regel voor je plaats op de weg is kort: **houd zoveel mogelijk rechts**. Dat geldt op een smalle straat, maar ook op een autosnelweg met drie rijstroken. Heb je iemand ingehaald en is de rechter rijstrook weer vrij? Dan ga je terug naar rechts.\n\nAls automobilist rijd je op de **rijbaan**. Het fietspad, het trottoir en het voetpad zijn niet voor jou."
+        },
+        {
+          "regel": "Bestuurders moeten zoveel mogelijk rechts houden.",
+          "bron": "RVV art. 3 lid 1"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h5_02_snelweg_100.jpg",
+            "snelheid": 100,
+            "alt": "Autosnelweg met drie rijstroken, jij rijdt op de rechter rijstrook"
+          },
+          "onderschrift": "Ook op een weg met drie rijstroken hoor je op de rechter rijstrook, behalve als je inhaalt."
+        },
+        {
+          "tekst": "Op sommige wegen ligt een **fietsstrook**: een strook op de rijbaan met fietsjes erop. Is die strook gemarkeerd met een **doorgetrokken streep**, dan mag je er als automobilist niet op rijden. Alleen fietsers en bestuurders van een gehandicaptenvoertuig mogen die strook gebruiken."
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "stoep"
+              },
+              {
+                "type": "fietspad"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "fietspad"
+              },
+              {
+                "type": "stoep"
+              }
+            ],
+            "lijnen": [
+              "geen",
+              "doorgetrokken",
+              "onderbroken",
+              "doorgetrokken",
+              "geen"
+            ],
+            "objecten": [
+              {
+                "x": 18,
+                "strook": 3,
+                "label": "Jij",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              },
+              {
+                "x": 36,
+                "strook": 2,
+                "richting": "links",
+                "kleur": "#8d99ae"
+              },
+              {
+                "x": 30,
+                "strook": 4,
+                "type": "fietser",
+                "label": "Fietser",
+                "richting": "rechts"
+              }
+            ]
+          },
+          "onderschrift": "Fietsstroken met een doorgetrokken streep: daar mag jij niet op rijden."
+        },
+        {
+          "regel": "Auto's en andere motorvoertuigen gebruiken de rijbaan. Andere bestuurders dan fietsers en bestuurders van een gehandicaptenvoertuig mogen een fietsstrook met doorgetrokken strepen niet gebruiken.",
+          "bron": "RVV art. 10 lid 1 en 2"
+        },
+        {
+          "tip": "'Rechts rijden, links inhalen' – de basis van elke rit."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je rijdt op een autosnelweg met drie rijstroken. Je hebt net een vrachtauto ingehaald. De rechter rijstrook is helemaal vrij. Wat doe je?",
-          "opties": ["Op de middelste rijstrook blijven, dat is ook goed", "Terug naar de rechter rijstrook", "Op de linker rijstrook blijven als je de maximumsnelheid rijdt"],
+          "opties": [
+            "Op de middelste rijstrook blijven, dat is ook goed",
+            "Terug naar de rechter rijstrook",
+            "Op de linker rijstrook blijven als je de maximumsnelheid rijdt"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 3, "rijstrook": 2, "objecten": [ { "type": "auto", "x": "links", "z": 30, "kleur": "#8338ec" } ], "snelheid": 100 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_01_snelweg_3strook.jpg",
+            "snelheid": 100,
+            "alt": "Je rijdt op een autosnelweg met drie rijstroken. Je hebt net een vrachtauto inge"
+          },
           "uitleg": "Je moet zoveel mogelijk rechts houden. Is de rechter rijstrook vrij en is er geen file, dan ga je daar weer rijden.",
           "bron": "RVV art. 3 lid 1"
         },
         {
           "type": "jn",
           "vraag": "Rechts van jouw rijstrook ligt een fietsstrook met een doorgetrokken streep. Voor je wacht een auto om linksaf te slaan. Mag je over de fietsstrook rechts langs die auto rijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
           "uitleg": "Een fietsstrook met doorgetrokken strepen is alleen voor fietsers en bestuurders van een gehandicaptenvoertuig. Je wacht dus, of je rijdt alleen rechts langs de auto als dat op je eigen rijstrook kan.",
           "bron": "RVV art. 10 lid 2"
@@ -36,30 +123,87 @@
     {
       "titel": "Inhalen doe je links",
       "blokken": [
-        { "tekst": "De hoofdregel is simpel: **inhalen doe je links**. Je gaat dus links langs het voertuig voor je en daarna weer terug naar rechts.\n\nVoor je gaat inhalen, controleer je goed:\n- Geef **richting aan** voordat je uitwijkt om een ander motorvoertuig in te halen.\n- Ga je naar een andere rijstrook, dan **wissel je van rijstrook**. Dat is een bijzondere manoeuvre: het verkeer op die rijstrook gaat voor.\n- Ga je na het inhalen weer naar rechts, dan is dat ook een zijdelingse verplaatsing. Geef dan weer richting aan." },
-        { "regel": "Inhalen gebeurt links.", "bron": "RVV art. 11 lid 1" },
-        { "regel": "Bestuurders van een motorvoertuig geven richting aan als ze een ander motorvoertuig willen inhalen, als ze van rijstrook wisselen en bij alle andere belangrijke zijdelingse verplaatsingen. Wie van rijstrook wisselt, laat het overige verkeer voorgaan.", "bron": "RVV art. 55 en 54" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "objecten": [ { "type": "vrachtwagen", "x": "rijstrook", "z": 16 } ], "snelheid": 60, "alt": "Langzame vrachtwagen voor je op een weg buiten de bebouwde kom, geen tegenliggers" }, "onderschrift": "Een onderbroken streep en geen tegenliggers: je mag links inhalen. Geef eerst richting aan." },
-        { "tekst": "Soms staat er een **inhaalverbod**. Met bord F1 mogen motorvoertuigen elkaar niet inhalen. Een fietser of bromfietser is geen motorvoertuig: die valt niet onder dit verbod. Bord F3 geldt alleen voor vrachtauto's." },
-        { "beeld": { "type": "borden", "items": [ { "code": "F1", "tekst": "Verbod voor motorvoertuigen om elkaar in te halen" }, { "code": "F2", "tekst": "Einde van dat inhaalverbod" }, { "code": "F3", "tekst": "Verbod voor vrachtauto's om motorvoertuigen in te halen" } ] }, "onderschrift": "Borden die het inhalen verbieden." },
-        { "letop": "Een fietser mag jou wél rechts inhalen. Fietsers halen elkaar links in, maar andere bestuurders mogen ze rechts inhalen. Kijk dus altijd goed rechts, vooral als je rechtsaf wilt.", "bron": "RVV art. 11 lid 3" }
+        {
+          "tekst": "De hoofdregel is simpel: **inhalen doe je links**. Je gaat dus links langs het voertuig voor je en daarna weer terug naar rechts.\n\nVoor je gaat inhalen, controleer je goed:\n- Geef **richting aan** voordat je uitwijkt om een ander motorvoertuig in te halen.\n- Ga je naar een andere rijstrook, dan **wissel je van rijstrook**. Dat is een bijzondere manoeuvre: het verkeer op die rijstrook gaat voor.\n- Ga je na het inhalen weer naar rechts, dan is dat ook een zijdelingse verplaatsing. Geef dan weer richting aan."
+        },
+        {
+          "regel": "Inhalen gebeurt links.",
+          "bron": "RVV art. 11 lid 1"
+        },
+        {
+          "regel": "Bestuurders van een motorvoertuig geven richting aan als ze een ander motorvoertuig willen inhalen, als ze van rijstrook wisselen en bij alle andere belangrijke zijdelingse verplaatsingen. Wie van rijstrook wisselt, laat het overige verkeer voorgaan.",
+          "bron": "RVV art. 55 en 54"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_02_vrachtwagen_buiten.jpg",
+            "snelheid": 60,
+            "alt": "Langzame vrachtwagen voor je op een weg buiten de bebouwde kom, geen tegenliggers"
+          },
+          "onderschrift": "Een onderbroken streep en geen tegenliggers: je mag links inhalen. Geef eerst richting aan."
+        },
+        {
+          "tekst": "Soms staat er een **inhaalverbod**. Met bord F1 mogen motorvoertuigen elkaar niet inhalen. Een fietser of bromfietser is geen motorvoertuig: die valt niet onder dit verbod. Bord F3 geldt alleen voor vrachtauto's."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "F1",
+                "tekst": "Verbod voor motorvoertuigen om elkaar in te halen"
+              },
+              {
+                "code": "F2",
+                "tekst": "Einde van dat inhaalverbod"
+              },
+              {
+                "code": "F3",
+                "tekst": "Verbod voor vrachtauto's om motorvoertuigen in te halen"
+              }
+            ]
+          },
+          "onderschrift": "Borden die het inhalen verbieden."
+        },
+        {
+          "letop": "Een fietser mag jou wél rechts inhalen. Fietsers halen elkaar links in, maar andere bestuurders mogen ze rechts inhalen. Kijk dus altijd goed rechts, vooral als je rechtsaf wilt.",
+          "bron": "RVV art. 11 lid 3"
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je rijdt op een autoweg met twee rijstroken in jouw richting. Het is rustig, er is geen file. De auto op de linker rijstrook rijdt langzamer dan jij. Mag je hem rechts inhalen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "rijstrook": 1, "borden": [ { "code": "G3", "z": 14, "kant": "rechts" } ], "objecten": [ { "type": "auto", "x": "links", "z": 14, "kleur": "#e9c46a" } ], "snelheid": 100 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_03_autoweg_links_traag.jpg",
+            "snelheid": 100,
+            "alt": "Je rijdt op een autoweg met twee rijstroken in jouw richting. Het is rustig, er "
+          },
           "uitleg": "Inhalen gebeurt links. Rechts inhalen mag alleen in een paar uitzonderingen, zoals bij file. Daar is hier geen sprake van.",
           "bron": "RVV art. 11 lid 1; art. 13 lid 2"
         },
         {
           "type": "mk",
           "vraag": "Je rijdt achter een langzame auto. Wat betekent dit bord voor jou?",
-          "opties": ["Alleen vrachtauto's mogen niet inhalen", "Je mag de auto inhalen als de weg vrij is", "Je mag de auto niet inhalen"],
+          "opties": [
+            "Alleen vrachtauto's mogen niet inhalen",
+            "Je mag de auto inhalen als de weg vrij is",
+            "Je mag de auto niet inhalen"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "buiten", "borden": [ { "code": "F1", "z": 11, "kant": "rechts", "groot": true } ], "objecten": [ { "type": "auto", "x": "rijstrook", "z": 20, "kleur": "#6d597a" } ], "snelheid": 60 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_04_bord_f1.jpg",
+            "snelheid": 60,
+            "alt": "Je rijdt achter een langzame auto. Wat betekent dit bord voor jou?"
+          },
           "uitleg": "Bord F1 is een verbod voor motorvoertuigen om elkaar in te halen. Jouw auto en de auto voor je zijn allebei motorvoertuigen, dus je haalt niet in.",
           "bron": "Bijlage 1 RVV, bord F1"
         }
@@ -68,39 +212,177 @@
     {
       "titel": "Rechts inhalen: de uitzonderingen",
       "blokken": [
-        { "tekst": "Rechts inhalen mag alleen in deze situaties:\n- Een bestuurder heeft **links voorgesorteerd** en geeft aan dat hij **linksaf** wil. Die haal je juist rechts in.\n- Je rijdt **rechts van een blokmarkering**, bijvoorbeeld op een uitrijstrook. Dan mag je verkeer links van die markering rechts inhalen.\n- Een **tram** mag je rechts inhalen.\n- Bij **file** mag je rechts inhalen. Je hoeft dan ook niet de meest rechtse rijstrook te volgen." },
-        { "regel": "Bestuurders die links hebben voorgesorteerd en aangeven dat ze linksaf willen, worden rechts ingehaald. Bestuurders rechts van een blokmarkering mogen bestuurders links van die markering rechts inhalen. Trams mag je rechts inhalen.", "bron": "RVV art. 11 lid 2, 4 en 5" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 18 }, "route": "rechtdoor", "objecten": [ { "type": "auto", "x": -0.9, "z": 13, "knipper": "links", "remlicht": true, "kleur": "#3a86ff" } ], "snelheid": 30, "alt": "Auto voor je die links heeft voorgesorteerd en richting links aangeeft" }, "onderschrift": "Deze auto heeft links voorgesorteerd en wil linksaf. Jij gaat rechtdoor en haalt hem rechts in." },
-        { "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "berm" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "berm" } ], "lijnen": ["doorgetrokken", "onderbroken", "blok", "doorgetrokken"], "objecten": [ { "x": 32, "strook": 3, "label": "Jij", "kleur": "#e63946", "richting": "rechts" }, { "x": 24, "strook": 2, "richting": "rechts", "kleur": "#8d99ae" }, { "x": 14, "strook": 1, "richting": "rechts", "kleur": "#2a9d8f" } ] }, "onderschrift": "Jij rijdt op de uitrijstrook, rechts van de blokmarkering. Je mag het langzamere verkeer links van je rechts inhalen." },
-        { "regel": "Bij file hoef je niet de meest rechtse rijstrook te volgen. Files mogen aan de rechterkant worden ingehaald.", "bron": "RVV art. 13 lid 1 en 2" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "tramrails": "midden", "objecten": [ { "type": "tram", "x": "midden", "z": 16 } ], "snelheid": 30, "alt": "Tram op rails in het midden van de weg" }, "onderschrift": "Een tram mag je rechts inhalen." },
-        { "tip": "Rechts inhalen mag bij 'TAF-B': Tram, Afslaander naar links, File, Blokmarkering." }
+        {
+          "tekst": "Rechts inhalen mag alleen in deze situaties:\n- Een bestuurder heeft **links voorgesorteerd** en geeft aan dat hij **linksaf** wil. Die haal je juist rechts in.\n- Je rijdt **rechts van een blokmarkering**, bijvoorbeeld op een uitrijstrook. Dan mag je verkeer links van die markering rechts inhalen.\n- Een **tram** mag je rechts inhalen.\n- Bij **file** mag je rechts inhalen. Je hoeft dan ook niet de meest rechtse rijstrook te volgen."
+        },
+        {
+          "regel": "Bestuurders die links hebben voorgesorteerd en aangeven dat ze linksaf willen, worden rechts ingehaald. Bestuurders rechts van een blokmarkering mogen bestuurders links van die markering rechts inhalen. Trams mag je rechts inhalen.",
+          "bron": "RVV art. 11 lid 2, 4 en 5"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_05_links_voorgesorteerd.jpg",
+            "snelheid": 30,
+            "route": "rechtdoor",
+            "alt": "Auto voor je die links heeft voorgesorteerd en richting links aangeeft"
+          },
+          "onderschrift": "Deze auto heeft links voorgesorteerd en wil linksaf. Jij gaat rechtdoor en haalt hem rechts in."
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "berm"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "berm"
+              }
+            ],
+            "lijnen": [
+              "doorgetrokken",
+              "onderbroken",
+              "blok",
+              "doorgetrokken"
+            ],
+            "objecten": [
+              {
+                "x": 32,
+                "strook": 3,
+                "label": "Jij",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              },
+              {
+                "x": 24,
+                "strook": 2,
+                "richting": "rechts",
+                "kleur": "#8d99ae"
+              },
+              {
+                "x": 14,
+                "strook": 1,
+                "richting": "rechts",
+                "kleur": "#2a9d8f"
+              }
+            ]
+          },
+          "onderschrift": "Jij rijdt op de uitrijstrook, rechts van de blokmarkering. Je mag het langzamere verkeer links van je rechts inhalen."
+        },
+        {
+          "regel": "Bij file hoef je niet de meest rechtse rijstrook te volgen. Files mogen aan de rechterkant worden ingehaald.",
+          "bron": "RVV art. 13 lid 1 en 2"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_06_tram_midden.jpg",
+            "snelheid": 30,
+            "alt": "Tram op rails in het midden van de weg"
+          },
+          "onderschrift": "Een tram mag je rechts inhalen."
+        },
+        {
+          "tip": "Rechts inhalen mag bij 'TAF-B': Tram, Afslaander naar links, File, Blokmarkering."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "De auto voor je heeft links voorgesorteerd en geeft richting aan naar links. Jij wilt rechtdoor. Mag je hem rechts inhalen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 17 }, "route": "rechtdoor", "objecten": [ { "type": "auto", "x": -0.9, "z": 12, "knipper": "links", "remlicht": true, "kleur": "#e76f51" } ], "snelheid": 25 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_05_links_voorgesorteerd.jpg",
+            "snelheid": 25,
+            "route": "rechtdoor",
+            "alt": "De auto voor je heeft links voorgesorteerd en geeft richting aan naar links. Jij"
+          },
           "uitleg": "Een bestuurder die links heeft voorgesorteerd en aangeeft linksaf te gaan, haal je juist rechts in. Links langs hem gaan zou gevaarlijk zijn.",
           "bron": "RVV art. 11 lid 2"
         },
         {
           "type": "jn",
           "vraag": "Je rijdt op de uitrijstrook (Jij). Die is met een blokmarkering van de doorgaande rijbaan gescheiden. Het verkeer op de doorgaande rijbaan rijdt langzamer dan jij. Mag je dat verkeer rechts inhalen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "berm" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "berm" } ], "lijnen": ["doorgetrokken", "onderbroken", "blok", "doorgetrokken"], "objecten": [ { "x": 22, "strook": 3, "label": "Jij", "kleur": "#e63946", "richting": "rechts" }, { "x": 30, "strook": 2, "richting": "rechts", "kleur": "#8d99ae" } ] },
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "berm"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "berm"
+              }
+            ],
+            "lijnen": [
+              "doorgetrokken",
+              "onderbroken",
+              "blok",
+              "doorgetrokken"
+            ],
+            "objecten": [
+              {
+                "x": 22,
+                "strook": 3,
+                "label": "Jij",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              },
+              {
+                "x": 30,
+                "strook": 2,
+                "richting": "rechts",
+                "kleur": "#8d99ae"
+              }
+            ]
+          },
           "uitleg": "Wie rechts van een blokmarkering rijdt, mag bestuurders links van die markering rechts inhalen. Een uitrijstrook is met een blokmarkering van de doorgaande rijbaan gescheiden.",
           "bron": "RVV art. 11 lid 4; art. 1 (uitrijstrook)"
         },
         {
           "type": "jn",
           "vraag": "Op de linker rijstrook staat het verkeer in de file. Op jouw rijstrook kun je langzaam doorrijden. Mag je de file zo rechts inhalen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "snelweg", "stroken": 2, "rijstrook": 1, "objecten": [ { "type": "auto", "x": "links", "z": 9, "remlicht": true, "kleur": "#8d99ae" }, { "type": "vrachtwagen", "x": "links", "z": 16, "remlicht": true }, { "type": "auto", "x": "links", "z": 25, "remlicht": true, "kleur": "#2a9d8f" } ], "snelheid": 30 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_07_file_rechts.jpg",
+            "snelheid": 30,
+            "alt": "Op de linker rijstrook staat het verkeer in de file. Op jouw rijstrook kun je la"
+          },
           "uitleg": "Files mag je aan de rechterkant inhalen. Bij file hoef je ook niet per se de meest rechtse rijstrook te volgen.",
           "bron": "RVV art. 13 lid 1 en 2"
         }
@@ -109,31 +391,79 @@
     {
       "titel": "Niet inhalen bij een zebrapad, niet blokkeren op een kruispunt",
       "blokken": [
-        { "tekst": "Vlak vóór of op een **zebrapad** (voetgangersoversteekplaats) mag je **nooit** een voertuig inhalen. De auto die je inhaalt, kan een overstekende voetganger voor jou verbergen. Misschien stopt die auto juist om de voetganger te laten oversteken." },
-        { "regel": "Het is verboden een voertuig vlak voor of op een voetgangersoversteekplaats in te halen.", "bron": "RVV art. 12" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "zebra": 17, "borden": [ { "code": "L2", "z": 15 } ], "objecten": [ { "type": "auto", "x": "rijstrook", "z": 11, "kleur": "#457b9d" } ], "snelheid": 30, "alt": "Auto voor je vlak voor een zebrapad" }, "onderschrift": "Een zebrapad vlak voor je: niet inhalen." },
-        { "tekst": "Ook een **kruispunt** mag je niet blokkeren. Staat het verkeer achter het kruispunt stil? Rijd dan pas het kruispunt op als je er ook weer af kunt. Dat geldt ook als het verkeerslicht op groen staat." },
-        { "regel": "Bestuurders mogen een kruispunt niet blokkeren.", "bron": "RVV art. 14" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 14 }, "licht": "groen", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 22, "remlicht": true, "kleur": "#e9c46a" }, { "type": "bus", "x": "rijstrook", "z": 29, "remlicht": true } ], "snelheid": 20, "alt": "Groen licht, maar achter het kruispunt staat het verkeer stil" }, "onderschrift": "Groen licht, maar geen plek achter het kruispunt: je wacht vóór het kruispunt." },
-        { "letop": "Bij een overweg geldt hetzelfde idee: je gaat de overweg pas op als je direct kunt doorrijden en de overweg helemaal kunt vrijmaken.", "bron": "RVV art. 15a lid 1" },
-        { "tip": "Zebra in zicht? Inhalen is dicht." }
+        {
+          "tekst": "Vlak vóór of op een **zebrapad** (voetgangersoversteekplaats) mag je **nooit** een voertuig inhalen. De auto die je inhaalt, kan een overstekende voetganger voor jou verbergen. Misschien stopt die auto juist om de voetganger te laten oversteken."
+        },
+        {
+          "regel": "Het is verboden een voertuig vlak voor of op een voetgangersoversteekplaats in te halen.",
+          "bron": "RVV art. 12"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_08_zebra_inhalen.jpg",
+            "snelheid": 30,
+            "alt": "Auto voor je vlak voor een zebrapad"
+          },
+          "onderschrift": "Een zebrapad vlak voor je: niet inhalen."
+        },
+        {
+          "tekst": "Ook een **kruispunt** mag je niet blokkeren. Staat het verkeer achter het kruispunt stil? Rijd dan pas het kruispunt op als je er ook weer af kunt. Dat geldt ook als het verkeerslicht op groen staat."
+        },
+        {
+          "regel": "Bestuurders mogen een kruispunt niet blokkeren.",
+          "bron": "RVV art. 14"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_09_kruispunt_vol.jpg",
+            "snelheid": 20,
+            "alt": "Groen licht, maar achter het kruispunt staat het verkeer stil"
+          },
+          "onderschrift": "Groen licht, maar geen plek achter het kruispunt: je wacht vóór het kruispunt."
+        },
+        {
+          "letop": "Bij een overweg geldt hetzelfde idee: je gaat de overweg pas op als je direct kunt doorrijden en de overweg helemaal kunt vrijmaken.",
+          "bron": "RVV art. 15a lid 1"
+        },
+        {
+          "tip": "Zebra in zicht? Inhalen is dicht."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Voor je rijdt een langzame auto. Mag je die auto vlak vóór het zebrapad nog inhalen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "zebra": 18, "borden": [ { "code": "L2", "z": 16 } ], "objecten": [ { "type": "auto", "x": "rijstrook", "z": 10, "kleur": "#6d597a" } ], "snelheid": 30 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_08_zebra_inhalen.jpg",
+            "snelheid": 30,
+            "alt": "Voor je rijdt een langzame auto. Mag je die auto vlak vóór het zebrapad nog inha"
+          },
           "uitleg": "Vlak voor of op een zebrapad inhalen is altijd verboden. De auto die je inhaalt, kan een overstekende voetganger voor jou verbergen.",
           "bron": "RVV art. 12"
         },
         {
           "type": "mk",
           "vraag": "Het verkeerslicht staat op groen. Vlak achter het kruispunt staat het verkeer stil. Je zou midden op het kruispunt moeten stoppen. Wat doe je?",
-          "opties": ["Vóór het kruispunt wachten tot er achter het kruispunt plek is", "Doorrijden, want je hebt groen", "Tot halverwege het kruispunt rijden en daar wachten"],
+          "opties": [
+            "Vóór het kruispunt wachten tot er achter het kruispunt plek is",
+            "Doorrijden, want je hebt groen",
+            "Tot halverwege het kruispunt rijden en daar wachten"
+          ],
           "antwoord": 0,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 15 }, "licht": "groen", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 22, "remlicht": true, "kleur": "#2a9d8f" }, { "type": "auto", "x": "rijstrook", "z": 28, "remlicht": true, "kleur": "#e63946" } ], "snelheid": 20 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_09_kruispunt_vol.jpg",
+            "snelheid": 20,
+            "alt": "Het verkeerslicht staat op groen. Vlak achter het kruispunt staat het verkeer st"
+          },
           "uitleg": "Je mag een kruispunt niet blokkeren. Ook bij groen licht rijd je pas het kruispunt op als je er ook weer af kunt.",
           "bron": "RVV art. 14"
         }
@@ -142,30 +472,78 @@
     {
       "titel": "Voorsorteren en afslaan",
       "blokken": [
-        { "tekst": "Wil je afslaan, dan ga je op tijd op de goede plek rijden. Dat heet **voorsorteren**.\n- **Rechtsaf**: je gaat op tijd zoveel mogelijk **rechts** rijden.\n- **Linksaf**: je gaat op tijd zoveel mogelijk **tegen de wegas** rijden (het midden van de weg). Is de rijbaan alleen voor verkeer in jouw richting, dan houd je zoveel mogelijk **links**.\n\nZo kan het verkeer dat rechtdoor gaat je rechts passeren. Voordat je afslaat, geef je altijd **richting aan**." },
-        { "regel": "Wie naar rechts wil afslaan, gaat tijdig zoveel mogelijk rechts rijden. Wie naar links wil afslaan, rijdt tijdig zoveel mogelijk tegen de wegas, of houdt op een rijbaan voor één richting zoveel mogelijk links. Voor het afslaan geef je richting aan.", "bron": "RVV art. 17 lid 1 en 2" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 18 }, "route": "links", "objecten": [ { "type": "auto", "x": "tegen", "z": 34, "richting": "tegen", "kleur": "#8d99ae" } ], "snelheid": 20, "alt": "Linksaf slaan op een kruispunt" }, "onderschrift": "Linksaf: je rijdt op tijd tegen het midden van de weg en geeft richting aan naar links." },
-        { "tekst": "Op grotere kruispunten liggen **voorsorteerstroken** met pijlen op het wegdek. De pijl op jouw strook is verplicht: die richting moet je op het kruispunt ook echt rijden. Sta je op de verkeerde strook? Volg dan toch de pijl en rijd verderop om.\n\nOok op een **uitrijstrook** met pijlen volg je de richting van de pijlen op jouw strook." },
-        { "regel": "Op een kruispunt volg je de richting die de voorsorteerstrook aangeeft waarop je staat. Op een uitrijstrook volg je ter hoogte van de pijlen de richting die jouw strook aangeeft.", "bron": "RVV art. 78 lid 1 en 2" },
-        { "beeld": { "type": "zicht", "weg": "binnen", "stroken": 2, "rijstrook": 1, "tegen": false, "strookLijn": "doorgetrokken", "pijlWeg": { "z": 9 }, "kruispunt": { "z": 20 }, "snelheid": 15, "alt": "Voorsorteerstrook met een pijl rechtdoor" }, "onderschrift": "Een pijl rechtdoor op jouw strook: op het kruispunt ga je rechtdoor." },
-        { "tip": "Pijl op de strook = belofte: die richting ga je ook echt op." }
+        {
+          "tekst": "Wil je afslaan, dan ga je op tijd op de goede plek rijden. Dat heet **voorsorteren**.\n- **Rechtsaf**: je gaat op tijd zoveel mogelijk **rechts** rijden.\n- **Linksaf**: je gaat op tijd zoveel mogelijk **tegen de wegas** rijden (het midden van de weg). Is de rijbaan alleen voor verkeer in jouw richting, dan houd je zoveel mogelijk **links**.\n\nZo kan het verkeer dat rechtdoor gaat je rechts passeren. Voordat je afslaat, geef je altijd **richting aan**."
+        },
+        {
+          "regel": "Wie naar rechts wil afslaan, gaat tijdig zoveel mogelijk rechts rijden. Wie naar links wil afslaan, rijdt tijdig zoveel mogelijk tegen de wegas, of houdt op een rijbaan voor één richting zoveel mogelijk links. Voor het afslaan geef je richting aan.",
+          "bron": "RVV art. 17 lid 1 en 2"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_07_linksaf_tegenligger.jpg",
+            "snelheid": 20,
+            "route": "links",
+            "alt": "Linksaf slaan op een kruispunt"
+          },
+          "onderschrift": "Linksaf: je rijdt op tijd tegen het midden van de weg en geeft richting aan naar links."
+        },
+        {
+          "tekst": "Op grotere kruispunten liggen **voorsorteerstroken** met pijlen op het wegdek. De pijl op jouw strook is verplicht: die richting moet je op het kruispunt ook echt rijden. Sta je op de verkeerde strook? Volg dan toch de pijl en rijd verderop om.\n\nOok op een **uitrijstrook** met pijlen volg je de richting van de pijlen op jouw strook."
+        },
+        {
+          "regel": "Op een kruispunt volg je de richting die de voorsorteerstrook aangeeft waarop je staat. Op een uitrijstrook volg je ter hoogte van de pijlen de richting die jouw strook aangeeft.",
+          "bron": "RVV art. 78 lid 1 en 2"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_10_voorsorteer_pijl.jpg",
+            "snelheid": 15,
+            "alt": "Voorsorteerstrook met een pijl rechtdoor"
+          },
+          "onderschrift": "Een pijl rechtdoor op jouw strook: op het kruispunt ga je rechtdoor."
+        },
+        {
+          "tip": "Pijl op de strook = belofte: die richting ga je ook echt op."
+        }
       ],
       "vragen": [
         {
           "type": "mk",
           "vraag": "Je rijdt op een weg met verkeer in beide richtingen. Bij het volgende kruispunt wil je linksaf. Hoe sorteer je voor?",
-          "opties": ["Je gaat op tijd zoveel mogelijk rechts rijden", "Je gaat op tijd zoveel mogelijk tegen de wegas (het midden van de weg) rijden", "Je blijft in het midden van je weghelft"],
+          "opties": [
+            "Je gaat op tijd zoveel mogelijk rechts rijden",
+            "Je gaat op tijd zoveel mogelijk tegen de wegas (het midden van de weg) rijden",
+            "Je blijft in het midden van je weghelft"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "binnen", "kruispunt": { "z": 18 }, "route": "links", "snelheid": 30 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h2_07_linksaf_tegenligger.jpg",
+            "snelheid": 30,
+            "route": "links",
+            "alt": "Je rijdt op een weg met verkeer in beide richtingen. Bij het volgende kruispunt "
+          },
           "uitleg": "Wie linksaf wil, sorteert voor door op tijd zoveel mogelijk tegen de wegas te rijden. Zo kan verkeer dat rechtdoor gaat je rechts passeren.",
           "bron": "RVV art. 17 lid 1 onder b"
         },
         {
           "type": "mk",
           "vraag": "Je staat op deze voorsorteerstrook. Nu pas merk je dat je linksaf had gemoeten. Wat doe je?",
-          "opties": ["Linksaf slaan, als je maar richting aangeeft", "Op het kruispunt stoppen tot je van strook kunt wisselen", "Rechtdoor rijden en verderop omrijden"],
+          "opties": [
+            "Linksaf slaan, als je maar richting aangeeft",
+            "Op het kruispunt stoppen tot je van strook kunt wisselen",
+            "Rechtdoor rijden en verderop omrijden"
+          ],
           "antwoord": 2,
-          "beeld": { "type": "zicht", "weg": "binnen", "stroken": 2, "rijstrook": 1, "tegen": false, "strookLijn": "doorgetrokken", "pijlWeg": { "z": 9 }, "kruispunt": { "z": 19 }, "snelheid": 10 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_10_voorsorteer_pijl.jpg",
+            "snelheid": 10,
+            "alt": "Je staat op deze voorsorteerstrook. Nu pas merk je dat je linksaf had gemoeten. "
+          },
           "uitleg": "Op een kruispunt volg je de richting die jouw voorsorteerstrook aangeeft. Op jouw strook staat een pijl rechtdoor. Je rijdt dus rechtdoor en zoekt een andere route.",
           "bron": "RVV art. 78 lid 1"
         }
@@ -174,28 +552,68 @@
     {
       "titel": "Strepen en vlakken op de weg",
       "blokken": [
-        { "tekst": "Strepen op de weg vertellen je waar je mag rijden.\n- Over een **onderbroken streep** mag je heen, bijvoorbeeld om in te halen of van rijstrook te wisselen.\n- Over een **doorgetrokken streep** mag je **niet** heen. Ligt die streep tussen jouw weghelft en die van de tegenliggers, dan mag je ook niet links van die streep rijden.\n\nEen doorgetrokken streep langs de rand van de rijbaan valt niet onder dit verbod." },
-        { "beeld": { "type": "zicht", "weg": "buiten", "midden": "doorgetrokken", "objecten": [ { "type": "vrachtwagen", "x": "rijstrook", "z": 15 }, { "type": "auto", "x": "tegen", "z": 38, "richting": "tegen", "kleur": "#e9c46a" } ], "snelheid": 50, "alt": "Doorgetrokken streep in het midden van de weg, een vrachtwagen voor je" }, "onderschrift": "Doorgetrokken streep in het midden: niet overschrijden, dus hier niet inhalen." },
-        { "regel": "Een doorgetrokken streep die niet langs de rand van de rijbaan ligt, mag je niet overschrijden. Uitzonderingen:\n- je gaat naar een vluchtstrook, vluchthaven of spitsstrook naast je rijstrook, of je komt daar vandaan\n- aan jouw kant van de streep ligt een onderbroken streep\n- je mag een fietsstrook gebruiken (bijvoorbeeld als fietser) en de doorgetrokken streep ligt tussen die fietsstrook en de rijstrook", "bron": "RVV art. 76 lid 1 en 2" },
-        { "tekst": "Soms liggen er **twee strepen naast elkaar**: een doorgetrokken en een onderbroken streep. Dan kijk je naar de streep **aan jouw kant**. Is die onderbroken, dan mag jij erover. Is die doorgetrokken, dan niet.\n\nEen **verdrijvingsvlak** is een vlak met schuine strepen op de rijbaan. Een **puntstuk** is een vlak op het wegdek waar wegen, rijstroken of rijbanen splitsen of samenkomen. Op een verdrijvingsvlak en een puntstuk mag je niet rijden. Mis je je afslag, dan rijd je door naar de volgende." },
-        { "regel": "Bestuurders mogen verdrijvingsvlakken en puntstukken niet gebruiken.", "bron": "RVV art. 77 lid 1" },
-        { "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "objecten": [ { "type": "auto", "x": "tegen", "z": 40, "richting": "tegen", "kleur": "#2a9d8f" } ], "snelheid": 70, "alt": "Onderbroken streep in het midden van de weg" }, "onderschrift": "Onderbroken streep: je mag erover om in te halen, als dat veilig kan." },
-        { "tip": "Streep aan jouw kant onderbroken = jij mag; doorgetrokken = jij niet." }
+        {
+          "tekst": "Strepen op de weg vertellen je waar je mag rijden.\n- Over een **onderbroken streep** mag je heen, bijvoorbeeld om in te halen of van rijstrook te wisselen.\n- Over een **doorgetrokken streep** mag je **niet** heen. Ligt die streep tussen jouw weghelft en die van de tegenliggers, dan mag je ook niet links van die streep rijden.\n\nEen doorgetrokken streep langs de rand van de rijbaan valt niet onder dit verbod."
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_11_doorgetrokken_vracht.jpg",
+            "snelheid": 50,
+            "alt": "Doorgetrokken streep in het midden van de weg, een vrachtwagen voor je"
+          },
+          "onderschrift": "Doorgetrokken streep in het midden: niet overschrijden, dus hier niet inhalen."
+        },
+        {
+          "regel": "Een doorgetrokken streep die niet langs de rand van de rijbaan ligt, mag je niet overschrijden. Uitzonderingen:\n- je gaat naar een vluchtstrook, vluchthaven of spitsstrook naast je rijstrook, of je komt daar vandaan\n- aan jouw kant van de streep ligt een onderbroken streep\n- je mag een fietsstrook gebruiken (bijvoorbeeld als fietser) en de doorgetrokken streep ligt tussen die fietsstrook en de rijstrook",
+          "bron": "RVV art. 76 lid 1 en 2"
+        },
+        {
+          "tekst": "Soms liggen er **twee strepen naast elkaar**: een doorgetrokken en een onderbroken streep. Dan kijk je naar de streep **aan jouw kant**. Is die onderbroken, dan mag jij erover. Is die doorgetrokken, dan niet.\n\nEen **verdrijvingsvlak** is een vlak met schuine strepen op de rijbaan. Een **puntstuk** is een vlak op het wegdek waar wegen, rijstroken of rijbanen splitsen of samenkomen. Op een verdrijvingsvlak en een puntstuk mag je niet rijden. Mis je je afslag, dan rijd je door naar de volgende."
+        },
+        {
+          "regel": "Bestuurders mogen verdrijvingsvlakken en puntstukken niet gebruiken.",
+          "bron": "RVV art. 77 lid 1"
+        },
+        {
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_12_onderbroken_tegen.jpg",
+            "snelheid": 70,
+            "alt": "Onderbroken streep in het midden van de weg"
+          },
+          "onderschrift": "Onderbroken streep: je mag erover om in te halen, als dat veilig kan."
+        },
+        {
+          "tip": "Streep aan jouw kant onderbroken = jij mag; doorgetrokken = jij niet."
+        }
       ],
       "vragen": [
         {
           "type": "jn",
           "vraag": "Je rijdt buiten de bebouwde kom achter een langzame vrachtwagen. Mag je hier over de streep heen de vrachtwagen inhalen?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
-          "beeld": { "type": "zicht", "weg": "buiten", "midden": "doorgetrokken", "objecten": [ { "type": "vrachtwagen", "x": "rijstrook", "z": 14 } ], "snelheid": 50 },
+          "beeld": {
+            "type": "foto",
+            "src": "img/theorie/sc/h4_11_doorgetrokken_vracht.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt buiten de bebouwde kom achter een langzame vrachtwagen. Mag je hier ove"
+          },
           "uitleg": "In het midden van de weg ligt een doorgetrokken streep. Die mag je niet overschrijden. Je blijft achter de vrachtwagen tot de streep onderbroken is.",
           "bron": "RVV art. 76 lid 1"
         },
         {
           "type": "mk",
           "vraag": "Tussen jouw rijstrook en de rijstrook links ervan liggen twee strepen naast elkaar. Aan jouw kant ligt een onderbroken streep, aan de andere kant een doorgetrokken streep. Mag jij de strepen overschrijden?",
-          "opties": ["Ja, want aan jouw kant ligt de onderbroken streep", "Nee, een doorgetrokken streep mag nooit worden overschreden", "Alleen om af te slaan"],
+          "opties": [
+            "Ja, want aan jouw kant ligt de onderbroken streep",
+            "Nee, een doorgetrokken streep mag nooit worden overschreden",
+            "Alleen om af te slaan"
+          ],
           "antwoord": 0,
           "uitleg": "Een doorgetrokken streep mag je niet overschrijden, behalve als aan de kant waar jij vandaan komt een onderbroken streep ligt. Jij mag er dus over, het verkeer aan de andere kant niet.",
           "bron": "RVV art. 76 lid 1 en lid 2 onder b"
@@ -203,7 +621,10 @@
         {
           "type": "jn",
           "vraag": "Je bent bijna je afslag voorbij. Mag je over het verdrijvingsvlak (het vlak met schuine strepen) naar de uitrijstrook rijden?",
-          "opties": ["Ja", "Nee"],
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
           "antwoord": 1,
           "uitleg": "Verdrijvingsvlakken en puntstukken mag je niet gebruiken. Mis je je afslag, dan rijd je door naar de volgende.",
           "bron": "RVV art. 77 lid 1"
