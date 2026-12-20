@@ -1,0 +1,221 @@
+{
+  "module": "mens",
+  "intro": "Niet alleen borden en voorrang tellen op het CBR-examen. Ook jij als mens bepaalt hoe veilig je rijdt: let je op, heb je gedronken, zit iedereen goed vast? In dit hoofdstuk leer je de regels over je eigen gedrag, je telefoon, gordels en kinderzitjes, alcohol en drugs, en wat je doet na een ongeval of bij pech.",
+  "paragrafen": [
+    {
+      "titel": "Je gedrag: geen gevaar en geen hinder",
+      "blokken": [
+        { "tekst": "De belangrijkste regel in het verkeer is heel kort: **veroorzaak geen gevaar en geen hinder**. Ook niet als er uiteindelijk niets gebeurt. Het is al verboden als er gevaar **kan** ontstaan.\n\nDeze regel geldt voor iedereen: automobilisten, fietsers en voetgangers. Hij geldt ook als er geen bord of andere regel is voor jouw situatie." },
+        { "regel": "Het is iedereen verboden zich zo te gedragen dat gevaar op de weg ontstaat of kan ontstaan, of dat het verkeer wordt gehinderd of kan worden gehinderd.", "bron": "WVW art. 5" },
+        { "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "kind", "x": "stoep", "z": 15, "richting": "links" }, { "type": "bal", "x": 2, "z": 13 } ], "snelheid": 30, "alt": "Een kind op de stoep en een bal die de weg op rolt" }, "onderschrift": "Een bal rolt de straat op. Er kan elk moment een kind achteraan rennen." },
+        { "tekst": "Veroorzaak je door jouw **schuld** een ongeval waarbij iemand overlijdt of gewond raakt? Dan ben je strafbaar. Schuld betekent hier: je was onvoorzichtig of lette niet goed op. Je hoeft het dus niet expres te doen.\n\nNog zwaarder is het als je **met opzet** de regels ernstig overtreedt en daardoor levensgevaar ontstaat. Voorbeelden zijn gevaarlijk inhalen, door rood rijden, veel te hard rijden, heel dicht achter iemand rijden en tijdens het rijden je telefoon vasthouden." },
+        { "regel": "Het is verboden je zo te gedragen dat door jouw schuld een ongeval gebeurt waarbij een ander overlijdt of letsel oploopt. Opzettelijk ernstig de verkeersregels overtreden, met levensgevaar voor een ander, is ook verboden.", "bron": "WVW art. 6 en 5a" },
+        { "letop": "Op het examen lijkt een situatie soms 'net goed gegaan'. Toch is het een overtreding als er gevaar **had kunnen** ontstaan. Er hoeft geen ongeluk te gebeuren." }
+      ],
+      "vragen": [
+        {
+          "type": "gevaar",
+          "vraag": "Je rijdt 30 km/u. Er rolt een bal de weg op. Wat doe je?",
+          "opties": ["Remmen", "Gas loslaten", "Niets doen"],
+          "antwoord": 0,
+          "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "kind", "x": "stoep", "z": 16, "richting": "links" }, { "type": "bal", "x": 0.5, "z": 12 } ], "snelheid": 30 },
+          "uitleg": "De bal ligt al vlak voor je op de weg en het kind kan erachteraan rennen. Je moet nu remmen om een aanrijding te voorkomen. Doorrijden zou gevaar veroorzaken.",
+          "bron": "WVW art. 5"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je haalt een fietser heel krap in. Er gebeurt niets, maar de fietser schrikt. Wat is juist?",
+          "opties": ["Dit mag, want er is niets gebeurd", "Dit is verboden, want er kon gevaar ontstaan", "Dit is alleen verboden als de fietser valt"],
+          "antwoord": 1,
+          "uitleg": "De wet verbiedt ook gedrag waardoor gevaar kán ontstaan. Er hoeft geen ongeluk te gebeuren om in overtreding te zijn.",
+          "bron": "WVW art. 5"
+        }
+      ]
+    },
+    {
+      "titel": "Telefoon en afleiding",
+      "blokken": [
+        { "tekst": "Kijk je even op je telefoon, dan rijd je een stuk 'blind'. Daarom is het verboden om tijdens het rijden een **mobiel apparaat vast te houden**. Het maakt niet uit waarvoor: bellen, een bericht lezen, muziek kiezen of je route bekijken.\n\nHet verbod geldt voor elk apparaat waarmee je kunt communiceren of informatie kunt bekijken, zoals:\n- een mobiele telefoon\n- een tablet\n- een mediaspeler" },
+        { "regel": "Het is de bestuurder van een voertuig verboden tijdens het rijden een mobiel elektronisch apparaat vast te houden, zoals een mobiele telefoon, een tablet of een mediaspeler.", "bron": "RVV art. 61a" },
+        { "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "rechts", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 18, "kleur": "#457b9d", "remlicht": true }, { "type": "fietser", "x": "fietspad", "z": 11 } ], "snelheid": 40, "alt": "Een auto voor je remt, een fietser rijdt op het fietspad" }, "onderschrift": "De auto voor je remt. Kijk je net op je telefoon, dan zie je dat te laat." },
+        { "tekst": "Zit je telefoon vast in een **houder** en raak je hem niet aan? Dan overtreed je dit verbod niet, ook niet als je handsfree belt. Maar ook een gesprek of een scherm leidt je af. Ontstaat daardoor gevaar, dan overtreed je toch de regel dat je geen gevaar mag veroorzaken." },
+        { "tip": "Handen aan het stuur, telefoon in de houder: **vasthouden = verboden**." },
+        { "letop": "Het verbod gaat over **vasthouden**, niet over het soort gebruik. Ook 'alleen even navigeren' met de telefoon in je hand is verboden." }
+      ],
+      "vragen": [
+        {
+          "type": "jn",
+          "vraag": "Je rijdt hier 40 km/u. Je wilt snel een bericht lezen en neemt je telefoon daarvoor even in je hand. Mag dat?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "beeld": { "type": "zicht", "weg": "binnen", "fietspad": "rechts", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 22, "kleur": "#2a9d8f" }, { "type": "fietser", "x": "fietspad", "z": 14 } ], "snelheid": 40 },
+          "uitleg": "Tijdens het rijden een telefoon vasthouden is verboden, waarvoor je hem ook gebruikt. Ook kort een bericht lezen valt daaronder.",
+          "bron": "RVV art. 61a"
+        },
+        {
+          "type": "mk",
+          "vraag": "Wat mag je tijdens het rijden wél doen?",
+          "opties": ["Je tablet vasthouden om de route te bekijken", "Je telefoon vasthouden om een liedje te kiezen", "Handsfree bellen met je telefoon in een houder"],
+          "antwoord": 2,
+          "uitleg": "Het verbod gaat over het vasthouden van het apparaat. Handsfree bellen zonder de telefoon vast te houden is niet verboden. Het leidt wel af, dus blijf goed opletten.",
+          "bron": "RVV art. 61a; WVW art. 5"
+        }
+      ]
+    },
+    {
+      "titel": "Gordels, zitplaatsen en de laadruimte",
+      "blokken": [
+        { "tekst": "In een personenauto draagt **iedereen** de gordel: de bestuurder en alle passagiers, voorin en achterin. Gebruik de gordel goed. Hij mag niet zo zitten dat hij minder goed beschermt.\n\nIedereen zit tijdens het rijden op een **echte zitplaats**. Zijn de zitplaatsen voorzien van gordels? Dan mogen er niet meer passagiers mee dan er gordels zijn. Heeft je auto vijf gordels, dan mogen er dus maximaal vijf mensen in, jijzelf meegeteld." },
+        { "regel": "Bestuurders en passagiers van een personenauto gebruiken de autogordel. Op zitplaatsen met gordels worden niet meer passagiers vervoerd dan er gordels zijn. Tijdens het rijden zitten bestuurder en passagiers op de zitplaatsen die voor hen bestemd zijn.", "bron": "RVV art. 59 lid 1 en 7; RVV art. 58a lid 1" },
+        { "beeld": { "type": "symbolen", "items": [ { "code": "gordel", "tekst": "Gordel niet om: eerst vastklikken, dan rijden" } ] }, "onderschrift": "Iedereen in de auto draagt de gordel." },
+        { "tekst": "Wie is verantwoordelijk? Een passagier van **12 jaar of ouder** is zelf verantwoordelijk voor zijn gordel. Voor passagiers **jonger dan 12 jaar** ben jij als bestuurder verantwoordelijk. Zij moeten goed beveiligd zijn, anders overtreed jij de regel." },
+        { "regel": "Het is verboden personen te vervoeren in de open of gesloten laadruimte van een motorvoertuig, en in of op een aanhangwagen. Uitzonderingen gelden onder meer voor ambulances, politie en brandweer en voor optochten met een vergunning.", "bron": "RVV art. 61b" },
+        { "letop": "Ook in een gehuurde bestelauto mag niemand in de laadruimte meerijden, ook niet 'even' of 'op een kussen'. Passagiers horen op een zitplaats met een gordel." }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Dit lampje brandt. Je passagier van 16 jaar achterin heeft geen gordel om. Wie overtreedt de gordelregel?",
+          "opties": ["Alleen jij als bestuurder", "De passagier zelf", "Niemand, achterin hoeft geen gordel"],
+          "antwoord": 1,
+          "beeld": { "type": "symbolen", "items": ["gordel"] },
+          "uitleg": "Iedere passagier moet de gordel gebruiken, ook achterin. Jij bent als bestuurder verantwoordelijk voor kinderen jonger dan 12 jaar. Een passagier van 16 is zelf verantwoordelijk.",
+          "bron": "RVV art. 59 lid 1 en 8"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je rijdt met een bestelauto. Voorin is geen plaats meer. Mag een vriend achterin in de laadruimte op een krat meerijden?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "uitleg": "Personen vervoeren in de laadruimte van een motorvoertuig is verboden. Alleen voor bijvoorbeeld ambulance, politie en brandweer gelden uitzonderingen.",
+          "bron": "RVV art. 61b lid 1"
+        }
+      ]
+    },
+    {
+      "titel": "Kinderen veilig vervoeren",
+      "blokken": [
+        { "tekst": "Een gewone gordel is gemaakt voor volwassenen. Voor een klein kind loopt hij over de verkeerde plek. Daarom geldt: is een kind **jonger dan 18 jaar** én **kleiner dan 1,35 meter**, dan gebruikt het een geschikt **kinderzitje** met een keurmerk. Is het kind 1,35 meter of langer, dan gebruikt het de gewone gordel, net als jij." },
+        { "regel": "Passagiers jonger dan 18 jaar en kleiner dan 1,35 meter gebruiken een voor hen geschikt kinderbeveiligingssysteem met een keurmerk.", "bron": "RVV art. 59 lid 1" },
+        { "beeld": { "type": "zicht", "weg": "binnen", "parkeerstrook": "rechts", "objecten": [ { "type": "auto", "x": "parkeerstrook", "z": 10, "kleur": "#e76f51" }, { "type": "kind", "x": "stoep", "z": 12, "richting": "links" } ], "alt": "Een kind loopt naar een geparkeerde auto" }, "onderschrift": "Kleiner dan 1,35 meter? Dan is de gewone gordel niet genoeg: gebruik een kinderzitje." },
+        { "tekst": "Een **naar achteren gericht** kinderzitje (bijvoorbeeld voor een baby) mag niet voorin als daar een **voorairbag** werkt. Als de airbag bij een botsing opengaat, kan hij het kind ernstig verwonden. Het mag wel als de airbag is **uitgeschakeld**.\n\nEr zijn een paar uitzonderingen:\n- Passen er achterin na twee kinderzitjes geen drie zitjes meer? Dan mag het derde kind (3 jaar of ouder) daar met de gewone gordel.\n- Vervoer je **af en toe** en over een **korte afstand** een kind dat niet van jou is, en heb je geen zitje? Dan mag een kind van 3 jaar of ouder achterin met de gewone gordel. Dit geldt niet als een ouder van het kind de auto bestuurt of de eigenaar of houder van de auto is.\n- Heeft een (oude) auto geen gordels? Dan mag een kind jonger dan 3 jaar niet mee. Een kind van 3 tot 18 jaar dat kleiner is dan 1,35 meter zit dan niet voorin." },
+        { "regel": "Een passagier jonger dan 18 jaar wordt niet in een naar achteren gericht kinderzitje vervoerd op een zitplaats met een voorairbag, tenzij die airbag is uitgeschakeld. De bestuurder mag passagiers jonger dan 12 jaar niet anders vervoeren dan de wet voorschrijft.", "bron": "RVV art. 59 lid 2, 3 en 8; RVV art. 59b" },
+        { "tip": "Onder de 1-35 past het kind niet in de grote gordel: eerst een zitje. En: achterwaarts zitje voorin? Eerst de airbag 'in slaap' zetten." },
+        { "letop": "De grens is **lengte**, niet alleen leeftijd. Een kind van 10 jaar van 1,40 meter gebruikt de gewone gordel. Een kind van 12 jaar van 1,30 meter gebruikt nog een kinderzitje." }
+      ],
+      "vragen": [
+        {
+          "type": "getal",
+          "vraag": "Een kind jonger dan 18 jaar moet in de auto een kinderzitje gebruiken als het kleiner is dan ... meter.",
+          "antwoord": 1.35,
+          "eenheid": "meter",
+          "uitleg": "Kinderen onder de 18 die kleiner zijn dan 1,35 meter gebruiken een geschikt kinderzitje met keurmerk. Vanaf 1,35 meter is de gewone gordel genoeg.",
+          "bron": "RVV art. 59 lid 1"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je zet het naar achteren gerichte babystoeltje op de voorstoel. De voorairbag van die stoel is uitgeschakeld. Mag dat?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 0,
+          "uitleg": "Een naar achteren gericht kinderzitje mag niet op een plaats met een werkende voorairbag. Is de airbag uitgeschakeld, dan mag het wel.",
+          "bron": "RVV art. 59 lid 3"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je hebt twee kinderzitjes achterin, die allebei in gebruik zijn. Er past geen derde zitje meer. Je wilt nog een kind van 5 jaar (1,10 m) meenemen. Wat mag?",
+          "opties": ["Het kind mag achterin met de gewone gordel", "Het kind mag voorin zonder zitje", "Het kind mag niet mee"],
+          "antwoord": 0,
+          "uitleg": "Passen er na twee kinderzitjes geen drie zitjes meer, dan mag een derde kind van 3 jaar of ouder achterin met de gewone gordel. Voorin zonder zitje mag niet.",
+          "bron": "RVV art. 59b lid 1"
+        }
+      ]
+    },
+    {
+      "titel": "Alcohol, drugs en medicijnen",
+      "blokken": [
+        { "tekst": "Alcohol, drugs en sommige medicijnen maken je een slechtere bestuurder. Daarom gelden er wettelijke grenzen. De grens hangt af van hoe lang je je rijbewijs hebt.\n\n- **Ervaren bestuurder**: maximaal **0,5 promille** alcohol in je bloed.\n- **Beginnend bestuurder**: maximaal **0,2 promille**.\n\nJe bent beginnend bestuurder als je je eerste rijbewijs op je 18e of later hebt gehaald, en dat nog geen 5 jaar geleden is. Heb je je rijbewijs B vóór je 18e gehaald (begeleid rijden)? Dan ben je in elk geval beginner tot 5 jaar na het halen van rijbewijs B. Rijd je auto zonder rijbewijs, bijvoorbeeld tijdens je rijles, dan geldt ook 0,2 promille." },
+        { "regel": "Algemene grens: niet meer dan 0,5 milligram alcohol per milliliter bloed (0,5 promille), of 220 microgram per liter uitgeademde lucht.\n\nBeginnend bestuurder: niet meer dan 0,2 milligram per milliliter bloed (0,2 promille), of 88 microgram per liter uitgeademde lucht.", "bron": "WVW art. 8 lid 2, 3 en 4" },
+        { "beeld": { "type": "zicht", "weg": "buiten", "tijd": "nacht", "objecten": [ { "type": "auto", "x": "tegen", "z": 30, "richting": "tegen", "kleur": "#cccccc" } ], "snelheid": 70, "alt": "Een donkere weg buiten de bebouwde kom met een tegenligger" }, "onderschrift": "Na een avond uit: rijd alleen als je onder de grens zit, of laat een ander rijden." },
+        { "tekst": "Ook **medicijnen** en **drugs** kunnen je rijvaardigheid verminderen. Weet je (of had je moeten weten) dat een middel je rijden slechter maakt en kun je daardoor niet goed meer rijden? Dan mag je niet rijden. Voor een aantal drugs staan grenzen in de wet. Gebruik je drugs samen met alcohol of andere drugs, dan geldt een nog strengere grens.\n\nDeze regels gelden ook voor een **begeleider** bij begeleid rijden. Voor de begeleider geldt de algemene grens van 0,5 promille.\n\nLaat ook nooit iemand anders rijden van wie je weet dat hij onder invloed is. Dan ben jij ook strafbaar." },
+        { "regel": "Het is verboden een voertuig te besturen of als begeleider op te treden onder zo'n invloed van een stof waarvan je weet of moet weten dat die de rijvaardigheid kan verminderen, dat je niet meer behoorlijk kunt rijden. Het is ook verboden iemand een motorrijtuig te laten besturen van wie je weet of moet weten dat hij onder invloed is.", "bron": "WVW art. 8 lid 1, 5 en 6" },
+        { "tip": "Twee voor de beginner, vijf voor de rest: **0,2** en **0,5** promille." }
+      ],
+      "vragen": [
+        {
+          "type": "getal",
+          "vraag": "Je bent 20 jaar en hebt sinds anderhalf jaar je eerste rijbewijs (B). Hoeveel promille alcohol in je bloed mag je maximaal hebben als je rijdt?",
+          "antwoord": 0.2,
+          "eenheid": "promille",
+          "uitleg": "Je haalde je eerste rijbewijs na je 18e en dat is nog geen 5 jaar geleden. Je bent dus beginnend bestuurder. Voor jou geldt 0,2 promille.",
+          "bron": "WVW art. 8 lid 3"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je hebt al 15 jaar je rijbewijs en bent begeleider van je zoon van 17 bij begeleid rijden. Welke alcoholgrens geldt voor jou?",
+          "opties": ["0,2 promille", "0,5 promille", "Geen, want jij rijdt niet zelf"],
+          "antwoord": 1,
+          "uitleg": "Ook een begeleider mag niet onder invloed zijn. Voor een ervaren begeleider geldt de algemene grens van 0,5 promille.",
+          "bron": "WVW art. 8 lid 2"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je huisgenoot heeft op een feest veel gedronken. Hij wil met jouw auto naar huis rijden. Mag je hem je auto laten besturen?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "uitleg": "Het is verboden iemand een motorrijtuig te laten besturen als je weet of moet weten dat hij onder invloed is. Dan ben jij ook strafbaar.",
+          "bron": "WVW art. 8 lid 6"
+        }
+      ]
+    },
+    {
+      "titel": "Na een ongeval, bij pech en bij slepen",
+      "blokken": [
+        { "tekst": "Ben je betrokken bij een ongeval waarbij iemand gewond raakt of waarbij schade is? Dan mag je **niet zomaar wegrijden**. Je blijft tot je de gelegenheid hebt gegeven om vast te stellen wie jij bent en welke auto je bestuurde (je kenteken). Is de eigenaar van een beschadigde auto er niet, laat dan je gegevens achter of bel de politie.\n\nIs er iemand gewond die zichzelf niet kan redden? Dan laat je hem **nooit hulpeloos achter**, ook niet als je je gegevens al hebt gegeven." },
+        { "regel": "Wie bij een ongeval met doden, letsel of schade betrokken is, verlaat de plaats van het ongeval pas als hij de gelegenheid heeft gegeven zijn identiteit en die van zijn motorrijtuig vast te stellen. Een gewonde laat je nooit in hulpeloze toestand achter.", "bron": "WVW art. 7" },
+        { "tip": "Na een tik: blijf staan tot ze weten wie jij en je auto zijn." },
+        { "tekst": "Sta je met **pech** stil op een plek waar ander verkeer je niet op tijd kan zien? Dan zet je de **gevarendriehoek** goed zichtbaar op de weg, op ongeveer **30 meter** achter je auto, aan de kant van het verkeer dat aankomt. Gebruik je de **alarmlichten** (knipperend waarschuwingslicht), dan is de gevarendriehoek niet verplicht." },
+        { "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "berm" } ], "lijnen": ["geen", "onderbroken", "geen"], "objecten": [ { "x": 42, "strook": 2, "label": "Pech", "kleur": "#e63946", "richting": "rechts" }, { "x": 4, "strook": 2, "label": "Auto", "kleur": "#8d99ae", "richting": "rechts" } ], "maten": [ { "van": 10, "tot": 40, "tekst": "ca. 30 m", "strook": 2 } ], "alt": "Plaats van de gevarendriehoek achter een auto met pech" }, "onderschrift": "De gevarendriehoek staat ongeveer 30 meter achter de auto met pech, aan de kant van het naderende verkeer." },
+        { "regel": "Een stilstaande auto die door naderend verkeer niet op tijd te zien is, wordt aangeduid met een gevarendriehoek op ongeveer 30 meter, in de richting van het verkeer dat gevaar loopt. Dit hoeft niet als je knipperend waarschuwingslicht (alarmlichten) gebruikt.", "bron": "RVV art. 58" },
+        { "beeld": { "type": "symbolen", "items": [ { "code": "alarm", "tekst": "Alarmlichten aan: dan is de gevarendriehoek niet verplicht" } ] } },
+        { "tekst": "Ga je een andere auto **slepen**, dan mag de ruimte tussen de achterkant van jouw auto en de voorkant van de gesleepte auto **niet meer dan 5 meter** zijn. In de gesleepte auto mag één persoon op de bestuurdersplaats zitten." },
+        { "beeld": { "type": "plattegrond", "lengte": 30, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "stoep" } ], "lijnen": ["geen", "onderbroken", "geen"], "objecten": [ { "x": 20, "strook": 2, "label": "Sleept", "kleur": "#2a9d8f", "richting": "rechts" }, { "x": 10.6, "strook": 2, "label": "Gesleept", "kleur": "#e9c46a", "richting": "rechts" } ], "maten": [ { "van": 12.8, "tot": 17.8, "tekst": "max. 5 m" } ], "alt": "Een auto sleept een andere auto" }, "onderschrift": "Tussen de twee auto's is maximaal 5 meter ruimte." },
+        { "regel": "Het is verboden een ander motorvoertuig te slepen als de afstand van de achterkant van het trekkende voertuig tot de voorkant van het gesleepte voertuig meer dan 5 meter is.", "bron": "RVV art. 53; RVV art. 61b lid 2" }
+      ],
+      "vragen": [
+        {
+          "type": "jn",
+          "vraag": "Bij het wegrijden raak je de spiegel van een geparkeerde auto. De spiegel is kapot. De eigenaar is nergens te zien. Mag je direct doorrijden?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "uitleg": "Bij een ongeval met schade mag je pas weg als je de gelegenheid hebt gegeven om jou en je auto te identificeren. Laat bijvoorbeeld je gegevens achter of bel de politie.",
+          "bron": "WVW art. 7 lid 1 en 2"
+        },
+        {
+          "type": "mk",
+          "vraag": "Na een aanrijding ligt een gewonde voetganger op de weg. Hij kan zelf geen hulp halen. Een omstander heeft jouw naam en kenteken al genoteerd. Wat doe je?",
+          "opties": ["Je rijdt door, want je gegevens zijn bekend", "Je blijft en zorgt dat de gewonde geholpen wordt", "Je rijdt door en belt later de politie"],
+          "antwoord": 1,
+          "uitleg": "Je gegevens achterlaten is niet genoeg als een gewonde daardoor hulpeloos achterblijft. Je blijft en zorgt dat het slachtoffer hulp krijgt.",
+          "bron": "WVW art. 7 lid 1 en 2"
+        },
+        {
+          "type": "getal",
+          "vraag": "Je sleept de auto van een vriend naar de garage. Hoeveel meter ruimte mag er maximaal zitten tussen de achterkant van jouw auto en de voorkant van zijn auto?",
+          "antwoord": 5,
+          "eenheid": "meter",
+          "uitleg": "Bij slepen mag de ruimte tussen het trekkende en het gesleepte voertuig niet groter zijn dan 5 meter.",
+          "bron": "RVV art. 53"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je auto staat met pech stil net achter een bocht. Je alarmlichten doen het niet. Waar zet je de gevarendriehoek?",
+          "opties": ["Op het dak van je auto", "Direct achter je auto", "Ongeveer 30 meter achter je auto, aan de kant van het naderende verkeer"],
+          "antwoord": 2,
+          "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "berm" } ], "lijnen": ["geen", "onderbroken", "geen"], "objecten": [ { "x": 42, "strook": 2, "label": "Jij", "kleur": "#e63946", "richting": "rechts" } ] },
+          "uitleg": "Zonder werkende alarmlichten zet je de gevarendriehoek goed zichtbaar op de weg, op ongeveer 30 meter van je auto, aan de kant van het verkeer dat aankomt.",
+          "bron": "RVV art. 58 lid 1, 2 en 3"
+        }
+      ]
+    }
+  ]
+}

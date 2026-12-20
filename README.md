@@ -3,6 +3,7 @@
 Interactieve oefensite voor het CBR theorie-examen auto (rijbewijs B). Alle inhoud is eigen materiaal (clean-room), geschreven op basis van de officiële wetteksten. Er zijn geen vragen of teksten van theorie-opleiders of van het CBR gebruikt.
 
 **Functies**
+- **Theorie:** 13 hoofdstukken (één per onderwerp) met uitgebreide uitleg, sfeerfoto's, eigen SVG-situatietekeningen vanuit de bestuurdersstoel, verkeersborden en 189 CBR-achtige "Test jezelf"-vragen met directe uitleg.
 - **Leren:** 13 onderwerpen met kernregels (inclusief wetsartikel) en eigen ezelsbruggetjes.
 - **Oefenen:** 200 vragen plus 7 kruispuntscènes. Na elk antwoord zie je direct de uitleg en de bron. Er is een modus voor "foute vragen herhalen".
 - **Proefexamen:** 50 vragen in 30 minuten (verlengd 45 minuten), geslaagd bij ≥ 44 goed. Daarna volgt een analyse per onderwerp.
@@ -15,9 +16,9 @@ Interactieve oefensite voor het CBR theorie-examen auto (rijbewijs B). Alle inho
 RVV 1990 (versie 1-7-2026) met Bijlage 1, Wegenverkeerswet 1994 (1-9-2026), Reglement rijbewijzen (1-10-2026) en Regeling voertuigen art. 5.2 (1-7-2026). Wetteksten zijn vrij van auteursrecht (Auteurswet art. 11).
 
 **Ontwikkelen**
-- Vragen staan in `content/part_*.json`.
-- `python3 build.py` valideert de vragen en genereert `data.js`.
-- Kruispuntscènes staan in `scenes.js`, verkeersborden (SVG) in `borden.js`.
+- Vragen staan in `content/part_*.json`, theoriehoofdstukken in `content/theorie/*.json`.
+- `python3 build.py` valideert de vragen en theoriehoofdstukken en genereert `data.js` en `theorie.js`.
+- Kruispuntscènes staan in `scenes.js`, verkeersborden (SVG) in `borden.js`, situatietekeningen (SVG) in `beeld.js`, en sfeerfoto's in `img/theorie/`.
 
 | Bestand | Inhoud |
 |---|---|

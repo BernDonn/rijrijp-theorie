@@ -154,3 +154,62 @@ table.tbl{width:100%;border-collapse:collapse}
   .opts.gevaar{grid-template-columns:1fr}
   .overview{grid-template-columns:repeat(5,1fr)}
 }
+
+/* ---------- theorie ---------- */
+.th-kaart{padding:0;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.th-kaart:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(16,36,43,.14)}
+.th-thumb{aspect-ratio:16/8;background-size:cover;background-position:center;position:relative}
+.th-thumb span{position:absolute;left:12px;top:12px;background:rgba(8,30,34,.78);color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
+.th-kaart-body{padding:14px 18px 18px}
+.th-kaart-body h3{margin:0 0 2px}
+.th-kaart-body p{margin:0 0 10px;font-size:14px}
+.th-hero{background-size:cover;background-position:center;color:#fff;padding:40px 0 48px}
+.th-hero h1{font-size:40px;margin:12px 0 8px;letter-spacing:-.5px}
+.th-hero .lead{font-size:18px;max-width:640px;opacity:.95;margin:0}
+.th-hero .eyebrow{margin-top:10px}
+.th-layout{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start;margin-top:28px}
+.th-toc{position:sticky;top:84px}
+.th-toc ol{padding-left:20px;margin:10px 0 14px;font-size:14px}
+.th-toc li{margin:6px 0}
+.th-toc a{text-decoration:none;color:var(--ink)}
+.th-toc a:hover{color:var(--brand-2);text-decoration:underline}
+.th-inhoud{min-width:0}
+.th-par{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 28px;margin-bottom:22px;scroll-margin-top:84px}
+.th-par h2{margin:0 0 12px;font-size:26px;letter-spacing:-.3px}
+.th-nr{color:var(--brand-2);margin-right:4px}
+.th-tekst p{margin:0 0 12px;font-size:17px;line-height:1.6}
+.th-tekst ul,.th-tekst ol{margin:0 0 12px;padding-left:22px;font-size:17px;line-height:1.6}
+.th-regel{border-left:5px solid var(--brand);background:#eef6f6;border-radius:0 14px 14px 0;padding:12px 16px;margin:14px 0}
+.th-regel-kop{font-weight:800;color:var(--brand);font-size:13px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px}
+.th-regel p{margin:0 0 6px;font-size:17px}
+.th-regel .bron{font-size:13px;color:var(--muted)}
+.th-letop{background:#fff4f0;border:1px solid #ffd2c2;border-radius:14px;padding:12px 16px;margin:14px 0}
+.th-letop p{margin:4px 0 0}
+.th-beeld{margin:16px 0;text-align:center}
+.th-beeld svg.beeld{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.th-beeld.vierkant svg{max-width:380px;width:100%;height:auto;border-radius:14px;margin:0 auto;display:block}
+.th-beeld figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.bordrij{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.bordrij figure{margin:0;width:120px;text-align:center}
+.bordbox{height:110px;display:flex;align-items:center;justify-content:center}
+.bordrij svg.bord{width:96px;height:96px}
+.bordrij figcaption{font-size:13px;line-height:1.3;margin-top:4px}
+.examvraag{border:2px solid #0a3d45;border-radius:18px;overflow:hidden;margin:20px 0 6px;background:#f7faf9}
+.ev-kop{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#0a3d45;color:#fff;padding:9px 16px;font-weight:700;font-size:14px}
+.ev-body{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;padding:16px}
+.ev-body.zonder{grid-template-columns:1fr}
+.ev-beeld svg.beeld{width:100%;height:auto;display:block;border-radius:12px}
+.ev-beeld svg.scene{width:100%;height:auto;border-radius:12px}
+.ev-beeld .bordrij svg.bord{width:120px;height:120px}
+.ev-vraag .qtext{font-size:18px}
+.ev-vraag .opt{font-size:16px;padding:12px 14px}
+.pill-good{background:var(--good-bg);color:var(--good)}
+.pill-bad{background:var(--bad-bg);color:var(--bad)}
+.th-volgende{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px}
+@media (max-width:860px){
+  .th-layout{grid-template-columns:1fr}
+  .th-toc{position:static}
+  .th-par{padding:18px 16px}
+  .th-hero h1{font-size:30px}
+  .ev-body{grid-template-columns:1fr}
+}

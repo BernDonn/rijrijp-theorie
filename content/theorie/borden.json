@@ -1,0 +1,202 @@
+{
+  "module": "borden",
+  "intro": "Verkeersborden en strepen op de weg vertellen je in één oogopslag wat mag, wat moet en waar je voor moet oppassen. Op het CBR-examen moet je borden, onderborden, zones en wegmarkeringen direct herkennen en juist toepassen.",
+  "paragrafen": [
+    {
+      "titel": "Vorm en kleur van verkeersborden",
+      "blokken": [
+        { "tekst": "Aan de **vorm en kleur** van een verkeersbord zie je direct wat voor soort bord het is. Dat helpt als je een bord voor het eerst ziet of snel moet reageren:\n- **Rond met een rode rand** (of helemaal rood): een **verbod** of **geslotenverklaring** (zoals A1, C1, C2, F1).\n- **Rond en blauw**: een **gebod** — dit moet je doen (zoals D1, D4, G7, G11).\n- **Driehoek met een rode rand** (punt omhoog): een **waarschuwing** voor gevaar (J-borden).\n- **Vierkant of rechthoekig en blauw**: **informatie** of een **speciaal wegtype** (zoals E4, G1, G3, G5, L2)." },
+        { "beeld": { "type": "borden", "items": [ { "code": "C1", "tekst": "Rond rood: verbod / gesloten" }, { "code": "D4", "waarde": "rechtdoor", "tekst": "Rond blauw: gebod" }, { "code": "J16", "tekst": "Driehoek: waarschuwing" }, { "code": "E4", "tekst": "Blauw vierkant: informatie" } ] }, "onderschrift": "De vier belangrijkste vormen en kleuren van verkeersborden." },
+        { "regel": "Je bent verplicht om verkeerstekens met een gebod of verbod op te volgen. Verkeerstekens gaan boven de algemene verkeersregels als ze daarmee in strijd zijn.", "bron": "RVV art. 62 en 63" },
+        { "tip": "Rood rond = mag niet. Blauw rond = moet wel. Driehoek = pas op. Blauw vierkant = goed om te weten." }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Wat geeft een rond blauw verkeersbord met een wit symbool of een witte pijl aan?",
+          "opties": ["Een waarschuwing voor gevaar", "Een gebod: iets dat je verplicht moet doen", "Een advies dat je mag negeren"],
+          "antwoord": 1,
+          "beeld": { "type": "borden", "items": [ { "code": "D1", "tekst": "" }, { "code": "D4", "waarde": "rechtdoor", "tekst": "" }, { "code": "G11", "tekst": "" } ] },
+          "uitleg": "Ronde blauwe borden zijn gebodsborden. Je bent verplicht ze op te volgen.",
+          "bron": "RVV art. 62; Bijlage 1 RVV"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je ziet dit bord aan het begin van een straat. Mag je deze straat met je auto inrijden?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "C2", "z": 12 } ], "snelheid": 25 },
+          "uitleg": "Bord C2 betekent: eenrichtingsweg, in deze richting gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee. Je mag de straat vanaf deze kant niet inrijden.",
+          "bron": "Bijlage 1 RVV, bord C2; RVV art. 62"
+        }
+      ]
+    },
+    {
+      "titel": "Snelheid, geslotenverklaringen en verboden (A, C en F)",
+      "blokken": [
+        { "tekst": "De **A-borden** gaan over snelheid. Bord **A1** geeft een maximumsnelheid aan: harder rijden mag niet. Bord **A2** heft die limiet weer op. Bord **A4** is alleen een **adviessnelheid**: een veilige snelheid die wordt aangeraden, geen wettelijk maximum.\n\nGeven een gewoon snelheidsbord en een elektronisch signaleringsbord boven de weg verschillende snelheden aan, dan geldt altijd de **laagste** maximumsnelheid." },
+        { "beeld": { "type": "borden", "items": [ { "code": "A1", "waarde": 60, "tekst": "Maximumsnelheid 60" }, { "code": "A2", "waarde": 60, "tekst": "Einde maximumsnelheid" }, { "code": "A4", "waarde": 50, "tekst": "Adviessnelheid 50" }, { "code": "A5", "waarde": 50, "tekst": "Einde adviessnelheid" } ] }, "onderschrift": "Let op het verschil: A1 is verplicht (rond met rode rand), A4 is een advies (blauw vierkant)." },
+        { "tekst": "De **C-borden** sluiten een weg af voor alle of bepaalde weggebruikers. **C1** sluit de weg in beide richtingen af; **C2** sluit een eenrichtingsweg af vanaf jouw kant. **C6** geldt voor motorvoertuigen op meer dan twee wielen (dus ook personenauto's), **C12** voor alle motorvoertuigen (ook motoren), **C19** voor te hoge voertuigen en **C22e** voor een milieuzone.\n\nDe **F-borden** regelen onder andere het inhalen en voor laten gaan bij een versmalling. **F1** verbiedt motorvoertuigen om elkaar in te halen — een fietser of bromfietser mag je nog wel inhalen, omdat die volgens het RVV geen motorvoertuig zijn. **F5** betekent dat jij tegenliggers voor laat gaan; bij **F6** gaan zij voor jou opzij. **F7** is een keerverbod." },
+        { "beeld": { "type": "borden", "items": [ { "code": "C1" }, { "code": "C2" }, { "code": "C6" }, { "code": "C12" }, { "code": "F1" }, { "code": "F5" }, { "code": "F6" }, { "code": "F7" } ] }, "onderschrift": "Veelvoorkomende C- en F-borden op het examen." },
+        { "regel": "Geven een gewoon bord en een elektronisch signaleringsbord verschillende maximumsnelheden aan, dan geldt de laagste.", "bron": "RVV art. 63b lid 2" },
+        { "letop": "Bord F1 verbiedt alleen dat **motorvoertuigen** elkaar onderling inhalen. Een fietser, bromfiets of snorfiets mag je bij F1 dus wel inhalen, zolang dat veilig kan." }
+      ],
+      "vragen": [
+        {
+          "type": "jn",
+          "vraag": "Je rijdt op een weg buiten de bebouwde kom waar dit bord staat. Mag je een fietser inhalen als dat veilig kan?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 0,
+          "beeld": { "type": "zicht", "weg": "buiten", "borden": [ { "code": "F1", "z": 14 } ], "objecten": [ { "type": "fietser", "x": 1.1, "z": 18 } ], "snelheid": 50 },
+          "uitleg": "Bord F1 verbiedt alleen motorvoertuigen om elkaar onderling in te halen. Een fiets is geen motorvoertuig, dus je mag de fietser inhalen als dat veilig kan.",
+          "bron": "Bijlage 1 RVV, bord F1; RVV art. 1"
+        },
+        {
+          "type": "getal",
+          "vraag": "Je rijdt met je auto buiten de bebouwde kom op een gewone weg (geen autoweg of autosnelweg) en passeert dit bord. Er staan verder geen borden. Hoe hard mag je nu maximaal rijden?",
+          "antwoord": 80,
+          "eenheid": "km/u",
+          "beeld": { "type": "zicht", "weg": "buiten", "borden": [ { "code": "A2", "waarde": 60, "z": 13 } ], "snelheid": 60 },
+          "uitleg": "Bord A2 heft de maximumsnelheid van 60 km/u op. Daarna geldt weer de algemene limiet buiten de bebouwde kom: 80 km/u.",
+          "bron": "Bijlage 1 RVV, bord A2; RVV art. 21 onder a"
+        },
+        {
+          "type": "mk",
+          "vraag": "Bij een smalle brug staat dit bord aan jouw kant. Van de andere kant nadert een auto. Wat doe je?",
+          "opties": ["Doorrijden, want de rode pijl wijst naar de tegenligger", "Wachten en de tegenligger voor laten gaan", "Snel rijden zodat je eerder op de brug bent"],
+          "antwoord": 1,
+          "beeld": { "type": "borden", "items": [ { "code": "F5", "tekst": "" } ] },
+          "uitleg": "Bord F5 is rond met een rode rand (een verbod): de rode pijl is jouw richting. Je moet het tegemoetkomende verkeer voor laten gaan.",
+          "bron": "Bijlage 1 RVV, bord F5"
+        }
+      ]
+    },
+    {
+      "titel": "Geboden, wegtypen en het erf (D, G en H)",
+      "blokken": [
+        { "tekst": "**D-borden** geven een verplichte rijrichting aan: **D1** (rotonde), **D2** (bord aan de aangegeven kant voorbijgaan), **D4** en **D5** (verplichte rijrichting). **G-borden** geven aan op welk soort weg of pad je rijdt — en daarmee ook wie er mag komen en welke snelheid geldt.\n\nDe **H-borden** (H1 en H2) geven het begin en einde van de **bebouwde kom** aan. Binnen de bebouwde kom geldt voor personenauto's standaard 50 km/u, daarbuiten 80 km/u." },
+        { "beeld": { "type": "borden", "items": [ { "code": "D2", "waarde": "rechts" }, { "code": "D5", "waarde": "rechts" }, { "code": "G1" }, { "code": "G3" }, { "code": "G5" }, { "code": "G11" }, { "code": "H1", "waarde": "Rijrijp" }, { "code": "H2", "waarde": "Rijrijp" } ] }, "onderschrift": "Gebodsborden (D), wegtypen (G) en bebouwde kom (H)." },
+        { "tekst": "In een **erf** (bord **G5**) gelden bijzondere regels. Voetgangers mogen de hele breedte van de weg gebruiken en kinderen kunnen er spelen. Daarom rijd je er maximaal **15 km/u** (stapvoets) en mag je met een motorvoertuig alleen parkeren op aangegeven parkeerplaatsen (met een P-tegel of bord E4)." },
+        { "beeld": { "type": "zicht", "weg": "erf", "midden": "geen", "borden": [ { "code": "G5", "z": 11 } ], "objecten": [ { "type": "kind", "x": 1.2, "z": 16, "richting": "links" }, { "type": "voetganger", "x": -1.4, "z": 22, "richting": "rechts" } ], "snelheid": 15, "alt": "Binnenrijden van een erf met bord G5" }, "onderschrift": "Bord G5 (erf): voetgangers mogen overal lopen en je rijdt maximaal 15 km/u." },
+        { "regel": "In een erf mogen voetgangers de hele breedte van de weg gebruiken. Bestuurders rijden er maximaal 15 km/u en parkeren alleen op aangegeven parkeerplaatsen.", "bron": "RVV art. 44, 45 en 46" },
+        { "letop": "Op een **verplicht fietspad (G11)** of **fiets/bromfietspad (G12a)** mag je met een personenauto niet rijden: auto's horen op de rijbaan (RVV art. 10)." }
+      ],
+      "vragen": [
+        {
+          "type": "getal",
+          "vraag": "Je rijdt een woonwijk in bij dit bord. Hoe hard mag je hier maximaal rijden?",
+          "antwoord": 15,
+          "eenheid": "km/u",
+          "beeld": { "type": "borden", "items": [ { "code": "G5", "tekst": "" } ] },
+          "uitleg": "Bord G5 geeft een erf aan. Binnen een erf mag je niet sneller rijden dan 15 km/u.",
+          "bron": "RVV art. 45; Bijlage 1 RVV, bord G5"
+        },
+        {
+          "type": "jn",
+          "vraag": "Mag je met een personenauto parkeren langs de rand van de weg in een erf, buiten een parkeervak?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "uitleg": "In een erf mag je met een motorvoertuig alleen parkeren op plekken die als parkeerplaats zijn aangegeven.",
+          "bron": "RVV art. 46 lid 1"
+        }
+      ]
+    },
+    {
+      "titel": "Waarschuwings-, parkeer- en informatieborden (E, J en L)",
+      "blokken": [
+        { "tekst": "**E-borden** gaan over stilstaan en parkeren. Bij **E1** (één schuine streep) mag je niet parkeren, maar wel heel even stilstaan om iemand direct te laten in- of uitstappen of goederen te laden en lossen. Bij **E2** (een kruis) mag je helemaal niet stilstaan. Beide borden gelden alleen voor de **kant van de weg waar het bord staat**.\n\n**J-borden** zijn witte driehoeken met een rode rand: ze waarschuwen voor gevaar, zoals een bocht, overweg, kinderen of slipgevaar. Pas je snelheid en kijkgedrag op tijd aan. **L-borden** geven nuttige informatie, zoals een zebrapad (L2), bushalte (L3) of doodlopende weg (L8)." },
+        { "beeld": { "type": "borden", "items": [ { "code": "E1" }, { "code": "E2" }, { "code": "E4" }, { "code": "E10" }, { "code": "J10" }, { "code": "J20" }, { "code": "J21" }, { "code": "L2" }, { "code": "L8" } ] }, "onderschrift": "Een greep uit de E-, J- en L-borden." },
+        { "regel": "De borden E1 (parkeerverbod), E2 (verbod stil te staan) en E3 gelden alleen voor de zijde van de weg waar ze staan.", "bron": "RVV art. 65 lid 2" },
+        { "tip": "E1 heeft één streep: parkeren verboden, even stoppen mag nog. E2 heeft een kruis: zelfs even stilstaan mag niet." }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Aan de rechterkant van de straat staat bord E1, zonder onderbord. Waar geldt dit parkeerverbod?",
+          "opties": ["Alleen aan de rechterkant van de straat", "Aan beide kanten van de straat", "In de hele wijk"],
+          "antwoord": 0,
+          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "E1", "z": 13 } ], "snelheid": 30 },
+          "uitleg": "De borden E1, E2 en E3 gelden alleen voor de kant van de weg waar ze zijn geplaatst.",
+          "bron": "RVV art. 65 lid 2; Bijlage 1 RVV, bord E1"
+        },
+        {
+          "type": "jn",
+          "vraag": "Bij bord E2 stop je heel even om een passagier direct te laten uitstappen. Mag dat?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "beeld": { "type": "borden", "items": [ { "code": "E2", "tekst": "" } ] },
+          "uitleg": "Bord E2 betekent: verbod stil te staan. Ook heel even stoppen om iemand te laten in- of uitstappen mag hier niet.",
+          "bron": "Bijlage 1 RVV, bord E2"
+        }
+      ]
+    },
+    {
+      "titel": "Zones en onderborden",
+      "blokken": [
+        { "tekst": "Staat boven een bord het woord **'zone'** (bijvoorbeeld bij een 30 km-zone of een parkeerverbodszone), dan geldt het bord niet alleen op die ene straat, maar in een **heel gebied**. Het blijft gelden tot je het bord ziet dat het **einde van de zone** aangeeft.\n\nOnder een verkeersbord hangt vaak een wit **onderbord**. Lees dat heel precies, want er is een groot verschil tussen twee soorten:\n- **Alleen symbolen** op het onderbord: het bord geldt **alleen** voor die weggebruikers (bijvoorbeeld een parkeerbord met alleen een auto-symbool).\n- Het woord **'uitgezonderd'** met een symbool: het bord geldt voor iedereen, **behalve** voor die weggebruikers (bijvoorbeeld C2 met 'uitgezonderd fietsers')." },
+        { "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "C12", "z": 12, "onder": "uitgez. bus" } ], "snelheid": 30, "alt": "Bord C12 met onderbord uitgezonderd bus" }, "onderschrift": "Bord C12 met 'uitgez. bus': gesloten voor alle motorvoertuigen, behalve bussen. Jij mag er met je auto niet in." },
+        { "regel": "Onderborden met alleen symbolen: het bord geldt alleen voor die weggebruikers. Onderborden met 'uitgezonderd': het bord geldt juist niet voor hen.", "bron": "RVV art. 67 lid 1" },
+        { "regel": "Staat 'zone' boven een verkeersbord, dan geldt het in het hele aangegeven gebied, tot het bord waarmee het einde van de zone wordt aangegeven.", "bron": "RVV art. 66" },
+        { "letop": "Een veelgemaakte fout op het examen: snel kijken en denken dat 'uitgezonderd' betekent dat het bord alleen voor hen geldt. Lees altijd eerst het hoofdbord en pas daarna het onderbord." }
+      ],
+      "vragen": [
+        {
+          "type": "jn",
+          "vraag": "Aan het begin van een straat staat bord C12 ('gesloten voor alle motorvoertuigen') met het onderbord 'uitgezonderd lijnbus'. Mag jij met je personenauto de straat inrijden?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "beeld": { "type": "zicht", "weg": "binnen", "borden": [ { "code": "C12", "z": 12, "onder": "uitgez. bus" } ], "snelheid": 25 },
+          "uitleg": "Het onderbord zondert alleen de lijnbus uit. Voor alle andere motorvoertuigen — dus ook voor jouw personenauto — blijft de straat gesloten.",
+          "bron": "RVV art. 67 lid 1c; Bijlage 1 RVV, bord C12"
+        },
+        {
+          "type": "mk",
+          "vraag": "Boven een parkeerverbodsbord (E1) staat het woord 'zone', zonder dat er een wijknaam bij staat. Tot waar geldt dit verbod?",
+          "opties": ["Alleen tot het eerstvolgende kruispunt", "In het hele gebied tot het bord 'einde zone'", "Alleen aan de rechterkant van de straat waar het bord staat"],
+          "antwoord": 1,
+          "uitleg": "Een zonebord geldt in het hele gebied totdat je het bord passeert dat het einde van de zone aangeeft.",
+          "bron": "RVV art. 66 lid 2"
+        }
+      ]
+    },
+    {
+      "titel": "Strepen, vlakken, pijlen en busstroken",
+      "blokken": [
+        { "tekst": "Ook de **wegmarkeringen** op het asfalt zijn verkeerstekens die je moet opvolgen:\n- **Doorgetrokken streep** (niet langs de rand van de weg): daar mag je niet overheen en je mag er niet links van rijden als er tegenliggers zijn. Ligt er aan **jouw kant** een onderbroken streep naast de doorgetrokken streep, dan mag je er wél overheen.\n- **Verdrijvingsvlakken** (schuine strepen) en **puntstukken**: daar mag je niet overheen rijden, behalve als je op een geopende spitsstrook of rechtmatig op een busstrook rijdt.\n- **Voorsorteerpijlen**: op het kruispunt moet je de richting volgen die de pijl op jouw strook aangeeft.\n- **Stopstreep**: moet je stoppen (bijvoorbeeld bij rood licht of bord B7), dan stop je vóór deze streep.\n- **Haaientanden**: voorrang verlenen aan bestuurders op de kruisende weg (zoals in hoofdstuk Voorrang).\n- **Busbaan / busstrook**: staat er **BUS** op, dan mogen alleen lijnbussen, autobussen en trams erop. Staat er **LIJNBUS** op, dan alleen lijnbussen en trams. Met een personenauto mag je op geen van beide." },
+        { "beeld": { "type": "zicht", "weg": "buiten", "midden": "doorgetrokken", "objecten": [ { "type": "vrachtwagen", "z": 22 } ], "snelheid": 70, "alt": "Doorgetrokken streep midden op de weg" }, "onderschrift": "Een doorgetrokken streep in het midden: je mag er niet overheen om de vrachtwagen in te halen." },
+        { "beeld": { "type": "plattegrond", "lengte": 55, "stroken": [ { "type": "berm" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "busbaan" }, { "type": "stoep" } ], "lijnen": ["geen", "doorgetrokken", "doorgetrokken", "geen"], "objecten": [ { "x": 18, "strook": 2, "kleur": "#e63946", "label": "Jij" }, { "x": 36, "strook": 3, "type": "bus", "label": "Bus" } ], "borden": [ { "code": "F13", "x": 10, "kant": "onder" } ] }, "onderschrift": "De busbaan (bord F13 / woord BUS) is verboden voor personenauto's." },
+        { "regel": "Over een doorgetrokken streep (niet langs de wegrand) mag je niet, tenzij er aan jouw kant een onderbroken streep naast ligt of je een vluchthaven, vluchtstrook of spitsstrook op- of afrijdt. Verdrijvingsvlakken en puntstukken mag je niet gebruiken.", "bron": "RVV art. 76 en 77" },
+        { "regel": "Op een kruispunt volg je de richting van de voorsorteerstrook waarop je staat. Moet je stoppen, dan stop je vóór de stopstreep.", "bron": "RVV art. 78 en 79" },
+        { "tip": "Ligt de onderbroken streep aan jouw kant, dan mag je erover. Ligt de doorgetrokken streep aan jouw kant, dan blijf je op je eigen helft." }
+      ],
+      "vragen": [
+        {
+          "type": "jn",
+          "vraag": "Tussen jou en de tegenliggers ligt een doorgetrokken streep. Mag je eroverheen om de vrachtwagen in te halen?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "beeld": { "type": "zicht", "weg": "buiten", "midden": "doorgetrokken", "objecten": [ { "type": "vrachtwagen", "z": 20 } ], "snelheid": 70 },
+          "uitleg": "Een doorgetrokken streep midden op de weg mag je niet overschrijden.",
+          "bron": "RVV art. 76 lid 1"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je staat voor een kruispunt op de voorsorteerstrook voor linksaf. Nu merk je dat je rechtdoor moet. Wat doe je?",
+          "opties": ["Toch linksaf slaan en daarna veilig keren of omrijden", "Rechtdoor rijden als het licht op groen springt", "Achteruitrijden om op de andere strook te komen"],
+          "antwoord": 0,
+          "uitleg": "Op een kruispunt ben je verplicht de richting van je voorsorteerstrook te volgen. Sla dus linksaf en rijd daarna om.",
+          "bron": "RVV art. 78 lid 1"
+        },
+        {
+          "type": "jn",
+          "vraag": "Mag je met je personenauto over een busstrook rijden waar het woord 'BUS' op staat, om een file voorbij te rijden?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "beeld": { "type": "borden", "items": [ { "code": "F13", "tekst": "" } ] },
+          "uitleg": "Een busbaan of busstrook met 'BUS' is alleen bestemd voor lijnbussen, autobussen en trams.",
+          "bron": "RVV art. 81; Bijlage 1 RVV, bord F13"
+        }
+      ]
+    }
+  ]
+}

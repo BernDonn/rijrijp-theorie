@@ -1,0 +1,219 @@
+{
+  "module": "voertuig",
+  "intro": "Welke auto mag je besturen met rijbewijs B, en wanneer mag je een aanhangwagen trekken? Op het CBR-examen krijg je ook vragen over leeftijden, begeleid rijden, de alcoholgrens voor beginners en de staat van je auto. In dit hoofdstuk leer je de getallen die je echt moet kennen, met de regels uit de wet erbij.",
+  "paragrafen": [
+    {
+      "titel": "Wat mag je besturen met rijbewijs B?",
+      "blokken": [
+        { "tekst": "Voor een auto op de weg heb je een rijbewijs nodig van de **juiste categorie**. Met rijbewijs B mag je een auto op vier of meer wielen besturen die aan twee eisen voldoet:\n- de **toegestane maximum massa** is niet meer dan **3500 kg**\n- de auto is gebouwd voor ten hoogste **8 personen**, de bestuurder niet meegeteld\n\nDe toegestane maximum massa staat op het **kentekenbewijs**. Het gaat om dat getal, niet om wat de auto op dit moment weegt." },
+        { "regel": "Rijbewijs B geldt voor motorrijtuigen op vier of meer wielen met een toegestane maximum massa van niet meer dan 3500 kg, die zijn gebouwd voor het vervoer van ten hoogste 8 personen, de bestuurder niet meegerekend. Je moet een rijbewijs hebben voor de categorie van het voertuig dat je bestuurt.", "bron": "Reglement rijbewijzen art. 15 lid 1e; WVW art. 107" },
+        { "beeld": { "type": "plattegrond", "lengte": 50, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "rijstrook" }, { "type": "stoep" } ], "lijnen": ["geen", "onderbroken", "geen"], "objecten": [ { "x": 8, "strook": 2, "type": "auto", "richting": "rechts", "label": "Mag met B", "kleur": "#e63946" }, { "x": 24, "strook": 2, "type": "bus", "richting": "rechts", "label": "Niet met B", "kleur": "#f1c40f" }, { "x": 40, "strook": 1, "type": "vrachtwagen", "richting": "links", "label": "Niet met B", "kleur": "#8d99ae" } ], "alt": "Een personenauto, een bus en een vrachtauto van bovenaf" }, "onderschrift": "De personenauto mag met B. Een bus (meer dan 8 passagiers) of een vrachtauto (zwaarder dan 3500 kg) niet." },
+        { "tekst": "Is een voertuig gebouwd voor **meer dan 8 passagiers**, dan heb je rijbewijs D1 of D nodig. Is een voertuig **zwaarder dan 3500 kg**, dan heb je rijbewijs C1 of C nodig." },
+        { "letop": "Er is één uitzondering. Een auto op **alternatieve brandstof** (bijvoorbeeld elektrisch) mag met rijbewijs B tot **4250 kg** wegen. Dat mag alleen als je je rijbewijs B al minstens **2 jaar** hebt en als er geen aanhangwagen achter de auto zit." },
+        { "tip": "B = 3-5-8: 3500 kg auto, 750 kg aanhangwagen, 8 passagiers." }
+      ],
+      "vragen": [
+        {
+          "type": "getal",
+          "vraag": "Met rijbewijs B mag je een auto besturen die is gebouwd voor ten hoogste ... passagiers, de bestuurder niet meegeteld.",
+          "antwoord": 8,
+          "eenheid": "personen",
+          "uitleg": "Rijbewijs B geldt voor auto's voor ten hoogste 8 personen naast de bestuurder. Voor meer passagiers heb je rijbewijs D1 of D nodig.",
+          "bron": "Reglement rijbewijzen art. 15 lid 1e"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je hebt net je rijbewijs B. Je wilt een bestelauto huren die op benzine rijdt. Wat mag de toegestane maximum massa volgens het kentekenbewijs hoogstens zijn?",
+          "opties": ["2500 kg", "3500 kg", "4250 kg"],
+          "antwoord": 1,
+          "uitleg": "Met rijbewijs B mag de toegestane maximum massa niet meer zijn dan 3500 kg. De grens van 4250 kg geldt alleen voor auto's op alternatieve brandstof, en dan pas als je je rijbewijs minstens 2 jaar hebt.",
+          "bron": "Reglement rijbewijzen art. 15 lid 1e en lid 8"
+        }
+      ]
+    },
+    {
+      "titel": "Een aanhangwagen achter je auto",
+      "blokken": [
+        { "tekst": "Met rijbewijs B mag je ook een **aanhangwagen** trekken. Je kijkt dan naar de toegestane maximum massa van de aanhangwagen en van het **samenstel**. Het samenstel is de auto en de aanhangwagen samen. Ga zo te werk:\n1. Is de aanhangwagen **niet zwaarder dan 750 kg**? Dan mag het altijd met rijbewijs B.\n2. Is de aanhangwagen zwaarder dan 750 kg? Tel dan de auto en de aanhangwagen bij elkaar op. Is het samenstel **niet meer dan 3500 kg**, dan mag het met rijbewijs B.\n3. Is het samenstel **meer dan 3500 kg, maar niet meer dan 4250 kg**? Dan mag het alleen als je een **extra rijproef** hebt gedaan en er een **code** op je rijbewijs staat.\n4. Is het samenstel nog zwaarder? Dan is rijbewijs B niet genoeg." },
+        { "regel": "Met rijbewijs B mag je een aanhangwagen trekken van niet meer dan 750 kg. Een zwaardere aanhangwagen mag als het samenstel niet meer dan 3500 kg is. Een samenstel van meer dan 3500 kg tot en met 4250 kg mag alleen als je bent geslaagd voor een extra rijproef en dit met een code op je rijbewijs staat.", "bron": "Reglement rijbewijzen art. 15 lid 1e en lid 5; art. 72 lid 2" },
+        { "beeld": { "type": "plattegrond", "lengte": 30, "stroken": [ { "type": "stoep" }, { "type": "rijstrook" }, { "type": "stoep" } ], "lijnen": ["geen", "geen"], "objecten": [ { "x": 16, "strook": 1, "type": "auto", "richting": "rechts", "label": "Auto", "kleur": "#e63946" }, { "x": 11, "strook": 1, "type": "auto", "richting": "rechts", "label": "Aanhangwagen", "kleur": "#8d99ae" } ], "maten": [ { "van": 8.8, "tot": 13.2, "tekst": "1000 kg" }, { "van": 13.8, "tot": 18.2, "tekst": "2300 kg" }, { "van": 8.8, "tot": 18.2, "tekst": "3300 kg", "strook": 0 } ], "alt": "Auto van 2300 kg met een aanhangwagen van 1000 kg" }, "onderschrift": "Aanhangwagen 1000 kg, dus zwaarder dan 750 kg. Samen 2300 + 1000 = 3300 kg: dat mag met rijbewijs B." },
+        { "letop": "'Niet meer dan' betekent dat het getal zelf nog mag. Een aanhangwagen van precies 750 kg mag dus altijd met rijbewijs B. Gebruik bij het optellen de getallen van de **kentekenbewijzen**." },
+        { "tip": "Eerst de aanhangwagen bekijken (750), dan pas optellen (3500)." }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Je auto heeft een toegestane maximum massa van 1800 kg. Je aanhangwagen heeft een toegestane maximum massa van 1500 kg. Mag je dit samenstel besturen met een gewoon rijbewijs B?",
+          "opties": ["Nee, de aanhangwagen is zwaarder dan 750 kg", "Nee, daarvoor heb je altijd een extra rijproef nodig", "Ja, het samenstel is niet meer dan 3500 kg"],
+          "antwoord": 2,
+          "uitleg": "De aanhangwagen is zwaarder dan 750 kg. Dan tel je op: 1800 + 1500 = 3300 kg. Dat is niet meer dan 3500 kg, dus het mag met rijbewijs B.",
+          "bron": "Reglement rijbewijzen art. 15 lid 1e"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je auto heeft een toegestane maximum massa van 2000 kg, je aanhangwagen 1800 kg. Samen is dat 3800 kg. Wat geldt voor jou met rijbewijs B?",
+          "opties": ["Dat mag altijd met rijbewijs B", "Dat mag alleen na een extra rijproef, met een code op je rijbewijs", "Dat mag alleen als de aanhangwagen leeg is"],
+          "antwoord": 1,
+          "uitleg": "Een samenstel van meer dan 3500 kg tot en met 4250 kg mag alleen als je een extra rijproef hebt gehaald en er een code op je rijbewijs staat. Het gaat om de toegestane maximum massa, dus een lege aanhangwagen maakt geen verschil.",
+          "bron": "Reglement rijbewijzen art. 15 lid 5; art. 72 lid 2"
+        },
+        {
+          "type": "getal",
+          "vraag": "Hoe zwaar mag de toegestane maximum massa van een aanhangwagen hoogstens zijn, zodat je met rijbewijs B niet hoeft te letten op de massa van het hele samenstel?",
+          "antwoord": 750,
+          "eenheid": "kg",
+          "uitleg": "Een aanhangwagen van niet meer dan 750 kg mag altijd achter een auto met rijbewijs B. Pas bij een zwaardere aanhangwagen tel je auto en aanhangwagen op.",
+          "bron": "Reglement rijbewijzen art. 15 lid 1e"
+        }
+      ]
+    },
+    {
+      "titel": "Van theorie-examen naar rijbewijs",
+      "blokken": [
+        { "tekst": "Voor elke stap op weg naar je rijbewijs B geldt een **minimumleeftijd**:\n- **16 jaar**: je mag theorie-examen doen\n- **16,5 jaar** (16 jaar en 6 maanden): je mag rijles nemen\n- **17 jaar**: je mag rijden met rijbewijs B, begeleiderspas en begeleider (zie de volgende paragraaf)\n- **18 jaar**: je mag alleen rijden" },
+        { "regel": "Het theorie-examen B mag je doen vanaf 16 jaar. Rijles voor B mag je nemen vanaf 16 jaar en 6 maanden. De minimumleeftijd om zelfstandig een auto te besturen is 18 jaar.", "bron": "Reglement rijbewijzen art. 56 lid 3; art. 6 lid 5; art. 5 lid 1f" },
+        { "tekst": "Je theorie blijft niet eeuwig goed. Op de dag van je praktijkexamen mag je theorie-examen **niet langer dan 1,5 jaar** (een jaar en zes maanden) geleden zijn. Is het langer geleden, dan word je niet toegelaten tot het praktijkexamen. Je moet dan eerst opnieuw slagen voor theorie." },
+        { "regel": "Voor toelating tot het praktijkexamen B moet je niet langer dan een jaar en zes maanden vóór de dag van het praktijkexamen geslaagd zijn voor het theorie-examen B.", "bron": "Reglement rijbewijzen art. 67d lid 1a" },
+        { "beeld": { "type": "zicht", "weg": "binnen", "tegen": true, "midden": "geen", "parkeerstrook": "rechts", "snelheid": 30, "alt": "Rustige straat in de bebouwde kom tijdens een rijles" }, "onderschrift": "Vanaf 16,5 jaar mag je rijles nemen, bijvoorbeeld eerst in rustige straten." },
+        { "letop": "Haal de leeftijden niet door elkaar: **theorie** mag vanaf 16 jaar, **rijles** pas vanaf 16,5 jaar." },
+        { "tip": "Theorie op 16, les op 16,5, rijden met begeleider op 17, alleen op 18. En: anderhalf jaar houdbaar, je theoriecertificaat is geen blik soep." }
+      ],
+      "vragen": [
+        {
+          "type": "getal",
+          "vraag": "Vanaf welke leeftijd mag je het theorie-examen voor rijbewijs B doen?",
+          "antwoord": 16,
+          "eenheid": "jaar",
+          "uitleg": "Het theorie-examen B mag je doen als je 16 jaar bent geworden.",
+          "bron": "Reglement rijbewijzen art. 56 lid 3"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je bent geslaagd voor je theorie-examen B. Hoelang mag dat hoogstens geleden zijn op de dag van je praktijkexamen?",
+          "opties": ["1 jaar", "5 jaar", "1,5 jaar"],
+          "antwoord": 2,
+          "uitleg": "Je theorie-examen mag niet langer dan een jaar en zes maanden vóór de dag van je praktijkexamen zijn gehaald.",
+          "bron": "Reglement rijbewijzen art. 67d lid 1a"
+        }
+      ]
+    },
+    {
+      "titel": "Begeleid rijden vanaf 17 jaar",
+      "blokken": [
+        { "tekst": "Ben je 17 jaar en heb je je rijbewijs B gehaald? Dan mag je al autorijden, maar **nooit alleen**. Je hebt dan drie dingen nodig:\n- je **rijbewijs B**\n- een geldige **begeleiderspas** op jouw naam\n- een **begeleider** die met je meerijdt\n\nDe begeleiderspas vraag je aan bij de Dienst Wegverkeer. Dat kan vanaf 16,5 jaar. Pas als je 18 bent, mag je zonder begeleider rijden." },
+        { "regel": "Met een rijbewijs B en een geldige begeleiderspas mag je vanaf 17 jaar een auto besturen, als je wordt begeleid door een begeleider.", "bron": "Reglement rijbewijzen art. 5 lid 8; art. 49a lid 1" },
+        { "tekst": "Niet iedereen mag begeleider zijn. Een begeleider:\n- is minstens **27 jaar** oud\n- heeft minstens **5 jaar** een rijbewijs B\n- heeft de afgelopen **4 jaar** geen rijontzegging gehad\n- hoeft op dit moment zijn rijbewijs niet in te leveren en zijn rijbewijs is niet geschorst\n- woont in Nederland en staat ingeschreven bij de gemeente" },
+        { "regel": "Een begeleiderspas wordt alleen afgegeven als de begeleider onder meer minstens 27 jaar is en sinds de eerste afgifte van zijn rijbewijs B minstens vijf jaar zijn verstreken.", "bron": "Reglement rijbewijzen art. 49b lid 1" },
+        { "beeld": { "type": "zicht", "weg": "buiten", "midden": "onderbroken", "objecten": [ { "type": "auto", "x": "tegen", "z": 35, "richting": "tegen", "kleur": "#2a9d8f" } ], "snelheid": 60, "alt": "Buitenweg met een tegenligger" }, "onderschrift": "Tot je 18e rijd je alleen als je begeleider meerijdt." },
+        { "letop": "Ook je begeleider mag niet onder invloed zijn. Voor de begeleider geldt de gewone alcoholgrens van **0,5 promille**." },
+        { "tip": "Begeleider: '27 en 5' - minstens 27 jaar oud en 5 jaar rijbewijs." }
+      ],
+      "vragen": [
+        {
+          "type": "jn",
+          "vraag": "Je bent 17 jaar en hebt een rijbewijs B en een begeleiderspas. Je begeleider is ziek. Mag je alleen naar je bijbaantje rijden?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "beeld": { "type": "zicht", "weg": "binnen", "tegen": true, "midden": "geen", "snelheid": 30, "alt": "Straat in de bebouwde kom" },
+          "uitleg": "Onder de 18 jaar mag je alleen rijden als een begeleider je begeleidt. Zonder begeleider mag het niet, ook niet met rijbewijs en begeleiderspas.",
+          "bron": "Reglement rijbewijzen art. 5 lid 1f en lid 8"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je oom wil je begeleider worden. Aan welke eisen moet hij onder meer voldoen?",
+          "opties": ["Minstens 21 jaar oud en 3 jaar rijbewijs B", "Minstens 30 jaar oud en 10 jaar rijbewijs B", "Minstens 27 jaar oud en 5 jaar rijbewijs B"],
+          "antwoord": 2,
+          "uitleg": "Een begeleider is minstens 27 jaar oud en heeft al minstens 5 jaar een rijbewijs B. Er gelden ook nog andere eisen, bijvoorbeeld geen rijontzegging in de afgelopen 4 jaar.",
+          "bron": "Reglement rijbewijzen art. 49b lid 1"
+        }
+      ]
+    },
+    {
+      "titel": "Beginnend bestuurder en alcohol",
+      "blokken": [
+        { "tekst": "Na je eerste rijbewijs ben je **5 jaar** lang een **beginnend bestuurder**. In die tijd geldt voor jou een lagere alcoholgrens: **0,2 promille**. Voor ervaren bestuurders is de grens **0,5 promille**.\n\nWanneer gaan die 5 jaar in?\n- Kreeg je je eerste rijbewijs op je **18e of later**? Dan tellen de 5 jaar vanaf de dag dat je dat eerste rijbewijs kreeg.\n- Kreeg je je rijbewijs B **voor je 18e** (begeleid rijden)? Dan tellen de 5 jaar vanaf de dag dat je je rijbewijs B kreeg." },
+        { "regel": "Een beginnend bestuurder mag niet rijden met meer dan 0,2 promille alcohol in zijn bloed (88 microgram per liter uitgeademde lucht). Voor andere bestuurders is de grens 0,5 promille (220 microgram per liter uitgeademde lucht).", "bron": "WVW art. 8 lid 2 en lid 3" },
+        { "beeld": { "type": "zicht", "weg": "binnen", "tijd": "nacht", "tegen": true, "midden": "geen", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 25, "kleur": "#457b9d" } ], "snelheid": 40, "alt": "Rijden in de bebouwde kom in het donker" }, "onderschrift": "Na een avond uit: als beginnend bestuurder is je grens 0,2 promille. Wie moet rijden, drinkt het veiligst helemaal niets." },
+        { "letop": "In examenvragen staat vaak een leeftijd. Reken dan altijd vanaf de dag dat je je (eerste) rijbewijs kreeg, niet vanaf je verjaardag." },
+        { "tip": "Beginner? Dan 0,2. Ervaren? Dan 0,5." }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Je haalde je eerste rijbewijs (B) toen je 20 jaar was. Hoelang na de afgifte geldt voor jou de grens van 0,2 promille?",
+          "opties": ["5 jaar", "2 jaar", "7 jaar"],
+          "antwoord": 0,
+          "uitleg": "Kreeg je je eerste rijbewijs op je 18e of later, dan ben je 5 jaar lang beginnend bestuurder. Al die tijd is je grens 0,2 promille.",
+          "bron": "WVW art. 8 lid 3 onder 2°"
+        },
+        {
+          "type": "getal",
+          "vraag": "Je hebt je rijbewijs B sinds 2 jaar. Hoeveel promille alcohol mag je hoogstens in je bloed hebben als je autorijdt?",
+          "antwoord": 0.2,
+          "eenheid": "promille",
+          "uitleg": "Je bent nog geen 5 jaar in het bezit van je rijbewijs. Je bent dus beginnend bestuurder en je grens is 0,2 promille.",
+          "bron": "WVW art. 8 lid 3"
+        }
+      ]
+    },
+    {
+      "titel": "Banden: profiel, schade en spanning",
+      "blokken": [
+        { "tekst": "Je banden zijn het enige deel van je auto dat de weg raakt. Daarom moeten ze aan strenge eisen voldoen:\n- het profiel in de hoofdgroeven is over de hele band minstens **1,6 mm**\n- er zit **geen bult** (uitstulping) in de band\n- er is **geen schade** waarbij je het karkas (de binnenkant van de band) ziet\n- de band is **niet nageprofileerd**, tenzij op de band staat dat dit mag\n- de band draait in de richting die op de band staat\n- de banden op **één as** hebben **dezelfde maat**, behalve als je een nood- of reservewiel gebruikt\n- de **bandenspanning** is zoals de fabrikant van jouw auto die voorschrijft. Dat staat in de bandenspanningstabel in of op je auto." },
+        { "regel": "Het profiel van de hoofdgroeven moet over de hele omtrek van het loopvlak minstens 1,6 mm zijn. Banden mogen geen uitstulpingen hebben en geen schade waarbij het karkas zichtbaar is. Banden op één as hebben dezelfde maat en de spanning is zoals de fabrikant voorschrijft.", "bron": "Regeling voertuigen art. 5.2.27" },
+        { "beeld": { "type": "zicht", "weg": "buiten", "weer": "regen", "midden": "onderbroken", "objecten": [ { "type": "auto", "x": "rijstrook", "z": 30, "kleur": "#6d597a" } ], "snelheid": 70, "alt": "Buitenweg in de regen" }, "onderschrift": "Bij regen moet je band het water wegwerken. Met te weinig profiel lukt dat slecht en heb je minder grip." },
+        { "beeld": { "type": "symbolen", "items": [ { "code": "bandenspanning", "tekst": "Lampje bandenspanning: controleer je banden" } ] }, "onderschrift": "Brandt dit lampje? Controleer dan zo snel mogelijk je banden en de bandenspanning." },
+        { "letop": "Een bult in de band is altijd fout, ook als er nog genoeg profiel op zit. De band kan dan van binnen beschadigd zijn." },
+        { "tip": "Eén-zes is de grens: zakt je profiel onder 1,6 mm, dan moet de band eraf." }
+      ],
+      "vragen": [
+        {
+          "type": "getal",
+          "vraag": "Hoeveel millimeter profiel moeten de hoofdgroeven van je autobanden over de hele omtrek minstens hebben?",
+          "antwoord": 1.6,
+          "eenheid": "mm",
+          "uitleg": "Het profiel van de hoofdgroeven moet over de hele omtrek minstens 1,6 mm zijn. Met minder profiel voert de band water slecht af en heb je minder grip.",
+          "bron": "Regeling voertuigen art. 5.2.27 lid 4"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je ziet een bult aan de zijkant van een band. Er zit nog 5 mm profiel op. Wat geldt?",
+          "opties": ["Geen probleem, het profiel is meer dan 1,6 mm", "De band voldoet niet aan de eisen en moet worden vervangen", "Alleen een probleem als de bult op het loopvlak zit"],
+          "antwoord": 1,
+          "uitleg": "Banden mogen geen uitstulpingen hebben, hoeveel profiel er ook op zit. Een bult wijst op schade binnenin; laat de band vervangen.",
+          "bron": "Regeling voertuigen art. 5.2.27 lid 3"
+        }
+      ]
+    },
+    {
+      "titel": "Goed zicht: ruiten, ruitenwissers en spiegels",
+      "blokken": [
+        { "tekst": "Je moet goed kunnen zien wat er om je heen gebeurt. Daarom gelden er regels voor de **voorruit** en de **zijruiten naast de bestuurder**:\n- er zit geen schade of verkleuring in\n- er hangen of plakken geen onnodige voorwerpen op die je zicht belemmeren\n- er moet minstens **55%** van het licht doorkomen. Sterk getinte folie op deze ruiten mag dus niet.\n\nVerder moeten de **ruitenwissers** goed werken. Bij auto's van na 1971 moeten ook de **ruitensproeier** en de verwarming die de voorruit ontdooit en ontwasemt goed werken." },
+        { "regel": "De voorruit en de zijruiten naast de bestuurder mogen geen schade, verkleuring of onnodige voorwerpen hebben die het zicht belemmeren. De lichtdoorlatendheid van deze ruiten is minstens 55%. De ruitenwissers, de ruitensproeier en de ontdooiing en ontwaseming van de voorruit moeten goed werken.", "bron": "Regeling voertuigen art. 5.2.42, 5.2.43 en 5.2.44" },
+        { "beeld": { "type": "zicht", "weg": "binnen", "weer": "regen", "tijd": "schemer", "tegen": true, "midden": "geen", "objecten": [ { "type": "fietser", "x": "fietspad", "z": 14 } ], "fietspad": "rechts", "snelheid": 30, "alt": "Straat in de regen bij schemer met een fietser" }, "onderschrift": "Bij regen en schemer heb je goed werkende ruitenwissers en een schone voorruit nodig om de fietser op tijd te zien." },
+        { "tekst": "Ook **spiegels** zijn verplicht. Een auto die na 25 januari 2010 in gebruik is genomen, heeft een linker- en een rechterbuitenspiegel en een binnenspiegel. De spiegels moeten stevig vastzitten." },
+        { "beeld": { "type": "zicht", "weg": "binnen", "stroken": 2, "rijstrook": 1, "tegen": false, "spiegelAuto": true, "snelheid": 50, "alt": "Een auto zichtbaar in de binnenspiegel" }, "onderschrift": "Met je binnenspiegel en buitenspiegels houd je het verkeer achter je in de gaten." },
+        { "regel": "Personenauto's die na 25 januari 2010 in gebruik zijn genomen, hebben een linkerbuitenspiegel, een rechterbuitenspiegel en een binnenspiegel. De spiegels moeten deugdelijk zijn bevestigd.", "bron": "Regeling voertuigen art. 5.2.45" },
+        { "letop": "Een grote houder of sticker midden op je voorruit die je zicht belemmert, mag niet. Ook al rij je er zelf aan gewend: je ziet minder." }
+      ],
+      "vragen": [
+        {
+          "type": "getal",
+          "vraag": "Hoeveel procent van het licht moet minstens door de voorruit en de zijruiten naast de bestuurder komen?",
+          "antwoord": 55,
+          "eenheid": "%",
+          "uitleg": "De lichtdoorlatendheid van de voorruit en de zijruiten naast de bestuurder moet minstens 55% zijn. Donkere folie op die ruiten belemmert je zicht en mag niet.",
+          "bron": "Regeling voertuigen art. 5.2.42 lid 3"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je wilt een grote telefoonhouder midden op je voorruit plakken. Hij neemt een flink deel van je zicht op de weg weg. Mag dat?",
+          "opties": ["Ja", "Nee"],
+          "antwoord": 1,
+          "uitleg": "Op de voorruit mogen geen onnodige voorwerpen zitten die je uitzicht belemmeren. Plaats een houder zo dat je zicht vrij blijft.",
+          "bron": "Regeling voertuigen art. 5.2.42 lid 2"
+        }
+      ]
+    }
+  ]
+}

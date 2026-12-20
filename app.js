@@ -71,7 +71,7 @@
     <section class="section"><div class="wrap">
       <h2>Zo werkt het</h2><p class="sub">In drie stappen klaar voor het examen.</p>
       <div class="grid g3">
-        <div class="card step"><div class="num">1</div><h3>Leer de kern</h3><p class="muted">Per onderwerp de belangrijkste regels, met het wetsartikel erbij en handige ezelsbruggetjes.</p></div>
+        <div class="card step"><div class="num">1</div><h3>Leer de theorie</h3><p class="muted">Per onderwerp een <a href="#/theorie">hoofdstuk theorie</a> met plaatjes zoals bij het CBR, het wetsartikel erbij en handige ezelsbruggetjes.</p></div>
         <div class="card step"><div class="num">2</div><h3>Oefen met uitleg</h3><p class="muted">Na elke vraag zie je direct waarom het antwoord goed of fout is. Foute vragen kun je apart herhalen.</p></div>
         <div class="card step"><div class="num">3</div><h3>Test als bij het CBR</h3><p class="muted">50 vragen, 30 minuten, 44 goed om te slagen. Je ziet daarna precies wat je nog moet leren.</p></div>
       </div>
@@ -85,7 +85,7 @@
     <section class="section faq"><div class="wrap">
       <h2>Veelgestelde vragen</h2>
       <details><summary>Hoe werkt het echte examen?</summary><p>Je krijgt 50 examenvragen en 2 testvragen die niet meetellen, in 30 minuten (met verlengd examen 45 minuten). Je slaagt met minimaal 44 goed. Kennis, inzicht en gevaarherkenning zitten door elkaar.</p></details>
-      <details><summary>Wordt mijn voortgang bewaard?</summary><p>Ja, op dit apparaat in je browser. Er gaat niets naar een server.</p></details>
+      <details><summary>Wordt mijn voortgang bewaard?</summary><p>Ja, onder je voornaam: op dit apparaat én centraal opgeslagen, zodat je op elk apparaat verder kunt. Er is geen wachtwoord, dus vul alleen je eigen voornaam in.</p></details>
     </div></section>`;
   }
 
@@ -427,6 +427,135 @@
       </div></div>`;
   }
 
+  /* ---------- theorie (hoofdstukken met tekst, plaatjes en 'test jezelf') ---------- */
+  const TH = window.THEORIE || { hoofdstukken: [] };
+  const THMAP = Object.fromEntries(TH.hoofdstukken.map(h => [h.module, h]));
+  const THVRAGEN = {}; TH.hoofdstukken.forEach(h => h.paragrafen.forEach(p => (p.vragen || []).forEach(q => { THVRAGEN[q.id] = { ...q, module: h.module }; })));
+  const thAntw = {}; // tijdelijke keuze per vraag (tot 'controleer')
+  function md(t) { // markdown-light: alinea's, '- ' opsommingen, '1. ' nummering, **vet**, _cursief_
+    const inl = (x) => esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[\s(])_(.+?)_(?=[\s.,;:!?)]|$)/g, '$1<i>$2</i>');
+    return String(t || '').split(/\n{2,}/).map(blok => {
+      let out = '', lijst = null, p = [];
+      const sluitP = () => { if (p.length) { out += `<p>${p.join('<br>')}</p>`; p = []; } };
+      const sluitL = () => { if (lijst) { out += `<${lijst.tag}>${lijst.items.map(i => `<li>${i}</li>`).join('')}</${lijst.tag}>`; lijst = null; } };
+      blok.split('\n').forEach(r => {
+        const ul = r.match(/^\s*[-•] (.*)/), ol = r.match(/^\s*\d+[.)] (.*)/);
+        if (ul || ol) { sluitP(); const tag = ul ? 'ul' : 'ol'; if (!lijst || lijst.tag !== tag) { sluitL(); lijst = { tag, items: [] }; } lijst.items.push(inl((ul || ol)[1])); }
+        else { sluitL(); p.push(inl(r)); }
+      });
+      sluitP(); sluitL();
+      return out;
+    }).join('');
+  }
+  function thVoortgang(mid) {
+    const h = THMAP[mid]; if (!h) return { goed: 0, totaal: 0, pct: 0 };
+    const s = S(); const ids = h.paragrafen.flatMap(p => (p.vragen || []).map(q => q.id));
+    const goed = ids.filter(id => s.stats[id] && s.stats[id].l === 1).length;
+    return { goed, totaal: ids.length, pct: ids.length ? Math.round(goed / ids.length * 100) : 0 };
+  }
+  function thBlok(b) {
+    if (b.tekst) return `<div class="th-tekst">${md(b.tekst)}</div>`;
+    if (b.regel) return `<div class="th-regel"><div class="th-regel-kop">📘 Regel</div>${md(b.regel)}${b.bron ? `<div class="bron">📖 ${esc(b.bron)}</div>` : ''}</div>`;
+    if (b.letop) return `<div class="th-letop"><b>⚠️ Let op bij het examen</b>${md(b.letop)}</div>`;
+    if (b.tip) return `<div class="tip">${md(b.tip).replace(/^<p>|<\/p>$/g, '')}</div>`;
+    if (b.beeld) return `<figure class="th-beeld ${b.beeld.type === 'zicht' || b.beeld.type === 'plattegrond' ? 'breed' : ''} ${b.beeld.type === 'boven' ? 'vierkant' : ''}">${beeldSVG(b.beeld)}${b.onderschrift ? `<figcaption>${md(b.onderschrift).replace(/^<p>|<\/p>$/g, '')}</figcaption>` : ''}</figure>`;
+    return '';
+  }
+  function thVraag(q) {
+    const s = S(); const st = s.stats[q.id];
+    const klaar = thAntw[q.id] && thAntw[q.id].klaar;
+    const a = thAntw[q.id] ? thAntw[q.id].a : undefined;
+    const visual = q.beeld ? beeldSVG(q.beeld) : '';
+    let opts = '';
+    if (q.type === 'getal') {
+      opts = `<div class="numin"><input data-th-num="${q.id}" inputmode="decimal" autocomplete="off" placeholder="Jouw antwoord" value="${a !== undefined ? esc(a) : ''}" ${klaar ? 'disabled' : ''}>${q.eenheid ? `<span style="font-weight:700">${esc(q.eenheid)}</span>` : ''}</div>`;
+    } else {
+      opts = `<div class="opts ${q.type === 'gevaar' ? 'gevaar' : ''}">${q.opties.map((o, k) => {
+        let c = 'opt';
+        if (klaar) { if (k === Number(q.antwoord)) c += ' good'; else if (String(a) === String(k)) c += ' bad'; }
+        else if (String(a) === String(k)) c += ' sel';
+        const key = q.type === 'gevaar' ? `<span class="ico">${GEVAAR_ICO[k] || ''}</span>` : `<span class="key">${q.type === 'jn' ? (k ? 'N' : 'J') : 'ABCD'[k]}</span>`;
+        return `<button class="${c}" data-action="th-kies" data-q="${q.id}" data-k="${k}" ${klaar ? 'disabled' : ''}>${key}<span>${esc(o)}</span></button>`;
+      }).join('')}</div>`;
+    }
+    let fb = '';
+    if (klaar) {
+      const goed = isGoed(q, a);
+      fb = `<div class="feedback ${goed ? 'good' : 'bad'}"><h4>${goed ? '✅ Goed!' : '❌ Helaas, niet goed'}</h4>${goed ? '' : `<p style="margin:0 0 6px">Juiste antwoord: <b>${esc(antwoordTekst(q, q.antwoord))}</b></p>`}<p style="margin:0">${esc(q.uitleg)}</p>${q.bron ? `<div class="bron">📖 Bron: ${esc(q.bron)}</div>` : ''}</div>`;
+    }
+    const eerder = !klaar && st ? `<span class="pill ${st.l === 1 ? 'pill-good' : 'pill-bad'}">${st.l === 1 ? '✔ eerder goed' : '✘ eerder fout'}</span>` : '';
+    return `<div class="examvraag" id="v-${q.id}">
+      <div class="ev-kop"><span>📝 Test jezelf · ${TYPE_LABEL[q.type] || 'Vraag'}</span>${eerder}</div>
+      <div class="ev-body ${visual ? '' : 'zonder'}">${visual ? `<div class="ev-beeld">${visual}</div>` : ''}
+        <div class="ev-vraag"><p class="qtext">${esc(q.vraag)}</p>${opts}${fb}
+          <div class="qnav">${klaar ? `<button class="btn btn-light" data-action="th-opnieuw" data-q="${q.id}">↻ Opnieuw</button>` : `<span></span><button class="btn btn-dark" data-action="th-check" data-q="${q.id}" ${q.type !== 'getal' && a === undefined ? 'disabled' : ''}>Controleer</button>`}</div>
+        </div></div></div>`;
+  }
+  function thHerteken(qid) {
+    const el = document.getElementById('v-' + qid); if (!el) return;
+    el.outerHTML = thVraag(THVRAGEN[qid]);
+    const inp = document.querySelector(`[data-th-num="${qid}"]`);
+    if (inp && !inp.disabled) { inp.addEventListener('input', () => { thAntw[qid] = { a: inp.value.trim() }; }); inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); thActie('th-check', qid); } }); }
+    const m = THVRAGEN[qid].module; const v = thVoortgang(m); const b = document.getElementById('th-voortgang'); if (b) b.innerHTML = thVoortgangHTML(v);
+  }
+  function thVoortgangHTML(v) { return `<div class="bar"><i style="width:${v.pct}%"></i></div><div class="muted" style="font-size:13px;margin-top:4px">${v.goed} van ${v.totaal} toetsvragen goed</div>`; }
+  function thActie(a, qid, k) {
+    const q = THVRAGEN[qid]; if (!q) return;
+    if (a === 'th-kies') { thAntw[qid] = { a: String(k) }; thHerteken(qid); return; }
+    if (a === 'th-opnieuw') { delete thAntw[qid]; thHerteken(qid); return; }
+    if (a === 'th-check') {
+      const cur = thAntw[qid]; if (!cur || cur.a === undefined || cur.a === '') return;
+      cur.klaar = true;
+      const goed = isGoed(q, cur.a);
+      const s = S(); const r = s.stats[qid] || { g: 0, f: 0 };
+      goed ? r.g++ : r.f++; r.l = goed ? 1 : 0; r.t = Date.now(); s.stats[qid] = r; store.set(s);
+      RR.logAntwoorden([{ vraag_id: qid, module: q.module, goed, modus: 'theorie' }]);
+      thHerteken(qid);
+    }
+  }
+  function thKaart(h, i) {
+    const m = MOD[h.module] || { titel: h.module }; const v = thVoortgang(h.module);
+    return `<a class="card th-kaart" href="#/theorie/${h.module}"><div class="th-thumb" style="background-image:url('img/theorie/klein/${h.module}.jpg')"><span>Hoofdstuk ${i + 1}</span></div>
+      <div class="th-kaart-body"><h3>${esc(m.titel)}</h3><p class="muted">${h.paragrafen.length} paragrafen · ${v.totaal} toetsvragen</p><div class="bar"><i style="width:${v.pct}%"></i></div></div></a>`;
+  }
+  function viewTheorie(mid) {
+    setNav('theorie');
+    const lijst = TH.hoofdstukken;
+    if (!mid || !THMAP[mid]) {
+      app.innerHTML = pageHead('Theorie', 'Per onderwerp een hoofdstuk met uitleg, plaatjes zoals bij het CBR-examen en vragen om jezelf te testen.') +
+        `<div class="wrap section">${lijst.length ? `<div class="grid g3">${lijst.map(thKaart).join('')}</div>` : '<div class="card"><p>De theorie wordt nog geschreven.</p></div>'}</div>`;
+      return;
+    }
+    const idx = lijst.findIndex(h => h.module === mid), h = lijst[idx], m = MOD[mid] || { titel: mid };
+    const vorige = lijst[idx - 1], volgende = lijst[idx + 1];
+    const v = thVoortgang(mid);
+    app.innerHTML = `
+      <section class="th-hero" style="background-image:linear-gradient(90deg,rgba(8,30,34,.88),rgba(8,30,34,.35)),url('img/theorie/${mid}.jpg')"><div class="wrap">
+        <div class="crumbs"><a href="#/theorie">← Alle hoofdstukken</a></div>
+        <span class="eyebrow">Hoofdstuk ${idx + 1} van ${lijst.length}</span><h1>${esc(m.titel)}</h1>${h.intro ? `<p class="lead">${esc(h.intro)}</p>` : ''}
+      </div></section>
+      <div class="wrap th-layout">
+        <aside class="th-toc"><div class="card"><b>In dit hoofdstuk</b><ol>${h.paragrafen.map((p, i) => `<li><a href="#/theorie/${mid}/${i + 1}" data-th-p="${i + 1}">${esc(p.titel)}</a></li>`).join('')}<li><a href="#/theorie/${mid}/samenvatting" data-th-p="samenvatting">Samenvatting</a></li></ol>
+          <div id="th-voortgang">${thVoortgangHTML(v)}</div></div></aside>
+        <article class="th-inhoud" data-mid="${mid}">
+          ${h.paragrafen.map((p, i) => `<section class="th-par" id="par-${i + 1}"><h2><span class="th-nr">${idx + 1}.${i + 1}</span> ${esc(p.titel)}</h2>
+            ${(p.blokken || []).map(thBlok).join('')}
+            ${(p.vragen || []).map(thVraag).join('')}</section>`).join('')}
+          <section class="th-par" id="par-samenvatting"><h2><span class="th-nr">${idx + 1}.${h.paragrafen.length + 1}</span> Samenvatting</h2>
+            <div class="grid g2"><div class="card"><h3 style="margin-top:0">Kernregels</h3><ul>${(m.samenvatting || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+            <div class="card"><h3 style="margin-top:0">Onthoud het zo</h3>${(m.ezelsbruggetjes || []).map(x => `<div class="tip">${esc(x)}</div>`).join('')}</div></div>
+            <div class="cta"><a class="btn btn-dark" href="#/oefenen/${mid}">Oefen alle vragen over dit onderwerp →</a></div>
+            <div class="th-volgende">${vorige ? `<a class="btn btn-light" href="#/theorie/${vorige.module}">← ${esc((MOD[vorige.module] || {}).titel || vorige.module)}</a>` : '<span></span>'}${volgende ? `<a class="btn btn-primary" href="#/theorie/${volgende.module}">Volgend hoofdstuk: ${esc((MOD[volgende.module] || {}).titel || volgende.module)} →</a>` : ''}</div>
+          </section>
+        </article>
+      </div>`;
+    app.querySelectorAll('[data-th-num]').forEach(inp => { const qid = inp.dataset.thNum; inp.addEventListener('input', () => { thAntw[qid] = { a: inp.value.trim() }; }); inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); thActie('th-check', qid); } }); });
+  }
+  function thScroll(p) {
+    const el = document.getElementById('par-' + p);
+    if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 30);
+  }
+
   /* ---------- student kiezen ---------- */
   let naLogin = '#/';
   function viewStart() {
@@ -500,7 +629,9 @@
           const qs = ALLE.filter(q => q.module === m.id);
           const st = s.stand.filter(r => BYID[r.vraag_id] && BYID[r.vraag_id].module === m.id);
           const beh = st.filter(r => r.goed).length;
-          return `<tr><td>${esc(m.titel)}</td><td>${beh}/${qs.length}</td><td style="width:35%"><div class="bar"><i style="width:${Math.round(beh / qs.length * 100)}%"></i></div></td><td class="muted">${st.length - beh} fout</td></tr>`;
+          const thTot = Object.values(THVRAGEN).filter(q => q.module === m.id).length;
+          const thGoed = s.stand.filter(r => r.goed && THVRAGEN[r.vraag_id] && THVRAGEN[r.vraag_id].module === m.id).length;
+          return `<tr><td>${esc(m.titel)}</td><td>${beh}/${qs.length}</td><td style="width:35%"><div class="bar"><i style="width:${Math.round(beh / qs.length * 100)}%"></i></div></td><td class="muted">${st.length - beh} fout</td><td class="muted">${thTot ? `theorie ${thGoed}/${thTot}` : ''}</td></tr>`;
         }).join('');
         html = `<p><a href="#/overzicht">← Alle deelnemers</a></p>
           <div class="grid g3">
@@ -530,6 +661,11 @@
     const h = location.hash.replace(/^#\/?/, '').split('?')[0];
     const [p1, p2raw] = h.split('/');
     const p2 = p2raw ? decodeURIComponent(p2raw) : p2raw;
+    if (p1 === 'theorie') {
+      const p3 = h.split('/')[2];
+      if (p3 && app.querySelector(`.th-inhoud[data-mid="${p2}"]`)) { thScroll(p3); return; } // binnen hetzelfde hoofdstuk alleen scrollen
+      scrollTop(); viewTheorie(p2); if (p3) thScroll(p3); return;
+    }
     scrollTop();
     const OPEN = ['start', 'overzicht', 'dagprogramma'];
     if (p1 === 'start') return viewStart();
@@ -554,6 +690,7 @@
       startExamen(verl); return;
     }
     if (a === 'ververs') { route(); return; }
+    if (a === 'th-kies' || a === 'th-check' || a === 'th-opnieuw') { thActie(a, el.dataset.q, el.dataset.k); return; }
     if (a === 'wissel') { RR.logout(); renderUser(); location.hash = '#/start'; return; }
     if (a === 'login') { doLogin(); return; }
     if (a === 'kies-student') { document.getElementById('loginnaam').value = el.dataset.naam; doLogin(); return; }

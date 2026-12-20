@@ -1,0 +1,956 @@
+{
+  "module": "autosnelweg",
+  "intro": "Op de autosnelweg en de autoweg rijd je hard en dicht op elkaar. Daarom gelden daar extra regels: wie erop mag, hoe je op- en afrijdt, welke rijstrook je gebruikt en wat je doet bij pech. Op het CBR-examen krijg je hier vaak vragen over, bijvoorbeeld over de matrixborden boven de weg en over de vluchtstrook.",
+  "paragrafen": [
+    {
+      "titel": "Autosnelweg of autoweg herkennen",
+      "blokken": [
+        {
+          "tekst": "Een **autosnelweg** begint bij bord **G1** en houdt op bij bord **G2**. Een **autoweg** begint bij bord **G3** en houdt op bij bord **G4**. Het bord bepaalt dus wat voor weg het is, niet hoe breed de weg is of hoeveel rijstroken hij heeft."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "G1",
+                "tekst": "Autosnelweg"
+              },
+              {
+                "code": "G2",
+                "tekst": "Einde autosnelweg"
+              },
+              {
+                "code": "G3",
+                "tekst": "Autoweg"
+              },
+              {
+                "code": "G4",
+                "tekst": "Einde autoweg"
+              }
+            ]
+          },
+          "onderschrift": "Blauwe borden: begin en einde van de autosnelweg en de autoweg."
+        },
+        {
+          "regel": "Een autosnelweg is een weg met bord G1. Een autoweg is een weg met bord G3. Parkeerplaatsen, tankstations en bushaltes langs de autosnelweg of autoweg horen er niet bij.",
+          "bron": "RVV art. 1; Bijlage 1 RVV, borden G1 t/m G4"
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 1,
+            "borden": [
+              {
+                "code": "G1",
+                "z": 14,
+                "groot": true
+              }
+            ],
+            "snelheid": 90,
+            "alt": "Bord G1 langs een weg met twee rijstroken en een vluchtstrook"
+          },
+          "onderschrift": "Je passeert bord G1: vanaf hier gelden de regels voor de autosnelweg."
+        },
+        {
+          "letop": "Rijd je een parkeerplaats of tankstation langs de snelweg op, dan ben je niet meer op de autosnelweg. De speciale snelwegregels, zoals het verbod op achteruitrijden, gelden daar dus niet."
+        },
+        {
+          "tip": "G1 = de 'eerste klas' weg: de autosnelweg. G3 = de autoweg. Een rode streep erdoor (G2, G4) = einde."
+        }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Je rijdt buiten de bebouwde kom en passeert dit bord. Op wat voor weg rijd je nu?",
+          "opties": [
+            "Op een autosnelweg",
+            "Op een autoweg",
+            "Op een weg waar alleen vrachtauto's mogen komen"
+          ],
+          "antwoord": 1,
+          "beeld": {
+            "type": "zicht",
+            "weg": "buiten",
+            "stroken": 1,
+            "tegen": true,
+            "midden": "doorgetrokken",
+            "borden": [
+              {
+                "code": "G3",
+                "z": 12,
+                "groot": true
+              }
+            ],
+            "snelheid": 80
+          },
+          "uitleg": "Dit is bord G3: autoweg. Een autosnelweg herken je aan bord G1.",
+          "bron": "RVV art. 1; Bijlage 1 RVV, bord G3"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je passeert dit bord. Wat betekent het?",
+          "opties": [
+            "Einde autosnelweg",
+            "Begin autosnelweg",
+            "Einde autoweg"
+          ],
+          "antwoord": 0,
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 1,
+            "borden": [
+              {
+                "code": "G2",
+                "z": 12,
+                "groot": true
+              }
+            ],
+            "snelheid": 100
+          },
+          "uitleg": "Dit is bord G2: einde autosnelweg. Vanaf hier gelden de regels voor de autosnelweg niet meer.",
+          "bron": "Bijlage 1 RVV, bord G2"
+        }
+      ]
+    },
+    {
+      "titel": "Wie mag erop en hoe hard?",
+      "blokken": [
+        {
+          "tekst": "Niet elk voertuig mag de autosnelweg of autoweg op. Je moet rijden in een **motorvoertuig** dat een minimumsnelheid **kan én mag** halen:\n- **autosnelweg**: minstens **60 km/u**\n- **autoweg**: minstens **50 km/u**\n\nZo blijven veel te langzame voertuigen van deze snelle wegen af. Fietsers en voetgangers horen er dus ook niet."
+        },
+        {
+          "regel": "Op de autosnelweg mag je alleen rijden met een motorvoertuig dat minstens 60 km/u kan en mag rijden. Op de autoweg is dat minstens 50 km/u.",
+          "bron": "RVV art. 42"
+        },
+        {
+          "tekst": "Staan er geen snelheidsborden, dan geldt voor motorvoertuigen:\n- autosnelweg: maximaal **130 km/u**\n- autoweg (buiten de bebouwde kom): maximaal **100 km/u**\n\nVaak staat er een bord met een lagere snelheid. Dan geldt het bord. Rijd je met een personenauto met een aanhangwagen (tot 3500 kg toegestane maximummassa), dan mag je nooit harder dan **90 km/u**, wat het bord ook zegt."
+        },
+        {
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "G1",
+                "tekst": "Minstens 60 km/u kunnen en mogen; zonder bord max. 130 km/u"
+              },
+              {
+                "code": "G3",
+                "tekst": "Minstens 50 km/u kunnen en mogen; zonder bord max. 100 km/u"
+              }
+            ]
+          },
+          "onderschrift": "De minimumsnelheid om erop te mogen en de maximumsnelheid zonder borden."
+        },
+        {
+          "regel": "Buiten de bebouwde kom is de maximumsnelheid voor motorvoertuigen op autosnelwegen 130 km/u en op autowegen 100 km/u. Een personenauto met een aanhangwagen tot 3500 kg rijdt nooit harder dan 90 km/u.",
+          "bron": "RVV art. 21 onder a; art. 22 onder e"
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 3,
+            "rijstrook": 1,
+            "borden": [
+              {
+                "code": "A1",
+                "waarde": 100,
+                "z": 13,
+                "groot": true
+              }
+            ],
+            "objecten": [
+              {
+                "type": "vrachtwagen",
+                "x": "rijstrook",
+                "z": 32
+              },
+              {
+                "type": "auto",
+                "x": "links",
+                "z": 22,
+                "kleur": "#3a86ff"
+              }
+            ],
+            "snelheid": 100,
+            "alt": "Bord A1 met 100 langs een autosnelweg met drie rijstroken"
+          },
+          "onderschrift": "Hier staat een bord van 100 km/u. Dan mag je niet harder dan 100, ook al is het een autosnelweg."
+        },
+        {
+          "tip": "Snelweg: minimaal 60, maximaal 130. Autoweg: minimaal 50, maximaal 100. Het verschil zit steeds in het eerste cijfer: 6 tegen 5 en 13 tegen 10."
+        }
+      ],
+      "vragen": [
+        {
+          "type": "jn",
+          "vraag": "Je bestuurt een motorvoertuig dat maximaal 55 km/u kan en mag rijden. Mag je de weg op die met dit bord begint?",
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
+          "antwoord": 1,
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "G1",
+                "tekst": "?"
+              }
+            ]
+          },
+          "uitleg": "Dit is bord G1: autosnelweg. Daar mag je alleen op met een motorvoertuig dat minstens 60 km/u kan en mag rijden. 55 km/u is te weinig.",
+          "bron": "RVV art. 42 lid 1; Bijlage 1 RVV, bord G1"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je bestuurt hetzelfde motorvoertuig dat maximaal 55 km/u kan en mag rijden. Mag je de weg op die met dit bord begint?",
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
+          "antwoord": 0,
+          "beeld": {
+            "type": "borden",
+            "items": [
+              {
+                "code": "G3",
+                "tekst": "?"
+              }
+            ]
+          },
+          "uitleg": "Dit is bord G3: autoweg. Daar is de grens 50 km/u. Jouw voertuig haalt 55 km/u, dus je mag erop.",
+          "bron": "RVV art. 42 lid 2; Bijlage 1 RVV, bord G3"
+        },
+        {
+          "type": "getal",
+          "vraag": "Je rijdt met een personenauto zonder aanhangwagen op de autosnelweg. Er staan geen snelheidsborden en geen matrixborden aan. Wat is je maximumsnelheid?",
+          "antwoord": 130,
+          "eenheid": "km/u",
+          "uitleg": "Op de autosnelweg geldt voor motorvoertuigen een maximumsnelheid van 130 km/u, als er geen borden zijn die iets anders aangeven.",
+          "bron": "RVV art. 21 onder a"
+        }
+      ]
+    },
+    {
+      "titel": "Oprijden en afrijden",
+      "blokken": [
+        {
+          "tekst": "Je rijdt de autosnelweg op via een **invoegstrook**. Die is met een **blokmarkering** (korte, brede witte blokjes) van de doorgaande rijbaan gescheiden. Van de invoegstrook naar de doorgaande rijbaan gaan heet **invoegen**. Dat is een **bijzondere manoeuvre**: je laat het verkeer op de doorgaande rijbaan voorgaan.\n\nKijk dus goed in je spiegels en over je schouder, geef richting aan en zoek een veilig gat."
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 60,
+            "stroken": [
+              {
+                "type": "middenberm"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "berm"
+              }
+            ],
+            "lijnen": [
+              "doorgetrokken",
+              "onderbroken",
+              "blok",
+              "doorgetrokken"
+            ],
+            "objecten": [
+              {
+                "x": 22,
+                "strook": 3,
+                "label": "Jij",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              },
+              {
+                "x": 16,
+                "strook": 2,
+                "type": "vrachtwagen",
+                "label": "Vracht",
+                "richting": "rechts"
+              },
+              {
+                "x": 40,
+                "strook": 1,
+                "label": "Auto",
+                "richting": "rechts"
+              }
+            ],
+            "maten": [
+              {
+                "van": 5,
+                "tot": 55,
+                "tekst": "invoegstrook",
+                "strook": 3
+              }
+            ]
+          },
+          "onderschrift": "Jij rijdt op de invoegstrook (rechts van de blokmarkering). De vrachtauto op de doorgaande rijbaan gaat voor."
+        },
+        {
+          "regel": "Van de invoegstrook de doorgaande rijbaan oprijden en van de doorgaande rijbaan de uitrijstrook oprijden zijn bijzondere manoeuvres. Je laat het overige verkeer voorgaan.",
+          "bron": "RVV art. 54"
+        },
+        {
+          "tekst": "Wil je eraf, dan ga je op tijd naar de **uitrijstrook**. Ook die is met een blokmarkering van de doorgaande rijbaan gescheiden. Staan er pijlen op de uitrijstrook, dan moet je de richting van die pijlen volgen.\n\nRij je rechts van een blokmarkering, bijvoorbeeld op de uitrijstrook, dan mag je het verkeer links van die markering **rechts inhalen**.\n\nHet vlak met **schuine witte strepen** tussen de rijbaan en de uitrijstrook (verdrijvingsvlak) mag je niet gebruiken."
+        },
+        {
+          "regel": "Op een uitrijstrook volg je de richting van de pijlen. Rechts van een blokmarkering mag je verkeer links van die markering rechts inhalen. Verdrijvingsvlakken en puntstukken mag je niet gebruiken.",
+          "bron": "RVV art. 78 lid 2; art. 11 lid 4; art. 77 lid 1"
+        },
+        {
+          "letop": "Bij invoegen heb je **geen** voorrang, ook niet als de invoegstrook bijna ophoudt. De bestuurder op de doorgaande rijbaan gaat voor."
+        },
+        {
+          "tip": "Wie iets bijzonders doet, wacht: invoegen en uitvoegen horen daar ook bij."
+        }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Je rijdt op de invoegstrook en wilt de doorgaande rijbaan op. Naast je rijdt een vrachtauto op de rechter rijstrook. Wie gaat eerst?",
+          "opties": [
+            "Jij, want de invoegstrook houdt op",
+            "De vrachtauto",
+            "Wie het hardst rijdt"
+          ],
+          "antwoord": 1,
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "middenberm"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "berm"
+              }
+            ],
+            "lijnen": [
+              "doorgetrokken",
+              "onderbroken",
+              "blok",
+              "doorgetrokken"
+            ],
+            "objecten": [
+              {
+                "x": 24,
+                "strook": 3,
+                "label": "Jij",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              },
+              {
+                "x": 22,
+                "strook": 2,
+                "type": "vrachtwagen",
+                "label": "Vracht",
+                "richting": "rechts"
+              }
+            ]
+          },
+          "uitleg": "Van de invoegstrook de doorgaande rijbaan oprijden is een bijzondere manoeuvre. Je laat het verkeer op de doorgaande rijbaan voorgaan, dus ook de vrachtauto.",
+          "bron": "RVV art. 54"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je rijdt op de uitrijstrook, rechts van de blokmarkering. Op de doorgaande rijbaan links van je rijdt het verkeer langzamer dan jij. Mag je dat verkeer rechts inhalen?",
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
+          "antwoord": 0,
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 50,
+            "stroken": [
+              {
+                "type": "middenberm"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "berm"
+              }
+            ],
+            "lijnen": [
+              "doorgetrokken",
+              "onderbroken",
+              "blok",
+              "doorgetrokken"
+            ],
+            "objecten": [
+              {
+                "x": 18,
+                "strook": 3,
+                "label": "Jij",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              },
+              {
+                "x": 30,
+                "strook": 2,
+                "label": "Auto",
+                "richting": "rechts"
+              },
+              {
+                "x": 12,
+                "strook": 1,
+                "richting": "rechts"
+              }
+            ]
+          },
+          "uitleg": "Wie rechts van een blokmarkering rijdt, mag verkeer links van die markering rechts inhalen. De uitrijstrook is met een blokmarkering van de doorgaande rijbaan gescheiden.",
+          "bron": "RVV art. 11 lid 4; art. 1 (uitrijstrook)"
+        }
+      ]
+    },
+    {
+      "titel": "Welke rijstrook gebruik je?",
+      "blokken": [
+        {
+          "tekst": "Ook op de autosnelweg houd je **zoveel mogelijk rechts**. Je gebruikt de linker rijstrook(en) om in te halen. Ben je klaar met inhalen en is er rechts plek, dan ga je weer naar rechts.\n\nInhalen doe je **links**. Rechts inhalen mag alleen in uitzonderingen, bijvoorbeeld bij **file**. Bij file hoef je ook niet de meest rechtse rijstrook te volgen."
+        },
+        {
+          "regel": "Bestuurders houden zoveel mogelijk rechts. Inhalen gebeurt links. Bij file hoef je niet de meest rechtse rijstrook te volgen en mag je een file rechts inhalen.",
+          "bron": "RVV art. 3 lid 1; art. 11 lid 1; art. 13"
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 3,
+            "rijstrook": 2,
+            "objecten": [
+              {
+                "type": "vrachtwagen",
+                "x": "rechts",
+                "z": 9
+              },
+              {
+                "type": "auto",
+                "x": "rechts",
+                "z": 34,
+                "kleur": "#2a9d8f"
+              }
+            ],
+            "snelheid": 100,
+            "alt": "Je haalt op de middelste rijstrook een vrachtauto in"
+          },
+          "onderschrift": "Je haalt de vrachtauto in via de middelste strook. Daarna ga je terug naar rechts als daar plek is."
+        },
+        {
+          "tekst": "Voor **lange combinaties** geldt een extra regel. Rijd je met een **samenstel** (bijvoorbeeld een auto met caravan of aanhangwagen) dat samen **langer dan 7 meter** is, dan mag je op een autosnelweg met **drie of meer rijstroken** alleen de **twee rechter rijstroken** gebruiken. Hetzelfde geldt voor vrachtauto's. Alleen als je moet **voorsorteren**, mag je verder naar links."
+        },
+        {
+          "beeld": {
+            "type": "plattegrond",
+            "lengte": 60,
+            "stroken": [
+              {
+                "type": "middenberm"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "rijstrook"
+              },
+              {
+                "type": "vluchtstrook"
+              },
+              {
+                "type": "berm"
+              }
+            ],
+            "lijnen": [
+              "doorgetrokken",
+              "onderbroken",
+              "onderbroken",
+              "doorgetrokken",
+              "geen"
+            ],
+            "objecten": [
+              {
+                "x": 20,
+                "strook": 3,
+                "type": "vrachtwagen",
+                "label": "Vracht",
+                "richting": "rechts"
+              },
+              {
+                "x": 38,
+                "strook": 2,
+                "label": "Caravan",
+                "kleur": "#e63946",
+                "richting": "rechts"
+              }
+            ],
+            "maten": [
+              {
+                "van": 2,
+                "tot": 58,
+                "tekst": "Niet voor samenstel langer dan 7 m",
+                "strook": 1
+              }
+            ]
+          },
+          "onderschrift": "Drie rijstroken: een samenstel langer dan 7 meter en een vrachtauto blijven op de twee rechter stroken."
+        },
+        {
+          "regel": "Op een autosnelweg met drie of meer rijstroken mogen een samenstel van voertuigen langer dan 7 meter en een vrachtauto alleen de twee meest rechtse rijstroken gebruiken, behalve als ze moeten voorsorteren.",
+          "bron": "RVV art. 43 lid 4"
+        },
+        {
+          "letop": "Deze regel geldt alleen op een autosnelweg met **drie of meer** rijstroken in jouw richting. Op een weg met twee rijstroken mag je met je caravan gewoon links inhalen."
+        },
+        {
+          "tip": "Lange sliert achter je auto? Links blijft leeg, twee rechts is genoeg."
+        }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Je rijdt met een personenauto met caravan, samen 11 meter lang, op een autosnelweg met drie rijstroken in jouw richting. Je hoeft niet voor te sorteren. Welke rijstroken mag je gebruiken?",
+          "opties": [
+            "Alleen de rechter rijstrook",
+            "Alle drie de rijstroken",
+            "De rechter en de middelste rijstrook"
+          ],
+          "antwoord": 2,
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 3,
+            "rijstrook": 1,
+            "objecten": [
+              {
+                "type": "vrachtwagen",
+                "x": "rijstrook",
+                "z": 28
+              }
+            ],
+            "snelheid": 80
+          },
+          "uitleg": "Een samenstel langer dan 7 meter mag op een rijbaan met drie of meer rijstroken alleen de twee rechter rijstroken gebruiken. De linker rijstrook mag alleen om voor te sorteren.",
+          "bron": "RVV art. 43 lid 4"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je hebt op deze autosnelweg net een vrachtauto ingehaald. De rechter rijstrook is verder vrij en er is geen file. Mag je op de linker rijstrook blijven rijden?",
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
+          "antwoord": 1,
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 2,
+            "spiegelAuto": true,
+            "snelheid": 110
+          },
+          "uitleg": "Je moet zoveel mogelijk rechts houden. Is de rechter rijstrook vrij, dan ga je daar weer rijden.",
+          "bron": "RVV art. 3 lid 1"
+        },
+        {
+          "type": "jn",
+          "vraag": "Er staat file op de autosnelweg. Op de linker rijstrook staat het verkeer stil, op de rechter rijstrook rijdt het verkeer langzaam door. Mag je op de rechter rijstrook langs de stilstaande auto's links van je rijden?",
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
+          "antwoord": 0,
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 1,
+            "objecten": [
+              {
+                "type": "auto",
+                "x": "links",
+                "z": 10,
+                "kleur": "#6d597a",
+                "remlicht": true
+              },
+              {
+                "type": "auto",
+                "x": "links",
+                "z": 18,
+                "kleur": "#3a86ff",
+                "remlicht": true
+              },
+              {
+                "type": "vrachtwagen",
+                "x": "links",
+                "z": 28,
+                "remlicht": true
+              },
+              {
+                "type": "auto",
+                "x": "rijstrook",
+                "z": 24,
+                "kleur": "#2a9d8f"
+              }
+            ],
+            "snelheid": 30
+          },
+          "uitleg": "Bij file mag je een file rechts inhalen. Je hoeft dan ook niet de meest rechtse rijstrook te volgen.",
+          "bron": "RVV art. 13"
+        }
+      ]
+    },
+    {
+      "titel": "Matrixborden boven de rijstroken",
+      "blokken": [
+        {
+          "tekst": "Boven de autosnelweg hangen vaak **matrixborden**: elektronische borden boven elke rijstrook. Ze heten in de wet **rijstrooklichten**. Wat ze betekenen:\n- **groene pijl** of een **maximumsnelheid** (getal in een rode rand): je mag deze rijstrook gebruiken\n- **rood kruis**: je mag deze rijstrook **niet** gebruiken\n- **witte pijl** (schuin): voorwaarschuwing voor een rood kruis; ga op tijd naar de strook waar de pijl heen wijst\n- het woord **BUS** of **LIJNBUS**: de strook is alleen voor (lijn)bussen"
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 3,
+            "rijstrook": 3,
+            "portaal": {
+              "z": 40,
+              "borden": [
+                {
+                  "kruis": true
+                },
+                {
+                  "pijl": "links"
+                },
+                {
+                  "tekst": "70"
+                }
+              ]
+            },
+            "objecten": [
+              {
+                "type": "auto",
+                "x": "rechts",
+                "z": 26,
+                "kleur": "#3a86ff",
+                "knipper": "links"
+              }
+            ],
+            "snelheid": 70,
+            "alt": "Matrixborden: rood kruis rechts, witte pijl in het midden, 70 links"
+          },
+          "onderschrift": "Jij rijdt links onder 70: open, maximaal 70 km/u. Middelste strook: witte pijl, verderop dicht. Rechter strook: rood kruis, dicht."
+        },
+        {
+          "regel": "Bij rijstrooklichten betekent: groene pijl of een maximumsnelheid = de rijstrook mag worden gebruikt; rood kruis = de rijstrook mag niet worden gebruikt; witte pijl = voorwaarschuwing rood kruis.",
+          "bron": "RVV art. 73; Bijlage 1 RVV, bord A3"
+        },
+        {
+          "tekst": "Staat er langs de weg een bord met een maximumsnelheid en geeft het matrixbord boven jouw strook een andere snelheid? Dan geldt de **laagste** van de twee.\n\nOp sommige snelwegen wordt de vluchtstrook in de spits als extra rijstrook gebruikt: de **spitsstrook**. Die mag je alleen gebruiken als hij open is (bord 'spitsstrook open', C23-01). Staat er een rood kruis boven, dan is hij dicht. Om de spitsstrook op te rijden of te verlaten mag je de doorgetrokken streep oversteken."
+        },
+        {
+          "beeld": {
+            "type": "lichten",
+            "items": [
+              {
+                "soort": "kruis",
+                "kleur": "rood",
+                "tekst": "Rood kruis: deze rijstrook niet gebruiken"
+              }
+            ]
+          },
+          "onderschrift": "Een rood kruis boven je strook: ga tijdig en veilig naar een open strook."
+        },
+        {
+          "regel": "Geven een bord langs de weg en een elektronisch signaleringsbord allebei een maximumsnelheid aan, dan geldt de laagste. Een doorgetrokken streep mag je overschrijden om een spitsstrook te bereiken of te verlaten.",
+          "bron": "RVV art. 63b lid 2; art. 76 lid 2 onder a; RVV art. 1 (spitsstrook)"
+        },
+        {
+          "letop": "Een rood kruis boven de rijstroken betekent niet dat je naar de vluchtstrook mag uitwijken. De vluchtstrook blijft alleen voor noodgevallen."
+        },
+        {
+          "tip": "Rood kruis = 'kruis hem aan als verboden'. Witte pijl = 'wissel alvast'. Twee snelheden in beeld? Het kleinste getal telt."
+        }
+      ],
+      "vragen": [
+        {
+          "type": "mk",
+          "vraag": "Je rijdt op de rechter rijstrook. Wat betekent het teken boven jouw rijstrook?",
+          "opties": [
+            "Langzamer rijden, er is gevaar",
+            "Deze rijstrook mag je niet gebruiken",
+            "Deze rijstrook is alleen voor bussen"
+          ],
+          "antwoord": 1,
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 1,
+            "portaal": {
+              "z": 35,
+              "borden": [
+                {
+                  "kruis": true
+                },
+                {
+                  "tekst": "90"
+                }
+              ]
+            },
+            "snelheid": 90
+          },
+          "uitleg": "Een rood kruis boven een rijstrook betekent dat je die rijstrook niet mag gebruiken. Je gaat tijdig en veilig naar de linker strook, die wel open is.",
+          "bron": "RVV art. 73 onder b"
+        },
+        {
+          "type": "mk",
+          "vraag": "Je rijdt op de rechter rijstrook. Boven jouw strook zie je dit teken. Wat betekent het?",
+          "opties": [
+            "Je mag deze rijstrook gewoon blijven gebruiken",
+            "Deze rijstrook is alleen voor afslaand verkeer",
+            "Verderop gaat deze rijstrook dicht met een rood kruis; ga op tijd naar links"
+          ],
+          "antwoord": 2,
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 1,
+            "portaal": {
+              "z": 35,
+              "borden": [
+                {
+                  "pijl": "links"
+                },
+                {
+                  "tekst": "90"
+                }
+              ]
+            },
+            "snelheid": 90
+          },
+          "uitleg": "Een witte pijl is de voorwaarschuwing voor een rood kruis. Je gaat dus op tijd in de richting van de pijl naar een andere rijstrook.",
+          "bron": "RVV art. 73 onder c"
+        },
+        {
+          "type": "getal",
+          "vraag": "Langs de autosnelweg staat een bord met 130 km/u. Het matrixbord boven jouw rijstrook toont 100. Hoe hard mag je maximaal rijden?",
+          "antwoord": 100,
+          "eenheid": "km/u",
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 1,
+            "borden": [
+              {
+                "code": "A1",
+                "waarde": 130,
+                "z": 12
+              }
+            ],
+            "portaal": {
+              "z": 40,
+              "borden": [
+                {
+                  "tekst": "100"
+                },
+                {
+                  "tekst": "100"
+                }
+              ]
+            },
+            "snelheid": 110
+          },
+          "uitleg": "Als een bord langs de weg en een elektronisch signaleringsbord allebei een maximumsnelheid aangeven, geldt de laagste. Dat is hier 100 km/u.",
+          "bron": "RVV art. 63b lid 2"
+        }
+      ]
+    },
+    {
+      "titel": "Verboden en pech: vluchtstrook alleen in nood",
+      "blokken": [
+        {
+          "tekst": "Op de autosnelweg en de autoweg is het verkeer snel. Daarom zijn een paar dingen daar **altijd verboden**:\n- **keren**\n- **achteruitrijden**\n- je auto laten **stilstaan op de rijbaan**, bijvoorbeeld om iemand te laten uitstappen of om op je telefoon te kijken\n\nHeb je je afslag gemist? Dan rijd je door naar de volgende afrit."
+        },
+        {
+          "regel": "Op een autosnelweg of autoweg mag je niet keren of achteruitrijden. Je mag je voertuig niet laten stilstaan op de rijbaan.",
+          "bron": "RVV art. 43 lid 1 en 2"
+        },
+        {
+          "tekst": "De **vluchtstrook** ligt rechts van de rijbaan, gescheiden door een doorgetrokken streep. De vluchtstrook, een **vluchthaven** en de **berm** mag je **alleen in noodgevallen** gebruiken, zoals bij een lekke band of motorpech. Om de vluchtstrook te bereiken mag je over de doorgetrokken streep rijden.\n\nIets opzoeken, bellen of de navigatie instellen is géén noodgeval."
+        },
+        {
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 1,
+            "objecten": [
+              {
+                "type": "auto",
+                "x": "vluchtstrook",
+                "z": 20,
+                "kleur": "#8d99ae",
+                "knipper": "rechts"
+              }
+            ],
+            "snelheid": 100,
+            "alt": "Een auto met pech staat op de vluchtstrook"
+          },
+          "onderschrift": "Een auto met pech op de vluchtstrook: dat mag, want het is een noodgeval."
+        },
+        {
+          "regel": "Behalve in noodgevallen mag je op een autosnelweg of autoweg de vluchtstrook, de vluchthaven en de berm niet gebruiken. De doorgetrokken streep mag je overschrijden om de vluchtstrook of vluchthaven te bereiken of te verlaten.",
+          "bron": "RVV art. 43 lid 3; art. 76 lid 2 onder a"
+        },
+        {
+          "tekst": "Sta je met pech stil, zorg dan dat anderen je goed zien:\n- Vormt je auto een obstakel dat anderen niet op tijd kunnen zien, dan zet je een **gevarendriehoek** op ongeveer **30 meter** achter je auto. Dat hoeft niet als je je **alarmlichten** (knipperend waarschuwingslicht) aanzet.\n- Sta je **'s nachts** of bij slecht zicht stil op de vluchtstrook of de rijbaan, dan voer je ook **stadslicht en achterlicht**."
+        },
+        {
+          "beeld": {
+            "type": "symbolen",
+            "items": [
+              {
+                "code": "alarm",
+                "tekst": "Alarmlichten: dan hoeft de gevarendriehoek niet"
+              },
+              {
+                "code": "stadslicht",
+                "tekst": "'s Nachts of bij slecht zicht: stadslicht en achterlicht"
+              }
+            ]
+          },
+          "onderschrift": "Zorg bij pech dat je goed zichtbaar bent."
+        },
+        {
+          "regel": "Een stilstaand motorvoertuig dat niet op tijd als obstakel te zien is, geef je aan met een gevarendriehoek op ongeveer 30 meter, behalve als je knipperende alarmlichten voert. Op een vluchtstrook langs een autosnelweg of autoweg voer je bij nacht en slecht zicht stadslicht en achterlicht.",
+          "bron": "RVV art. 58; art. 38"
+        },
+        {
+          "letop": "Een parkeerplaats of tankstation langs de snelweg hoort niet bij de autosnelweg. Daar mag je dus wél achteruitrijden om in een parkeervak te komen. Je laat dan wel het overige verkeer voorgaan."
+        },
+        {
+          "tip": "Snelweg = vooruit-weg: nooit keren, nooit achteruit. Vluchtstrook = noodstrook: alleen als het écht moet."
+        }
+      ],
+      "vragen": [
+        {
+          "type": "jn",
+          "vraag": "Je hebt op de autosnelweg je afslag net gemist. Mag je over de vluchtstrook een stukje achteruitrijden naar de afslag?",
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
+          "antwoord": 1,
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 1,
+            "spiegelAuto": true,
+            "snelheid": 100
+          },
+          "uitleg": "Achteruitrijden is op de autosnelweg verboden en de vluchtstrook is alleen voor noodgevallen. Je rijdt door naar de volgende afrit.",
+          "bron": "RVV art. 43 lid 1 en 3"
+        },
+        {
+          "type": "jn",
+          "vraag": "Je krijgt op de autosnelweg een lekke band en kunt niet veilig doorrijden naar de volgende afrit. Mag je over de doorgetrokken streep naar de vluchtstrook rijden en daar stoppen?",
+          "opties": [
+            "Ja",
+            "Nee"
+          ],
+          "antwoord": 0,
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 1,
+            "snelheid": 60
+          },
+          "uitleg": "Een lekke band is een noodgeval, en daarvoor is de vluchtstrook bedoeld. De doorgetrokken streep mag je overschrijden om de vluchtstrook te bereiken.",
+          "bron": "RVV art. 43 lid 3; art. 76 lid 2 onder a"
+        },
+        {
+          "type": "gevaar",
+          "vraag": "Je rijdt op de linker rijstrook van een autosnelweg. Voor je staat het verkeer op alle rijstroken stil. Wat doe je?",
+          "opties": [
+            "Remmen",
+            "Gas loslaten",
+            "Niets doen"
+          ],
+          "antwoord": 0,
+          "beeld": {
+            "type": "zicht",
+            "weg": "snelweg",
+            "stroken": 2,
+            "rijstrook": 2,
+            "objecten": [
+              {
+                "type": "auto",
+                "x": "rijstrook",
+                "z": 24,
+                "kleur": "#e9c46a",
+                "remlicht": true
+              },
+              {
+                "type": "vrachtwagen",
+                "x": "rechts",
+                "z": 28,
+                "remlicht": true
+              },
+              {
+                "type": "auto",
+                "x": "rijstrook",
+                "z": 34,
+                "kleur": "#3a86ff",
+                "remlicht": true
+              }
+            ],
+            "snelheid": 100
+          },
+          "uitleg": "Het verkeer voor je staat stil en jij rijdt nog hard. Je moet kunnen stoppen binnen de afstand die je overziet en die vrij is. Je remt dus meteen.",
+          "bron": "RVV art. 19"
+        }
+      ]
+    }
+  ]
+}
