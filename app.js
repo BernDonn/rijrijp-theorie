@@ -384,7 +384,7 @@
     const totaal = ALLE.length;
     const beh = ALLE.filter(q => s.stats[q.id] && s.stats[q.id].l === 1).length;
     const gezien = ALLE.filter(q => s.stats[q.id]).length;
-    app.innerHTML = pageHead('Jouw voortgang', 'Alles wordt alleen op dit apparaat bewaard.') + `
+    app.innerHTML = pageHead('Jouw voortgang', RR.online && naam() ? 'Je voortgang wordt op dit apparaat én centraal onder je voornaam bewaard.' : 'Je voortgang wordt op dit apparaat bewaard.') + `
       <div class="wrap section">
         <div class="grid g3">
           <div class="card"><div class="muted">Beheerst</div><div style="font-size:36px;font-weight:800;color:var(--brand)">${beh}<span class="muted" style="font-size:18px">/${totaal}</span></div><div class="bar"><i style="width:${Math.round(beh / totaal * 100)}%"></i></div></div>
@@ -395,8 +395,8 @@
           <table class="tbl"><tr><th>Onderwerp</th><th>Beheerst</th><th style="width:40%"></th><th></th></tr>
           ${D.modules.map(m => { const v = modVoortgang(m.id); return `<tr><td>${esc(m.titel)}</td><td>${v.beheerst}/${v.totaal}</td><td><div class="bar"><i style="width:${v.pct}%"></i></div></td><td><a href="#/oefenen/${m.id}">Oefen →</a></td></tr>`; }).join('')}</table></div>
         <div class="card" style="margin-top:16px"><h2 style="margin-top:0">Student</h2>
-          <div class="form-row"><span>${naam() ? `Je oefent als <b>${esc(naam())}</b>. ` : 'Je oefent nog zonder naam: je voortgang staat alleen op dit apparaat. Vul je naam in om je scores te bewaren. '}${RR.online && naam() ? 'Je scores worden centraal opgeslagen onder deze naam, dus je kunt op elk apparaat verder.' : ''}</span>
-          <button class="btn btn-light" data-action="wissel" style="margin-left:auto">${naam() ? 'Wissel van student' : 'Vul je naam in'}</button></div></div>
+          <div class="form-row"><span>${naam() ? `Je oefent als <b>${esc(naam())}</b>. ` : 'Je oefent nog zonder naam: je voortgang staat alleen op dit apparaat. Vul je voornaam in om je scores te bewaren. '}${RR.online && naam() ? 'Je scores worden centraal opgeslagen onder deze voornaam, dus je kunt op elk apparaat verder.' : ''}</span>
+          <button class="btn btn-light" data-action="wissel" style="margin-left:auto">${naam() ? 'Wissel van student' : 'Vul je voornaam in'}</button></div></div>
       </div>`;
   }
 
@@ -436,17 +436,17 @@
     app.innerHTML = `
       <section class="hero" style="padding:48px 0"><div class="wrap hero-grid">
         <div>
-          <span class="eyebrow">🚗 Autotheorie (B) · oefenen onder je eigen naam</span>
+          <span class="eyebrow">🚗 Autotheorie (B) · oefenen onder je voornaam</span>
           <h1>Wie gaat er <span>oefenen?</span></h1>
-          <p class="lead">Vul je naam in. Je scores en voortgang worden onder jouw naam bewaard${RR.online ? ', zodat je op elk apparaat verder kunt en je docent je resultaten kan zien' : ''}.</p>
+          <p class="lead">Vul je voornaam in. Je scores en voortgang worden onder je voornaam bewaard${RR.online ? ', zodat je op elk apparaat verder kunt en je resultaten in het overzicht van de deelnemers verschijnen' : ''}.</p>
         </div>
         <div class="hero-card">
-          <h3>Jouw naam</h3>
+          <h3><label for="loginnaam">Wat is je voornaam?</label></h3>
           <form id="loginform" class="form-row" style="flex-direction:column;align-items:stretch">
-            <input id="loginnaam" autocomplete="name" placeholder="Voornaam en achternaam" style="font-size:18px;padding:14px" required>
+            <input id="loginnaam" autocomplete="given-name" autocapitalize="words" maxlength="30" placeholder="Voornaam" style="font-size:18px;padding:14px" required>
             <button class="btn btn-dark" type="submit">Start →</button>
           </form>
-          <p class="muted" style="font-size:13px;margin:10px 0 0">Tip: gebruik je voor- én achternaam, zodat je niet met een klasgenoot met dezelfde voornaam wordt verward. Hoofdletters maken niet uit.</p>
+          <p class="muted" style="font-size:13px;margin:10px 0 0">Hoofdletters maken niet uit.</p>
           ${lokaal.length ? `<p style="margin:14px 0 6px;font-weight:700">Eerder op dit apparaat:</p><div class="chips">${lokaal.map(l => `<button class="chip" data-action="kies-student" data-naam="${esc(l.naam)}">👤 ${esc(l.naam)}</button>`).join('')}</div>` : ''}
           <p id="loginmsg" class="muted" style="margin:10px 0 0"></p>
         </div>
@@ -457,8 +457,8 @@
   }
   async function doLogin() {
     const inp = document.getElementById('loginnaam'); const msg = document.getElementById('loginmsg');
-    const n = (inp.value || '').trim();
-    if (n.length < 2) { msg.textContent = 'Vul je naam in (minstens 2 letters).'; return; }
+    const n = RR.norm(inp.value);
+    if (n.length < 2) { msg.textContent = 'Vul je voornaam in (minstens 2 letters).'; return; }
     msg.textContent = RR.online ? 'Je scores worden opgehaald…' : '';
     await RR.login(n);
     renderUser();
@@ -472,14 +472,14 @@
     const h = RR.huidige();
     const st = RR.status();
     const dot = !RR.online ? '' : `<span class="dot ${st.s === 'fout' ? 'bad' : 'ok'}" title="${st.s === 'fout' ? 'Opslaan op de server mislukt, wordt later opnieuw geprobeerd: ' + esc(st.msg) : 'Centraal opgeslagen'}"></span>`;
-    el.innerHTML = h ? `${dot}<span>👤 <b>${esc(h.naam)}</b></span><button class="linkbtn" data-action="wissel">wissel</button>` : `<a href="#/start">Vul je naam in</a>`;
+    el.innerHTML = h ? `${dot}<span>👤 <b>${esc(h.naam)}</b></span><button class="linkbtn" data-action="wissel">wissel</button>` : `<a href="#/start">Vul je voornaam in</a>`;
   }
   document.addEventListener('rr-status', renderUser);
 
-  /* ---------- docentenoverzicht ---------- */
-  async function viewDocent(sel) {
-    setNav('docent');
-    app.innerHTML = pageHead('Docentenoverzicht', RR.online ? 'Scores van alle studenten (centraal opgeslagen).' : 'Let op: centrale opslag is nog niet ingesteld – je ziet alleen studenten die op dít apparaat hebben geoefend.') + `<div class="wrap section"><div class="card"><p>Laden…</p></div></div>`;
+  /* ---------- overzicht deelnemers ---------- */
+  async function viewOverzicht(sel) {
+    setNav('overzicht');
+    app.innerHTML = pageHead('Overzicht deelnemers', RR.online ? 'Scores van alle deelnemers (centraal opgeslagen).' : 'Let op: centrale opslag is nog niet ingesteld – je ziet alleen deelnemers die op dít apparaat hebben geoefend.') + `<div class="wrap section"><div class="card"><p>Laden…</p></div></div>`;
     let data;
     try { data = await RR.overzicht(); }
     catch (e) { app.querySelector('.section').innerHTML = `<div class="card"><h3>Kon de gegevens niet laden</h3><p class="muted">${esc(e.message)}</p></div>`; return; }
@@ -494,8 +494,8 @@
     const dt = (t) => t ? new Date(t).toLocaleString('nl-NL', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '–';
     let html = '';
     if (sel) {
-      const s = rij.find(r => r.student === sel);
-      if (!s) { html = `<div class="card"><p>Student niet gevonden.</p></div>`; }
+      const s = rij.find(r => r.student === RR.norm(sel));
+      if (!s) { html = `<div class="card"><p>Deelnemer niet gevonden.</p></div>`; }
       else {
         const perMod = D.modules.map(m => {
           const qs = ALLE.filter(q => q.module === m.id);
@@ -503,9 +503,9 @@
           const beh = st.filter(r => r.goed).length;
           return `<tr><td>${esc(m.titel)}</td><td>${beh}/${qs.length}</td><td style="width:35%"><div class="bar"><i style="width:${Math.round(beh / qs.length * 100)}%"></i></div></td><td class="muted">${st.length - beh} fout</td></tr>`;
         }).join('');
-        html = `<p><a href="#/docent">← Alle studenten</a></p>
+        html = `<p><a href="#/overzicht">← Alle deelnemers</a></p>
           <div class="grid g3">
-            <div class="card"><div class="muted">Student</div><div style="font-size:26px;font-weight:800">${esc(s.naam)}</div><div class="muted">Laatst actief: ${dt(s.actief)}</div></div>
+            <div class="card"><div class="muted">Deelnemer</div><div style="font-size:26px;font-weight:800">${esc(s.naam)}</div><div class="muted">Laatst actief: ${dt(s.actief)}</div></div>
             <div class="card"><div class="muted">Beheerst</div><div style="font-size:32px;font-weight:800;color:var(--brand)">${s.beh}<span class="muted" style="font-size:16px">/${TOT}</span></div><div class="bar"><i style="width:${Math.round(s.beh / TOT * 100)}%"></i></div></div>
             <div class="card"><div class="muted">Proefexamens</div><div style="font-size:32px;font-weight:800">${s.n}</div><div class="muted">beste ${s.beste}/50 · ${s.geslaagd}× geslaagd</div></div>
           </div>
@@ -515,9 +515,9 @@
           </div>`;
       }
     } else {
-      html = `<div class="card"><div class="form-row" style="justify-content:space-between"><h2 style="margin:0">${rij.length} student${rij.length === 1 ? '' : 'en'}</h2><button class="btn btn-light" data-action="ververs">↻ Vernieuwen</button></div>
-        ${rij.length ? `<div style="overflow-x:auto"><table class="tbl" style="margin-top:10px"><tr><th>Student</th><th>Beheerst</th><th></th><th>Examens</th><th>Laatste</th><th>Beste</th><th>Laatst actief</th></tr>
-        ${rij.map(s => `<tr><td><a href="#/docent/${encodeURIComponent(s.student)}"><b>${esc(s.naam)}</b></a></td><td>${s.beh}/${TOT}</td><td style="min-width:120px"><div class="bar"><i style="width:${Math.round(s.beh / TOT * 100)}%"></i></div></td><td>${s.n}</td><td>${s.laatste ? `${s.laatste.score}/50 ${s.laatste.geslaagd ? '✅' : '❌'}` : '–'}</td><td>${s.n ? s.beste + '/50' : '–'}</td><td class="muted">${dt(s.actief)}</td></tr>`).join('')}</table></div>` : '<p class="muted">Nog geen studenten. Zodra iemand zijn naam invult en oefent, verschijnt hij hier.</p>'}</div>`;
+      html = `<div class="card"><div class="form-row" style="justify-content:space-between"><h2 style="margin:0">${rij.length} deelnemer${rij.length === 1 ? '' : 's'}</h2><button class="btn btn-light" data-action="ververs">↻ Vernieuwen</button></div>
+        ${rij.length ? `<div style="overflow-x:auto"><table class="tbl" style="margin-top:10px"><tr><th>Voornaam</th><th>Beheerst</th><th></th><th>Examens</th><th>Laatste</th><th>Beste</th><th>Laatst actief</th></tr>
+        ${rij.map(s => `<tr><td><a href="#/overzicht/${encodeURIComponent(s.student)}"><b>${esc(s.naam)}</b></a></td><td>${s.beh}/${TOT}</td><td style="min-width:120px"><div class="bar"><i style="width:${Math.round(s.beh / TOT * 100)}%"></i></div></td><td>${s.n}</td><td>${s.laatste ? `${s.laatste.score}/50 ${s.laatste.geslaagd ? '✅' : '❌'}` : '–'}</td><td>${s.n ? s.beste + '/50' : '–'}</td><td class="muted">${dt(s.actief)}</td></tr>`).join('')}</table></div>` : '<p class="muted">Nog geen deelnemers. Zodra iemand zijn voornaam invult en oefent, verschijnt die hier.</p>'}</div>`;
     }
     app.querySelector('.section').innerHTML = html;
   }
@@ -532,9 +532,10 @@
     const [p1, p2raw] = h.split('/');
     const p2 = p2raw ? decodeURIComponent(p2raw) : p2raw;
     scrollTop();
-    const OPEN = ['start', 'docent', 'dagprogramma'];
+    const OPEN = ['start', 'overzicht', 'dagprogramma'];
     if (p1 === 'start') return viewStart();
-    if (p1 === 'docent') return viewDocent(p2);
+    if (p1 === 'docent') { location.replace('#/overzicht' + (p2raw ? '/' + p2raw : '')); return; } // oude links
+    if (p1 === 'overzicht') return viewOverzicht(p2);
     if (!p1) return viewHome();
     if (p1 === 'leren') return viewLeren(p2);
     if (p1 === 'oefenen') return p2 ? startOefen(p2) : viewOefenKeuze();

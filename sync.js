@@ -9,11 +9,40 @@
   const QUEUE = 'rijrijp.wachtrij';
   const PROF = (s) => 'rijrijp.v2.' + s;
 
-  const norm = (n) => String(n || '').trim().replace(/\s+/g, ' ').toLowerCase();
+  // Alleen voornamen: student-id = voornaam in kleine letters, weergave = voornaam met hoofdletter.
+  const norm = (n) => (String(n || '').trim().split(/\s+/)[0] || '')
+    .replace(/[^\p{L}\p{M}'’-]/gu, '').replace(/^[-'’]+|[-'’]+$/g, '').toLowerCase().slice(0, 30);
+  const toon = (n) => norm(n).replace(/(^|[-'’])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
   const ls = {
     get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
   };
+
+  /* ---------- eenmalige omzetting van oude lokale gegevens (volledige namen) naar alleen voornamen ---------- */
+  (function migreerNaarVoornamen() {
+    try {
+      const keys = [];
+      for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('rijrijp.v2.') && k !== PROF('__gast__')) keys.push(k); }
+      keys.forEach(k => {
+        const oud = k.slice(11), nieuw = norm(oud);
+        const p = ls.get(k, {}) || {};
+        if (!nieuw) { localStorage.removeItem(k); return; }
+        if (nieuw === oud) { if (p.naam !== toon(nieuw)) { p.naam = toon(nieuw); ls.set(k, p); } return; }
+        const doel = ls.get(PROF(nieuw), null) || { stats: {}, examens: [] };
+        for (const [vid, r] of Object.entries(p.stats || {})) if (!doel.stats[vid] || (r.t || 0) > (doel.stats[vid].t || 0)) doel.stats[vid] = r;
+        doel.examens = (doel.examens || []).concat(p.examens || []);
+        doel.naam = toon(nieuw);
+        ls.set(PROF(nieuw), doel); localStorage.removeItem(k);
+      });
+      const h = ls.get(CUR, null);
+      if (h) { const s = norm(h.student || h.naam); if (s) ls.set(CUR, { student: s, naam: toon(s) }); else localStorage.removeItem(CUR); }
+      const q = ls.get(QUEUE, []);
+      if (q.length) {
+        q.forEach(job => job.rijen.forEach(r => { r.student = norm(r.student || r.naam); r.naam = toon(r.student); }));
+        ls.set(QUEUE, q.map(job => ({ ...job, rijen: job.rijen.filter(r => r.student) })).filter(job => job.rijen.length));
+      }
+    } catch (e) { /* localStorage niet beschikbaar */ }
+  })();
   const H = () => ({ apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' });
 
   async function rest(path, opts = {}) {
@@ -39,7 +68,11 @@
       let q = ls.get(QUEUE, []);
       while (q.length) {
         const job = q[0];
-        await rest(job.tabel, { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify(job.rijen) });
+        let rijen = job.rijen;
+        if (job.tabel === 'antwoorden') { // per batch alleen het laatste antwoord per student+vraag (zelfde tijdstempel op de server)
+          const m = new Map(); rijen.forEach(r => { const k = r.student + '|' + r.vraag_id; m.delete(k); m.set(k, r); }); rijen = [...m.values()];
+        }
+        await rest(job.tabel, { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify(rijen) });
         q = ls.get(QUEUE, []); q.shift(); ls.set(QUEUE, q);
       }
       setStatus('ok');
@@ -64,7 +97,8 @@
     online: ONLINE,
     status: () => status,
     norm,
-    huidige() { return ls.get(CUR, null); }, // {student, naam}
+    toon,
+    huidige() { return ls.get(CUR, null); }, // {student: voornaam in kleine letters, naam: voornaam met hoofdletter}
     profiel() {
       const h = RR.huidige();
       if (!h) { // gast: meteen kunnen oefenen zonder naam; lokaal bewaard tot je je naam invult
@@ -72,8 +106,8 @@
         g.stats = g.stats || {}; g.examens = g.examens || []; g.naam = '';
         return g;
       }
-      const p = ls.get(PROF(h.student), null) || { naam: h.naam, stats: {}, examens: [] };
-      p.stats = p.stats || {}; p.examens = p.examens || []; p.naam = h.naam;
+      const p = ls.get(PROF(h.student), null) || { naam: toon(h.student), stats: {}, examens: [] };
+      p.stats = p.stats || {}; p.examens = p.examens || []; p.naam = toon(h.student);
       return p;
     },
     bewaarProfiel(p) { const h = RR.huidige(); ls.set(PROF(h ? h.student : '__gast__'), p); },
@@ -81,19 +115,19 @@
       const out = [];
       for (let i = 0; i < localStorage.length; i++) {
         const k = localStorage.key(i);
-        if (k && k.startsWith('rijrijp.v2.')) { const p = ls.get(k, {}); out.push({ student: k.slice(11), naam: p.naam || k.slice(11), p }); }
+        if (k && k.startsWith('rijrijp.v2.') && k !== PROF('__gast__')) { const p = ls.get(k, {}); const s = norm(k.slice(11)); if (s) out.push({ student: s, naam: toon(s), p }); }
       }
       return out;
     },
     async login(naam) {
       const student = norm(naam);
-      if (!student) throw new Error('Vul je naam in');
-      ls.set(CUR, { student, naam: naam.trim().replace(/\s+/g, ' ') });
+      if (!student) throw new Error('Vul je voornaam in');
+      ls.set(CUR, { student, naam: toon(student) });
       // oude (v1) voortgang meenemen als die bij deze naam hoorde
       const v1 = ls.get('rijrijp.v1', null);
       let p = ls.get(PROF(student), null);
-      if (!p && v1 && norm(v1.naam) === student) { p = { naam: v1.naam, stats: v1.stats || {}, examens: v1.examens || [] }; }
-      p = p || { naam, stats: {}, examens: [] };
+      if (!p && v1 && norm(v1.naam) === student) { p = { naam: toon(student), stats: v1.stats || {}, examens: v1.examens || [] }; }
+      p = p || { naam: toon(student), stats: {}, examens: [] };
       // voortgang die als gast (zonder naam) is gemaakt, meenemen
       const gast = ls.get(PROF('__gast__'), null);
       if (gast && gast.stats) {
@@ -115,8 +149,7 @@
             p.examens = ex.map(e => ({ datum: Date.parse(e.tijd), score: e.score, geslaagd: e.geslaagd, duur: e.duur_sec }));
           } else if (Object.keys(p.stats || {}).length) {
             // nieuwe student op de server maar met lokale voortgang: lokale stand uploaden
-            const h = RR.huidige();
-            enqueue('antwoorden', Object.entries(p.stats).map(([vid, r]) => ({ student, naam: h.naam, vraag_id: vid, module: (vid.split('-')[0]), goed: r.l === 1, modus: 'oefen' })));
+            enqueue('antwoorden', Object.entries(p.stats).map(([vid, r]) => ({ student, naam: toon(student), vraag_id: vid, module: (vid.split('-')[0]), goed: r.l === 1, modus: 'oefen' })));
           }
           setStatus('ok');
         } catch (e) { setStatus('fout', e.message); }
@@ -128,11 +161,11 @@
     logout() { localStorage.removeItem(CUR); },
     logAntwoorden(lijst) { // [{vraag_id, module, goed, modus}]
       const h = RR.huidige(); if (!h || !ONLINE || !lijst.length) return;
-      enqueue('antwoorden', lijst.map(x => ({ student: h.student, naam: h.naam, ...x })));
+      enqueue('antwoorden', lijst.map(x => ({ student: h.student, naam: toon(h.student), ...x })));
     },
     logExamen(e) { // {score, totaal, geslaagd, duur_sec, per_module}
       const h = RR.huidige(); if (!h || !ONLINE) return;
-      enqueue('examens', [{ student: h.student, naam: h.naam, ...e }]);
+      enqueue('examens', [{ student: h.student, naam: toon(h.student), ...e }]);
     },
     async overzicht() {
       if (!ONLINE) {
@@ -147,10 +180,12 @@
         alles('examens?select=student,naam,score,totaal,geslaagd,duur_sec,per_module,tijd&order=tijd.asc'),
       ]);
       const per = {};
-      const get = (s, n) => (per[s] = per[s] || { student: s, naam: n, stand: [], examens: [] });
-      stand.forEach(r => get(r.student, r.naam).stand.push({ ...r, tijd: Date.parse(r.tijd) }));
-      ex.forEach(r => { const o = get(r.student, r.naam); o.naam = r.naam; o.examens.push({ ...r, tijd: Date.parse(r.tijd) }); });
-      return Object.values(per);
+      const get = (s) => { const id = norm(s); return (per[id] = per[id] || { student: id, naam: toon(id), stand: [], examens: [] }); };
+      stand.forEach(r => get(r.student).stand.push({ ...r, student: norm(r.student), naam: toon(r.student), tijd: Date.parse(r.tijd) }));
+      ex.forEach(r => get(r.student).examens.push({ ...r, student: norm(r.student), naam: toon(r.student), tijd: Date.parse(r.tijd) }));
+      // per voornaam alleen de laatste stand per vraag houden
+      Object.values(per).forEach(o => { const m = {}; o.stand.forEach(r => { if (!m[r.vraag_id] || r.tijd > m[r.vraag_id].tijd) m[r.vraag_id] = r; }); o.stand = Object.values(m); });
+      return Object.values(per).filter(o => o.student);
     },
   };
   window.RR = RR;
