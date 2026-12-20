@@ -27,19 +27,11 @@ create table if not exists public.examens (
 );
 create index if not exists examens_student_idx on public.examens (student, tijd desc);
 
--- Alleen voornamen: geen spaties in student/naam (zie migratie_voornamen.sql voor bestaande projecten)
-alter table public.antwoorden drop constraint if exists antwoorden_alleen_voornaam;
-alter table public.antwoorden add constraint antwoorden_alleen_voornaam
-  check (student !~ '\s' and naam !~ '\s' and length(student) between 1 and 30);
-alter table public.examens drop constraint if exists examens_alleen_voornaam;
-alter table public.examens add constraint examens_alleen_voornaam
-  check (student !~ '\s' and naam !~ '\s' and length(student) between 1 and 30);
-
 -- Laatste antwoord per student per vraag (= "beheerst" als goed)
 create or replace view public.stand with (security_invoker = true) as
   select distinct on (student, vraag_id) student, naam, vraag_id, module, goed, tijd
   from public.antwoorden
-  order by student, vraag_id, tijd desc, id desc;
+  order by student, vraag_id, tijd desc;
 
 alter table public.antwoorden enable row level security;
 alter table public.examens    enable row level security;

@@ -9,7 +9,7 @@ Interactieve oefensite voor het CBR theorie-examen auto (rijbewijs B). Alle inho
 - **Voortgang:** deelnemers vullen alleen hun voornaam in (geen wachtwoord). Voortgang wordt lokaal bewaard én centraal in Supabase (`config.js` + `sync.js`, publishable key, beveiliging via RLS). Student-id is de voornaam in kleine letters, weergave met hoofdletter.
 - **Overzicht deelnemers:** scores en proefexamens van alle deelnemers.
 
-**Supabase**: `supabase/schema.sql` maakt de tabellen `antwoorden` en `examens` en de view `stand`. Bestaande projecten zetten met `supabase/migratie_voornamen.sql` oude namen om naar alleen voornamen.
+**Supabase**: `supabase/schema.sql` maakt de tabellen `antwoorden` en `examens` en de view `stand`. Met `supabase/opruimen_testdata.sql` verwijder je eenmalig de testdata (Boris de Vries, Anna Jansen, Testkees, Testmila).
 
 **Bronnen** (open data, repository.officiele-overheidspublicaties.nl), in `bronnen/`:
 RVV 1990 (versie 1-7-2026) met Bijlage 1, Wegenverkeerswet 1994 (1-9-2026), Reglement rijbewijzen (1-10-2026) en Regeling voertuigen art. 5.2 (1-7-2026). Wetteksten zijn vrij van auteursrecht (Auteurswet art. 11).
