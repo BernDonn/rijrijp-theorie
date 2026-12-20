@@ -77,23 +77,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "fietspad": "rechts",
-            "objecten": [
-              {
-                "type": "auto",
-                "x": "rijstrook",
-                "z": 18,
-                "kleur": "#457b9d",
-                "remlicht": true
-              },
-              {
-                "type": "fietser",
-                "x": "fietspad",
-                "z": 11
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h10_01_remmen_fietser.jpg",
             "snelheid": 40,
             "alt": "Een auto voor je remt, een fietser rijdt op het fietspad"
           },
@@ -119,23 +104,10 @@
           ],
           "antwoord": 1,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "fietspad": "rechts",
-            "objecten": [
-              {
-                "type": "auto",
-                "x": "rijstrook",
-                "z": 22,
-                "kleur": "#2a9d8f"
-              },
-              {
-                "type": "fietser",
-                "x": "fietspad",
-                "z": 14
-              }
-            ],
-            "snelheid": 40
+            "type": "foto",
+            "src": "img/theorie/sc/h10_01_remmen_fietser.jpg",
+            "snelheid": 40,
+            "alt": "Je rijdt hier 40 km/u. Je wilt snel een bericht lezen en neemt je telefoon daarv"
           },
           "uitleg": "Tijdens het rijden een telefoon vasthouden is verboden, waarvoor je hem ook gebruikt. Ook kort een bericht lezen valt daaronder.",
           "bron": "RVV art. 61a"

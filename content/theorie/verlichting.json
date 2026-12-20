@@ -479,23 +479,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "tijd": "nacht",
-            "fietspad": "rechts",
-            "objecten": [
-              {
-                "type": "fietser",
-                "x": "fietspad",
-                "z": 14
-              },
-              {
-                "type": "fietser",
-                "x": "tegen",
-                "z": 26,
-                "richting": "tegen"
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h9_07_nacht_fietser.jpg",
             "snelheid": 40,
             "alt": "Fietsers in het donker binnen de bebouwde kom"
           },
@@ -527,18 +512,10 @@
           ],
           "antwoord": 1,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "tijd": "nacht",
-            "fietspad": "rechts",
-            "objecten": [
-              {
-                "type": "fietser",
-                "x": "fietspad",
-                "z": 13
-              }
-            ],
-            "snelheid": 40
+            "type": "foto",
+            "src": "img/theorie/sc/h9_07_nacht_fietser.jpg",
+            "snelheid": 40,
+            "alt": "Het is nacht. Je ziet een fietser met een rood knipperend achterlicht. Is dat to"
           },
           "uitleg": "Het voor- en achterlicht van een fiets mag niet knipperen. Het achterlicht moet rood zijn en voortdurend zichtbaar blijven voor verkeer van achteren.",
           "bron": "RVV art. 35 lid 4; RVV art. 35a lid 2"

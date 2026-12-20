@@ -82,16 +82,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "objecten": [
-              {
-                "type": "voetganger",
-                "x": 0.6,
-                "z": 10,
-                "richting": "links"
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h11_03_voetganger_vlakvoor.jpg",
             "snelheid": 50,
             "alt": "Voetganger loopt vlak voor de auto de weg op"
           },
@@ -99,16 +91,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "objecten": [
-              {
-                "type": "voetganger",
-                "x": 2.2,
-                "z": 34,
-                "richting": "links"
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h11_04_voetganger_verderop.jpg",
             "snelheid": 50,
             "alt": "Voetganger verderop aan de rand van de stoep"
           },
@@ -132,24 +116,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "objecten": [
-              {
-                "type": "hond",
-                "x": 0.4,
-                "z": 9,
-                "richting": "links"
-              },
-              {
-                "type": "auto",
-                "x": "tegen",
-                "z": 38,
-                "richting": "tegen",
-                "kleur": "#8d99ae"
-              }
-            ],
-            "snelheid": 50
+            "type": "foto",
+            "src": "img/theorie/sc/h11_05_hond_vlakvoor.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt 50 km/u door een straat binnen de bebouwde kom. Plotseling loopt er vla"
           },
           "uitleg": "De hond is al op jouw weg en heel dichtbij. Gas loslaten is te weinig: je moet nu remmen om een aanrijding te voorkomen.",
           "bron": "RVV art. 19; WVW art. 5"
@@ -182,24 +152,10 @@
           ],
           "antwoord": 2,
           "beeld": {
-            "type": "zicht",
-            "weg": "buiten",
-            "fietspad": "rechts",
-            "objecten": [
-              {
-                "type": "fietser",
-                "x": "fietspad",
-                "z": 18
-              },
-              {
-                "type": "auto",
-                "x": "tegen",
-                "z": 38,
-                "richting": "tegen",
-                "kleur": "#e76f51"
-              }
-            ],
-            "snelheid": 80
+            "type": "foto",
+            "src": "img/theorie/sc/h11_06_buiten_rustig.jpg",
+            "snelheid": 80,
+            "alt": "Je rijdt 80 km/u op een rechte weg buiten de bebouwde kom. Er komt een tegenligg"
           },
           "uitleg": "De tegenligger blijft op zijn eigen weghelft en de fietser rijdt op een apart fietspad. Er is geen gevaar en je snelheid past bij deze weg. Je hoeft niets te doen.",
           "bron": "RVV art. 19"
@@ -377,17 +333,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "objecten": [
-              {
-                "type": "fietser",
-                "x": 0.8,
-                "z": 11,
-                "richting": "links"
-              }
-            ],
-            "snelheid": 50
+            "type": "foto",
+            "src": "img/theorie/sc/h11_09_fietser_oversteken.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt 50 km/u binnen de bebouwde kom. Vlak voor je steekt een fietser van rec"
           },
           "uitleg": "De fietser rijdt al over jouw weg en is heel dichtbij. Je moet nu remmen om een aanrijding te voorkomen.",
           "bron": "RVV art. 19; WVW art. 5"
@@ -402,29 +351,10 @@
           ],
           "antwoord": 1,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "objecten": [
-              {
-                "type": "fietser",
-                "x": 1.0,
-                "z": 30
-              },
-              {
-                "type": "auto",
-                "x": 1.1,
-                "z": 40,
-                "kleur": "#f4f1de"
-              },
-              {
-                "type": "auto",
-                "x": "tegen",
-                "z": 44,
-                "richting": "tegen",
-                "kleur": "#3a86ff"
-              }
-            ],
-            "snelheid": 50
+            "type": "foto",
+            "src": "img/theorie/sc/h11_10_fietser_hindernis.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt 50 km/u. Verderop fietst een fietser aan de rechterkant van de weg. Voo"
           },
           "uitleg": "De fietser moet straks om de stilstaande auto heen en komt dan naar het midden van de weg. Door de tegenligger kun je hem niet met genoeg ruimte voorbij. Het is nog verderop, dus gas loslaten is genoeg.",
           "bron": "RVV art. 19; WVW art. 5"
@@ -439,23 +369,10 @@
           ],
           "antwoord": 2,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "fietspad": "beide",
-            "objecten": [
-              {
-                "type": "fietser",
-                "x": "fietspad-links",
-                "z": 20,
-                "richting": "tegen"
-              },
-              {
-                "type": "fietser",
-                "x": "fietspad",
-                "z": 30
-              }
-            ],
-            "snelheid": 50
+            "type": "foto",
+            "src": "img/theorie/sc/h11_11_fietspaden_beide.jpg",
+            "snelheid": 50,
+            "alt": "Je rijdt 50 km/u binnen de bebouwde kom. Aan beide kanten van de weg ligt een fi"
           },
           "uitleg": "De fietsers rijden op hun eigen fietspad, apart van de rijbaan. Er is geen gevaar en je snelheid past. Je hoeft niets te doen.",
           "bron": "RVV art. 19"
@@ -513,18 +430,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "objecten": [
-              {
-                "type": "auto",
-                "x": "rijstrook",
-                "z": 12,
-                "remlicht": true,
-                "kleur": "#3a86ff"
-              }
-            ],
-            "snelheid": 40
+            "type": "foto",
+            "src": "img/theorie/sc/h11_14_remlichten_vlakvoor.jpg",
+            "snelheid": 40,
+            "alt": "Je rijdt 40 km/u achter een auto. Plotseling gaan zijn remlichten aan. Wat doe j"
           },
           "uitleg": "Je voorligger mindert vaart en hij rijdt vlak voor je. Als je alleen gas loslaat, botst je misschien achterop. Je moet nu remmen.",
           "bron": "RVV art. 19"
@@ -557,17 +466,10 @@
           ],
           "antwoord": 2,
           "beeld": {
-            "type": "zicht",
-            "weg": "buiten",
-            "objecten": [
-              {
-                "type": "auto",
-                "x": "rijstrook",
-                "z": 48,
-                "kleur": "#2a9d8f"
-              }
-            ],
-            "snelheid": 80
+            "type": "foto",
+            "src": "img/theorie/sc/h11_15_buiten_voorligger_ruim.jpg",
+            "snelheid": 80,
+            "alt": "Je rijdt 80 km/u buiten de bebouwde kom. Je voorligger rijdt ongeveer even hard "
           },
           "uitleg": "Je voorligger rijdt even hard en je houdt ruime afstand. Er is geen gevaar en je snelheid past. Je hoeft niets te doen.",
           "bron": "RVV art. 19"
@@ -645,22 +547,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "objecten": [
-              {
-                "type": "bus",
-                "x": 2.4,
-                "z": 14
-              },
-              {
-                "type": "voetganger",
-                "x": 0.5,
-                "z": 11,
-                "richting": "links"
-              }
-            ],
-            "snelheid": 40
+            "type": "foto",
+            "src": "img/theorie/sc/h11_16_bus_voetganger.jpg",
+            "snelheid": 40,
+            "alt": "Je rijdt 40 km/u langs een bus die stilstaat bij de halte. Vlak voor je loopt ee"
           },
           "uitleg": "De voetganger staat al op jouw weg en is heel dichtbij. Je moet nu remmen om een aanrijding te voorkomen.",
           "bron": "RVV art. 19; WVW art. 5"
@@ -703,23 +593,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "tijd": "nacht",
-            "objecten": [
-              {
-                "type": "fietser",
-                "x": 1.0,
-                "z": 30,
-                "kleur": "#2b2d42"
-              },
-              {
-                "type": "auto",
-                "x": "tegen",
-                "z": 45,
-                "richting": "tegen"
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h11_17_nacht_fietser_straat.jpg",
             "snelheid": 40,
             "alt": "Donkere straat met een fietser in de lichtbundel"
           },
@@ -761,19 +636,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "tijd": "nacht",
-            "objecten": [
-              {
-                "type": "voetganger",
-                "x": 0.5,
-                "z": 10,
-                "richting": "links",
-                "kleur": "#3d405b"
-              }
-            ],
-            "snelheid": 50
+            "type": "foto",
+            "src": "img/theorie/sc/h11_18_nacht_voetganger.jpg",
+            "snelheid": 50,
+            "alt": "Het is donker. Je rijdt 50 km/u binnen de bebouwde kom. Vlak voor je steekt een "
           },
           "uitleg": "De voetganger loopt al over jouw weg en is heel dichtbij. Je moet nu remmen om een aanrijding te voorkomen.",
           "bron": "RVV art. 19; WVW art. 5"

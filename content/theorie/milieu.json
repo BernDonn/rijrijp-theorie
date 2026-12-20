@@ -455,16 +455,8 @@
         },
         {
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "borden": [
-              {
-                "code": "C22e",
-                "z": 11,
-                "onder": "milieuzone",
-                "groot": true
-              }
-            ],
+            "type": "foto",
+            "src": "img/theorie/sc/h12_06_milieuzone_bord.jpg",
             "snelheid": 30,
             "alt": "Bord milieuzone aan de rechterkant van de weg"
           },
@@ -505,17 +497,10 @@
           ],
           "antwoord": 0,
           "beeld": {
-            "type": "zicht",
-            "weg": "binnen",
-            "borden": [
-              {
-                "code": "C22e",
-                "z": 10,
-                "onder": "milieuzone",
-                "groot": true
-              }
-            ],
-            "snelheid": 30
+            "type": "foto",
+            "src": "img/theorie/sc/h12_06_milieuzone_bord.jpg",
+            "snelheid": 30,
+            "alt": "Je nadert dit bord van een milieuzone voor personenauto's. Voor welke personenau"
           },
           "uitleg": "Een milieuzone met bord C22e geldt voor personenauto's, bedrijfsauto's, vrachtauto's en autobussen met een dieselmotor. Het onderbord geeft aan welke emissieklassen er nog in mogen.",
           "bron": "RVV art. 86d lid 1; Bijlage 1 RVV, bord C22e"
